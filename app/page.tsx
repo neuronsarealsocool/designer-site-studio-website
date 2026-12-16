@@ -39,8 +39,8 @@ function DesktopLaunchers({pack}:{pack:Pack}){
  }
  return <div className="desktop-launchers">
   <div className="desktop-buttons">
-   <a className="button button-outline" href={`codex://threads/new?prompt=${draft}`} onClick={copyForDesktop}>Open In Codex Desktop <ArrowUpRight size={16} aria-hidden="true"/></a>
-   <a className="button button-outline" href={`claude://code/new?q=${draft}`} onClick={copyForDesktop}>Open In Claude Desktop <ArrowUpRight size={16} aria-hidden="true"/></a>
+   <a className="button button-outline" href={`codex://threads/new?prompt=${draft}`} onClick={copyForDesktop}><img src="/codex.svg" alt="" width="20" height="20" className="desktop-logo"/>Open In Codex Desktop <ArrowUpRight size={16} aria-hidden="true"/></a>
+   <a className="button button-outline" href={`claude://code/new?q=${draft}`} onClick={copyForDesktop}><img src="/claude.svg" alt="" width="20" height="20" className="desktop-logo"/>Open In Claude Desktop <ArrowUpRight size={16} aria-hidden="true"/></a>
   </div>
   <p role="status">{status||"Opens a draft with the pack link and copies the full prompt."} {status&&<a href={`/prompts/${pack.id}.md`} download>Download prompt</a>}</p>
  </div>;

@@ -70,3 +70,5 @@
 @media(max-width:1050px){.desktop-launchers{padding:20px 23px 0}}
 @media(max-width:800px){.desktop-launchers{padding:20px 27px 0}}
 @media(max-width:600px){.desktop-launchers{padding:18px 19px 0}}
+.desktop-buttons .desktop-logo{width:20px;height:20px;flex:none;object-fit:contain}
+.desktop-buttons{grid-template-columns:repeat(auto-fit,minmax(min(100%,248px),1fr))}
