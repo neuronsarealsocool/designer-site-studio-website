@@ -94,3 +94,7 @@ Third-party prompts, media and models retain their applicable rights. Keep requi
 notices and review [THIRD_PARTY.md](THIRD_PARTY.md) before reusing those materials.
 The repository contains the public collection and frontend, rather than a copy of
 the owner's account settings or hosting identity.
+
+## [Kasumi Mountain Retreat](https://kasumi-mountain-retreat.neuronsarealsocool.chatgpt.site/)
+
+Made with Nano Banana 3 via Replicate. Explore five scenes with separate desktop and mobile compositions, a gentle forest walk and sliding shoji screens. [Read the prompt](public/prompts/kasumi-mountain-retreat.md) or [download the pack](public/downloads/kasumi-mountain-retreat.zip).

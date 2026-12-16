@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'kasumi-mountain-retreat':('Architecture','Made with Nano Banana 3. Walk through cedars, slide open paper screens and watch mist drift over a mountain lake.',['Nano Banana 3','Parallax','Ryokan'],'Forest path (desktop)',None,None),
 'architectural-landscape':('Architecture','Layered landscapes. Exceptional perspectives.',['Parallax','Layered hero','Property'],'warm residence cutout','warm sunset sky',None),
 'coffee-product-carousel':('Commerce','A considered product experience, down to the last detail.',['Product selector','Commerce','Editorial'],'01-caramel-cloud','hero-background-4k',None),
 'clothes-rack-showroom':('Commerce','A 3D clothing showroom with two racks, a responsive camera and interactive product browsing.',['Three.js','3D showroom','Product browsing'],'approved showroom preview',None,None),
