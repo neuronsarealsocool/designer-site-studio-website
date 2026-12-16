@@ -58,3 +58,15 @@
 .brand-wordmark{display:flex;flex-direction:column;gap:5px}.brand-title{font-size:24px;line-height:1;letter-spacing:-.8px;font-weight:600}.brand-subtitle{font-size:11px;line-height:1;letter-spacing:2px;text-transform:uppercase;color:#b8bcc4;font-weight:400}@media(max-width:600px){.brand-title{font-size:21px}.brand-subtitle{font-size:10px;letter-spacing:1.6px}}
 
 .preview-clothes-rack-showroom{background:#21170f}.preview-clothes-rack-showroom .scene-primary{object-fit:contain}
+
+.desktop-launchers{padding:22px 30px 0}
+.desktop-buttons{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:10px}
+.desktop-buttons .button{min-height:44px;padding:11px 12px;gap:9px;font-size:14px;white-space:normal;text-align:center;background:#202328;border-color:#484e58}
+.desktop-buttons .button:hover{background:#2b3037;border-color:#d7b99c}
+.desktop-buttons .button:focus-visible{outline:2px solid #d7b99c;outline-offset:3px}
+.desktop-buttons svg{flex-shrink:0;color:#d7b99c}
+.desktop-launchers p{font-size:12px;color:#acb5bf;line-height:1.55;margin:10px 0 0}
+.desktop-launchers p a{color:#eee1d3;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1050px){.desktop-launchers{padding:20px 23px 0}}
+@media(max-width:800px){.desktop-launchers{padding:20px 27px 0}}
+@media(max-width:600px){.desktop-launchers{padding:18px 19px 0}}
