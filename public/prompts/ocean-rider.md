@@ -69,6 +69,6 @@ Notices: https://lapis-slate-xvar.here.now/library/ocean-rider/notices.txt
 
 ## Live website reference
 
-[View original live Ocean Rider reference](https://motionsites.ai/preview/big-wave-rider)
+[View live Ocean Rider website](https://ocean-rider.neuronsarealsocool.chatgpt.site)
 
-A live 3D reference with wave physics and play controls.
+Independently rebuilt from the Studio prompt with live 3D waves, Play/Back, steering, wave sizes and crew colours. Original source is credited in the notices.

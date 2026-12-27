@@ -121,9 +121,9 @@
   ],
   "ocean-rider": [
     {
-      "label": "View original live Ocean Rider reference",
-      "url": "https://motionsites.ai/preview/big-wave-rider",
-      "note": "A live 3D reference with wave physics and play controls."
+      "label": "View live Ocean Rider website",
+      "url": "https://ocean-rider.neuronsarealsocool.chatgpt.site",
+      "note": "Independently rebuilt from the Studio prompt with live 3D waves, Play/Back, steering, wave sizes and crew colours. Original source is credited in the notices."
     }
   ]
 }
