@@ -118,5 +118,12 @@
       "url": "https://kasumi-mountain-retreat.neuronsarealsocool.chatgpt.site/",
       "note": "Made with Nano Banana 3 via Replicate. Explore five scenes with separate desktop and mobile compositions, a gentle forest walk and sliding shoji screens."
     }
+  ],
+  "ocean-rider": [
+    {
+      "label": "View original live Ocean Rider reference",
+      "url": "https://motionsites.ai/preview/big-wave-rider",
+      "note": "A live 3D reference with wave physics and play controls."
+    }
   ]
 }
