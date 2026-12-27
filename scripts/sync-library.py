@@ -6,7 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
-'ocean-rider':('Interactive','A real-time 3D ocean ride with live breaking waves, responsive steering and interactive crew and wave controls.',['Three.js','Real-time 3D','Interactive ocean'],'approved source preview',None,None),
+'ocean-rider':('Interactive','A real-time 3D ocean ride with live breaking waves, responsive steering and interactive crew and wave controls.',['Three.js','Real-time 3D','Interactive ocean'],'rebuilt public Site thumbnail',None,None),
 'kasumi-mountain-retreat':('Architecture','Made with Nano Banana 3. Walk through cedars, slide open paper screens and watch mist drift over a mountain lake.',['Nano Banana 3','Parallax','Ryokan'],'Forest path (desktop)',None,None),
 'architectural-landscape':('Architecture','Layered landscapes. Exceptional perspectives.',['Parallax','Layered hero','Property'],'warm residence cutout','warm sunset sky',None),
 'coffee-product-carousel':('Commerce','A considered product experience, down to the last detail.',['Product selector','Commerce','Editorial'],'01-caramel-cloud','hero-background-4k',None),

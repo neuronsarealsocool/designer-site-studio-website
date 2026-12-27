@@ -67,8 +67,8 @@ Reference implementation supplied with permission. Keep attribution and componen
 
 Notices: https://lapis-slate-xvar.here.now/library/ocean-rider/notices.txt
 
-## Live website reference
+## Rebuilt live example
 
-[View live Ocean Rider website](https://ocean-rider.neuronsarealsocool.chatgpt.site)
-
-Independently rebuilt from the Studio prompt with live 3D waves, Play/Back, steering, wave sizes and crew colours. Original source is credited in the notices.
+- Public rebuilt Site: https://ocean-rider.neuronsarealsocool.chatgpt.site
+- Actual rebuilt Site thumbnail: https://lapis-slate-xvar.here.now/library/ocean-rider/media/rebuilt-site-preview-d3de0bc665674d.jpg
+- Original reference retained in the asset map and source notices.
