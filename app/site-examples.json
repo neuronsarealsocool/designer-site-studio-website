@@ -125,5 +125,12 @@
       "url": "https://ocean-rider.neuronsarealsocool.chatgpt.site",
       "note": "Independently rebuilt from the Studio prompt with live 3D waves, Play/Back, steering, wave sizes and crew colours. Original source is credited in the notices."
     }
+  ],
+  "pearl-hearing-studio": [
+    {
+      "label": "Explore Pearl Hearing Studio",
+      "url": "https://pearl-hearing-studio.neuronsarealsocool.chatgpt.site",
+      "note": "Open the charging case, inspect the controls and explore the illuminated core."
+    }
   ]
 }
