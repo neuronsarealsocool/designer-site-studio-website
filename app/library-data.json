@@ -1,5 +1,145 @@
 [
   {
+    "id": "potting-shed-workwear",
+    "title": "Potting Shed Workwear",
+    "description": "A tactile fictional garden-workwear shop with a swaying garment rail, six interactive outfits and an animated tote basket.",
+    "category": "Commerce",
+    "tags": [
+      "2D cut-outs",
+      "Interactive product rail",
+      "Commerce"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/rebuilt-site-preview-31ab8225e2c75e.jpg",
+        "bytes": 73556,
+        "sha256": "31ab8225e2c75ee7ff6cf3151c68bfe69068572a6866532eec5909d731ade02f",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/source-c3116d871da8ae.zip",
+        "bytes": 11123288,
+        "sha256": "c3116d871da8aea81eb61ed774a66ca6f5b5d0b296d625fc42efb8dacc045e7a",
+        "type": "application/zip"
+      },
+      {
+        "id": "garments-front-a",
+        "role": "Garments front a optimized image sheet",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/garments-front-a-ebc23824d26a75.webp",
+        "bytes": 917488,
+        "sha256": "ebc23824d26a75d1c70e88bdce879ac70b9f1ee9bb9e0a72fd7e30abc37303ac",
+        "type": "image/webp"
+      },
+      {
+        "id": "garments-front-b",
+        "role": "Garments front b optimized image sheet",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/garments-front-b-7b09d2c4146277.webp",
+        "bytes": 1220818,
+        "sha256": "7b09d2c414627767c8060737b1f4dec04aed3cda3f15ada3f46d8145c489e6fe",
+        "type": "image/webp"
+      },
+      {
+        "id": "garments-back-a",
+        "role": "Garments back a optimized image sheet",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/garments-back-a-aaaf1cbb4c0946.webp",
+        "bytes": 1009122,
+        "sha256": "aaaf1cbb4c0946cdb87fbcca5e751b51bc8815e25e1c305268ef3fc5f7ce3f9a",
+        "type": "image/webp"
+      },
+      {
+        "id": "garments-back-b",
+        "role": "Garments back b optimized image sheet",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/garments-back-b-c6c8539929c70a.webp",
+        "bytes": 1138914,
+        "sha256": "c6c8539929c70ace328d3101b7c3374dbbe3093fc8fb65e67c87b5c7371338dd",
+        "type": "image/webp"
+      },
+      {
+        "id": "models-front-a",
+        "role": "Models front a optimized image sheet",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/models-front-a-54e965a8822b8f.webp",
+        "bytes": 325992,
+        "sha256": "54e965a8822b8fe03d147b69bd98af8bb30c61dbd1f9eb9b00d2348975e35328",
+        "type": "image/webp"
+      },
+      {
+        "id": "models-front-b",
+        "role": "Models front b optimized image sheet",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/models-front-b-e1ac0f30edf696.webp",
+        "bytes": 356382,
+        "sha256": "e1ac0f30edf696641d36a5b11851d9951412a73c307a7b75a2c988ac3e379bb2",
+        "type": "image/webp"
+      },
+      {
+        "id": "models-back-a",
+        "role": "Models back a optimized image sheet",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/models-back-a-d4545e242d7d13.webp",
+        "bytes": 359222,
+        "sha256": "d4545e242d7d130449af11e16c736ce83f4c820b1f5f4e5d755d247684576ff3",
+        "type": "image/webp"
+      },
+      {
+        "id": "models-back-b",
+        "role": "Models back b optimized image sheet",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/models-back-b-f3a0ebfab31b23.webp",
+        "bytes": 396330,
+        "sha256": "f3a0ebfab31b23bbeed663e6da2392cb91f69d6b3b4a90047082440997827de9",
+        "type": "image/webp"
+      },
+      {
+        "id": "tote-and-hangers",
+        "role": "Tote and hangers optimized image sheet",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/tote-and-hangers-a1ec05c27de3df.webp",
+        "bytes": 407388,
+        "sha256": "a1ec05c27de3df70ab85fbc0588c56981cccbedc50cbaab6b2b11be6822d6ab6",
+        "type": "image/webp"
+      },
+      {
+        "id": "folded-garments",
+        "role": "Folded garments optimized image sheet",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/folded-garments-5ba5485c2ddac1.webp",
+        "bytes": 501192,
+        "sha256": "5ba5485c2ddac1ade0beb1c4a4a80832714f56fee5c34f58199993e5ae24a15a",
+        "type": "image/webp"
+      },
+      {
+        "id": "archivo",
+        "role": "Archivo variable WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/archivo-e3a28eade21a90.woff2",
+        "bytes": 90104,
+        "sha256": "e3a28eade21a900c7155a247757f4b2834c07bb7ef07ad7efa55cebaac1e8f5e",
+        "type": "font/woff2"
+      }
+    ],
+    "prompt": "# Potting Shed Workwear — an interactive cut-out garment shop\n\nCreate a contemporary fictional workwear boutique around a tactile clothing rail and a lookbook. Use a warm pale limestone canvas, ink-black lettering, tomato red accents, a bold extra-condensed editorial display face and wide uppercase labels. The hero contains a steel rail and twelve hanging garments with independently animated damped pendulum sways, arranged as a horizontal browsing collection. All visual objects are cut-outs from the ten supplied transparent source sheets: two garment-front and two garment-back sheets, two model-front and two model-back sheets, a tote/hanger sheet and a folded-garment sheet. Crop individual objects using known source rectangles, maintain their true transparent boundaries, aspect ratios and natural shadows, and load the resulting optimized derivatives locally. The runnable source contains the extracted crops and sheets. Use the licensed Archivo variable WOFF2. Never use a full screenshot as the interface or play source media. No video, music, or network checkout.\n\nUse two substantial full-width chapters, first the shed then the looks. On the shed rail, browse with touch drag, horizontal wheel, arrow controls and keyboard focus. Each hanger acts as a product button. On tap/click/Enter, choose the garment, enlarge it into a dedicated product panel without losing rail context, show its material, fit, illustrative price and accurate size options, and let the visitor flip between front/back. Add the selected size through a local tote animation: a real cutout tote rises, garment travels into it and visibly folds, then the bag returns to its simple navbar counter; queued additions must not drop cart items. Use a reduced-motion path that still commits the cart. Provide a local basket drawer with product/size/quantity, increment/decrement/removal and total, reset and a clear demonstration-only order confirmation with no real transaction or private data.\n\nIn the looks chapter, a large active model and smaller adjacent model cut-outs form a walk-like lineup. Navigate through six distinct looks; expose front/back views and the exact garments worn by the selected model. Each garment can open its detail state; add a complete look with sensible listed size defaults and show a transparent total. Keep the interactive rail and model lineup visibly different, with readable labels and clear navigation. Use descriptive and original fictional copy, keep the original styles and garment silhouettes, avoid actual brand or availability claims. On phone screens use a touch-scrollable rail, a stacked active garment panel and scrollable looks, full-width controls, legible type and no horizontal document overflow; support keyboard, accessible dialogs, visible focus and reduced-motion. Verify every cut-out image, select/flip/size, add/remove/clear/total, model navigation/flip, add look, animation and desktop/portrait/landscape. Preserve the original template privately and required notices in files; do not put an unnecessary visible licence badge on the demo.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://potting-shed-workwear.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/loamy-garden-workwear\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/rebuilt-site-preview-31ab8225e2c75e.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/source-c3116d871da8ae.zip\n- Garments front a optimized image sheet: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/garments-front-a-ebc23824d26a75.webp\n- Garments front b optimized image sheet: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/garments-front-b-7b09d2c4146277.webp\n- Garments back a optimized image sheet: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/garments-back-a-aaaf1cbb4c0946.webp\n- Garments back b optimized image sheet: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/garments-back-b-c6c8539929c70a.webp\n- Models front a optimized image sheet: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/models-front-a-54e965a8822b8f.webp\n- Models front b optimized image sheet: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/models-front-b-e1ac0f30edf696.webp\n- Models back a optimized image sheet: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/models-back-a-d4545e242d7d13.webp\n- Models back b optimized image sheet: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/models-back-b-f3a0ebfab31b23.webp\n- Tote and hangers optimized image sheet: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/tote-and-hangers-a1ec05c27de3df.webp\n- Folded garments optimized image sheet: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/folded-garments-5ba5485c2ddac1.webp\n- Archivo variable WOFF2 font: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/archivo-e3a28eade21a90.woff2\n\nComponent notices: https://lapis-slate-xvar.here.now/library/potting-shed-workwear/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/potting-shed-workwear/media/rebuilt-site-preview-31ab8225e2c75e.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 3,
+    "imageCount": 11,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/potting-shed-workwear.txt",
+    "noticeSource": "licenses/potting-shed-workwear.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Potting Shed Workwear",
+        "url": "https://potting-shed-workwear.neuronsarealsocool.chatgpt.site",
+        "note": "Browse twelve garments, flip the product or outfit views, select sizes and use the animated local-only demo tote."
+      }
+    ],
+    "fileCount": 2,
+    "mediaStatus": "Independent public responsive garden-workwear shop with ten optimized image sheets and local garment/model crops, actual live screenshot, exact runnable source and a licensed font. Fictional local demo basket only; no video, music or transaction."
+  },
+  {
     "id": "marginalia-book-archive",
     "title": "Marginalia Book Archive",
     "description": "A tactile 3D archive of twelve fictional hardbacks, interactive wave and shelf views, hinged covers and silent reading samples.",
