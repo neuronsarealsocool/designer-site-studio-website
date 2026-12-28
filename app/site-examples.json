@@ -167,5 +167,12 @@
       "url": "https://silvergrain-photo-lab.neuronsarealsocool.chatgpt.site",
       "note": "Lift a print, rub it under a simulated red lamp, develop it using the no-drag button, read the note and return to the pocket."
     }
+  ],
+  "willowglass-memory-pond": [
+    {
+      "label": "Explore Willowglass Memory Pond",
+      "url": "https://willowglass-memory-pond.neuronsarealsocool.chatgpt.site",
+      "note": "Descend through a spiral of photographs, lift a floating print, collect or return it, feed koi, and adjust the weather and time of day."
+    }
   ]
 }
