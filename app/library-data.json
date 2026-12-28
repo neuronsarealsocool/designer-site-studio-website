@@ -1,5 +1,137 @@
 [
   {
+    "id": "silvergrain-photo-lab",
+    "title": "Silvergrain Photo Lab",
+    "description": "An interactive fictional analogue film lab where visitors lift prints from a pocket, develop them under red light, and turn them over to reveal handwritten stories.",
+    "category": "Interactive",
+    "tags": [
+      "Interactive photography",
+      "Canvas reveal",
+      "Editorial"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/rebuilt-site-preview-2ca82783e1c2dc.jpg",
+        "bytes": 74582,
+        "sha256": "2ca82783e1c2dc31b41a0b405a2740528e1385b78f86822a4f44a2c26c966ea6",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/source-7c2a1ae2f00a77.zip",
+        "bytes": 1224621,
+        "sha256": "7c2a1ae2f00a779b3b24a06dddae0d9139e77b7cb224def9d02f8e54bfc5646d",
+        "type": "application/zip"
+      },
+      {
+        "id": "darkroom",
+        "role": "Darkroom photo asset",
+        "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/darkroom-2643b1aef68e05.webp",
+        "bytes": 135762,
+        "sha256": "2643b1aef68e05082ba6adfd69c1d88ebe65e562799edf5336210af27d57be7a",
+        "type": "image/webp"
+      },
+      {
+        "id": "camera",
+        "role": "Camera photo asset",
+        "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/camera-b7f69200f5a421.webp",
+        "bytes": 202754,
+        "sha256": "b7f69200f5a421ba09d82e7ce379e194807e1d5c8dcf404cafa2bf459b83695f",
+        "type": "image/webp"
+      },
+      {
+        "id": "negatives",
+        "role": "Negatives photo asset",
+        "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/negatives-2a41d9be5d8328.webp",
+        "bytes": 160560,
+        "sha256": "2a41d9be5d832852257fc450cc9d480d697795da5e4703287fe3d2e5d5730f62",
+        "type": "image/webp"
+      },
+      {
+        "id": "portrait",
+        "role": "Portrait photo asset",
+        "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/portrait-8369e038993eef.webp",
+        "bytes": 304534,
+        "sha256": "8369e038993eef0cb7be6c4ba543538a0fc706f6f8e25715a9b04d57a87485ad",
+        "type": "image/webp"
+      },
+      {
+        "id": "friends",
+        "role": "Friends photo asset",
+        "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/friends-8c2ed6b82da55b.webp",
+        "bytes": 257896,
+        "sha256": "8c2ed6b82da55befe18ab3176b95ec3c27d9ccd6d31f8704803dfc2ec832d2c8",
+        "type": "image/webp"
+      },
+      {
+        "id": "mascot",
+        "role": "Mascot photo asset",
+        "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/mascot-120dedc69e1d2c.webp",
+        "bytes": 82788,
+        "sha256": "120dedc69e1d2c7e0aab50b8067c02d3ad3a901d3b1aab072a43d41be6042bea",
+        "type": "image/webp"
+      },
+      {
+        "id": "montserrat-bold",
+        "role": "Montserrat bold licensed WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/montserrat-bold-f9d9e65b15372c.woff2",
+        "bytes": 18824,
+        "sha256": "f9d9e65b15372cebcafc3acd1e664a564c5c4b23278de4d5760de9a13c530371",
+        "type": "font/woff2"
+      },
+      {
+        "id": "hanken-regular",
+        "role": "Hanken regular licensed WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/hanken-regular-787b3fdd0b7e6d.woff2",
+        "bytes": 13460,
+        "sha256": "787b3fdd0b7e6d59ae7ce14ce7a41d1a44616584b4c919b527da951972d5d87d",
+        "type": "font/woff2"
+      },
+      {
+        "id": "hanken-semibold",
+        "role": "Hanken semibold licensed WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/hanken-semibold-58f23b7ae3e13b.woff2",
+        "bytes": 13780,
+        "sha256": "58f23b7ae3e13b21a4dca4c05360be87b3531d60fc1cbff89732cac8fb3019ae",
+        "type": "font/woff2"
+      },
+      {
+        "id": "handwritten",
+        "role": "Handwritten licensed WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/handwritten-84e79a16406aaa.woff2",
+        "bytes": 16096,
+        "sha256": "84e79a16406aaa9d2bc81583fa7e9f692ed0ad1612967a7deb5ef47f8c1fc6c5",
+        "type": "font/woff2"
+      }
+    ],
+    "prompt": "# Silvergrain Photo Lab — working design brief\nBuild a self-contained interactive fictional film photography studio, not a functional booking service. Make the visual language feel analogue and tactile: graphite-black background, restrained warm white text, tiny crimson lamp accents, bold geometric headline and clear Hanken copy. Use actual portrait images and one friendly film canister mascot. Compose a spacious headline and editorial story above six overlapping framed photographs, which rise from an implied pocket over a crisp straight divider. Below this, provide a compact lab index and a strong second headline, keeping the page readable and coherent at desktop and phone widths. Use CSS transforms for rotation/raise, subtle shadow and a short arrival transition. Each print must be a semantic button with its own name, description and note; focus or hover updates the story and lifts the print. Use horizontal swipe/scroll on mobile, desktop drag-and-drop to reorder and arrow keys to navigate. Do not require hover or dragging for access.\n\nClick/tap/keyboard activation opens the selected photograph in a full-screen modal darkroom. Preserve the selected print and return focus when it closes. Display a tilted paper with a cream/red border under warm red falloff, a concise explanation and a progress indicator. Implement the local developing mechanism using a 2D canvas and a soft radial brush into an alpha mask; accumulate/interpolate stamps as a pointer or finger travels over the printable area, use the mask to show desaturated warm-toned image details against unexposed paper, and keep the exposed portions persistent. An explicit Develop photo action finishes the remaining mask and transitions the lighting to neutral, full-color paper, then enables a reverse-side note. Keyboard Enter/Space should also develop or flip. The contact card opens directly with the mascot, a playful hop on tap, and an optional note. Accessible controls include close, return, turn over, visible focus, live progress and reduced-motion immediate development. Avoid overscroll and horizontal page overflow. Keep all image and font files local; include licensed-font notices; use no audio/video, payments, tracking or external services. Test the first print from pocket to partial development to finished photograph, then flip and close, with mouse and phone controls. Test all other prints and non-drag alternatives, and capture a real mid-reveal screenshot after the deployed site has fully loaded.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://silvergrain-photo-lab.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/photo-pocket-pop\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/rebuilt-site-preview-2ca82783e1c2dc.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/source-7c2a1ae2f00a77.zip\n- Darkroom photo asset: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/darkroom-2643b1aef68e05.webp\n- Camera photo asset: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/camera-b7f69200f5a421.webp\n- Negatives photo asset: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/negatives-2a41d9be5d8328.webp\n- Portrait photo asset: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/portrait-8369e038993eef.webp\n- Friends photo asset: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/friends-8c2ed6b82da55b.webp\n- Mascot photo asset: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/mascot-120dedc69e1d2c.webp\n- Montserrat bold licensed WOFF2 font: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/montserrat-bold-f9d9e65b15372c.woff2\n- Hanken regular licensed WOFF2 font: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/hanken-regular-787b3fdd0b7e6d.woff2\n- Hanken semibold licensed WOFF2 font: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/hanken-semibold-58f23b7ae3e13b.woff2\n- Handwritten licensed WOFF2 font: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/handwritten-84e79a16406aaa.woff2\n\nComponent notices: https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/silvergrain-photo-lab/media/rebuilt-site-preview-2ca82783e1c2dc.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 3,
+    "imageCount": 7,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/silvergrain-photo-lab.txt",
+    "noticeSource": "licenses/silvergrain-photo-lab.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Silvergrain Photo Lab",
+        "url": "https://silvergrain-photo-lab.neuronsarealsocool.chatgpt.site",
+        "note": "Lift a print, rub it under a simulated red lamp, develop it using the no-drag button, read the note and return to the pocket."
+      }
+    ],
+    "fileCount": 5,
+    "mediaStatus": "Independent responsive public photo-lab with six image assets, four licensed fonts, actual live screenshot of partially developed camera photograph, and exact runnable source. No audio, video or transactions."
+  },
+  {
     "id": "potting-shed-workwear",
     "title": "Potting Shed Workwear",
     "description": "A tactile fictional garden-workwear shop with a swaying garment rail, six interactive outfits and an animated tote basket.",
