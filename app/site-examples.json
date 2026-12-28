@@ -139,5 +139,12 @@
       "url": "https://winterglass-atelier.neuronsarealsocool.chatgpt.site",
       "note": "Discover three ornaments and try the local demo basket."
     }
+  ],
+  "cellular-observatory": [
+    {
+      "label": "Explore Cellular Observatory",
+      "url": "https://cellular-observatory.neuronsarealsocool.chatgpt.site",
+      "note": "Explore the drifting 3D cells, catalogue filters and illustrative sample profile."
+    }
   ]
 }

@@ -1,5 +1,89 @@
 [
   {
+    "id": "cellular-observatory",
+    "title": "Cellular Observatory",
+    "description": "An immersive fictional laboratory design study with animated 3D cells, a sample dashboard and interactive catalogue.",
+    "category": "Interactive",
+    "tags": [
+      "Three.js",
+      "Scroll-driven 3D",
+      "Science visualisation"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/rebuilt-site-preview-0c86876261d314.jpg",
+        "bytes": 63706,
+        "sha256": "0c86876261d3148923f2831f6486fcbd72915bf7d4a3badc07177d761af99fa7",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/source-c079b5c1c61967.zip",
+        "bytes": 553353,
+        "sha256": "c079b5c1c619670de1af8ab18bd602ebc61d5dee503d632565e95969b5b4884c",
+        "type": "application/zip"
+      },
+      {
+        "id": "test-icon-atlas",
+        "role": "Test icon atlas WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/test-icon-atlas-7a61beece378e6.webp",
+        "bytes": 210788,
+        "sha256": "7a61beece378e608f0b8680d56752ab1bcef95c1014c1e25677130de29f35910",
+        "type": "image/webp"
+      },
+      {
+        "id": "instrument-serif",
+        "role": "Instrument Serif WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/instrument-serif-5eb09b5ac0e28b.woff2",
+        "bytes": 21032,
+        "sha256": "5eb09b5ac0e28b67c2f041c8ba6d244604ca0c0980d65912ab2d47fed84ddc31",
+        "type": "font/woff2"
+      },
+      {
+        "id": "manrope-latin",
+        "role": "Manrope Latin WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/manrope-latin-8c2def024c1bf3.woff2",
+        "bytes": 24532,
+        "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+        "type": "font/woff2"
+      },
+      {
+        "id": "manrope-cyrillic",
+        "role": "Manrope Cyrillic WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/manrope-cyrillic-447c49583b1b73.woff2",
+        "bytes": 14352,
+        "sha256": "447c49583b1b735cc6f566151db1d24354cec41076c55dd98455cfbde9e806c1",
+        "type": "font/woff2"
+      }
+    ],
+    "prompt": "# Cellular Observatory — interactive fictional laboratory concept\n\nConstruct a polished, responsive single-page visual design study around procedural red blood cells. The subject is a stylized scientific visualization, not a real laboratory, diagnosis tool, or clinical advice. Use a deep plum-black hero with a central ruby cell and a field of tumbling smaller biconcave cells streaming toward the camera. Overlay a restrained focus frame and labels; use a large elegant serif heading, compact pill navigation, translucent sample-profile card with clearly fictional demonstration values and a small animated column chart. Move the camera gently in response to pointer location and scroll; keep the hero stage sticky through the first 160vh of the document, scale the scene out and inset the hero into a white frame as the visitor scrolls. Respect reduced motion and provide an independently authored canvas fallback if WebGL is unavailable.\n\nUse a locally pinned Three.js module to model a smooth biconcave lathed disc. Create shared geometry and physical materials, red edge light, soft key and blue-grey rim lighting, varying rotations/depth, subtle dust. Use a seeded distribution of around 50 cells; reuse cells when they pass out of camera range. Avoid allocating meshes per frame. The hero cell should remain recognizable and behind text, and UI should stay readable. Use Instrument Serif for display and Manrope for body; locally supplied licensed WOFF2 assets. Use the supplied 4×4 test icon atlas as CSS background sprites. \nContinue into a bright paper-like white editorial About section, 15 example catalogue cards grouped by category, live client-side search/filter, two illustrative membership plan cards and keyboard-accessible FAQ using details/summary. Example cards must not recommend medical tests or make medical accuracy claims; selecting a test only shows a nonclinical explanation of the prototype interaction. No booking, personal data, payment or network submission. Preserve clear demo notices and contrast in both directions. Responsive design: compact top nav, stack hero profile under main heading on narrow screens, cards two or one columns, no horizontal overflow. Verify desktop/mobile, hero pointer and scroll, filter, reset, plan details, FAQ, WebGL/fallback, keyboard focus and assets. \n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://cellular-observatory.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/blood-lab\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/cellular-observatory/media/rebuilt-site-preview-0c86876261d314.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/cellular-observatory/media/source-c079b5c1c61967.zip\n- Test icon atlas WebP: https://lapis-slate-xvar.here.now/library/cellular-observatory/media/test-icon-atlas-7a61beece378e6.webp\n- Instrument Serif WOFF2 font: https://lapis-slate-xvar.here.now/library/cellular-observatory/media/instrument-serif-5eb09b5ac0e28b.woff2\n- Manrope Latin WOFF2 font: https://lapis-slate-xvar.here.now/library/cellular-observatory/media/manrope-latin-8c2def024c1bf3.woff2\n- Manrope Cyrillic WOFF2 font: https://lapis-slate-xvar.here.now/library/cellular-observatory/media/manrope-cyrillic-447c49583b1b73.woff2\n\nComponent notices: https://lapis-slate-xvar.here.now/library/cellular-observatory/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/cellular-observatory/media/rebuilt-site-preview-0c86876261d314.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 3,
+    "imageCount": 2,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/cellular-observatory.txt",
+    "noticeSource": "licenses/cellular-observatory.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Cellular Observatory",
+        "url": "https://cellular-observatory.neuronsarealsocool.chatgpt.site",
+        "note": "Explore the drifting 3D cells, catalogue filters and illustrative sample profile."
+      }
+    ],
+    "fileCount": 4,
+    "mediaStatus": "Independently built public 3D cellular visualisation and searchable illustrative catalogue; actual live screenshot, runnable source ZIP, original icon atlas, three licensed fonts. Fictional example only, no medical services, music or video."
+  },
+  {
     "id": "winterglass-atelier",
     "title": "Winterglass Atelier",
     "description": "A winter ornament showroom with scroll-led 3D product chapters, actual product imagery and an interactive local demo basket.",
