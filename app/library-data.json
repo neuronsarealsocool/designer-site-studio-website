@@ -1,5 +1,121 @@
 [
   {
+    "id": "marblelight-gallery",
+    "title": "Marblelight Gallery",
+    "description": "A spatial museum salon with three rotatable marble photographic reliefs, frosted glass, detail notes, room expansion and a local study book.",
+    "category": "Interactive",
+    "tags": [
+      "Spatial interface",
+      "Photo relief",
+      "Museum experience"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/rebuilt-site-preview-1a2a9b252a7dcc.jpg",
+        "bytes": 204681,
+        "sha256": "1a2a9b252a7dcc076b420a7c0f27fa4f4c9d476f22e20f0838e38014bc1ffb83",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/source-9bd31ed2a5fdf6.zip",
+        "bytes": 894002,
+        "sha256": "9bd31ed2a5fdf6c14df2b79466b33de8249112cf5ecb6430458e2be0832a47f4",
+        "type": "application/zip"
+      },
+      {
+        "id": "room",
+        "role": "Room optimized visual still",
+        "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/room-6b9a20518882f9.webp",
+        "bytes": 451122,
+        "sha256": "6b9a20518882f9956bf9618fcfeec74ffb542632e7db6a4726d578dc50f96031",
+        "type": "image/webp"
+      },
+      {
+        "id": "portrait",
+        "role": "Portrait optimized visual still",
+        "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/portrait-b52588b32ae02b.webp",
+        "bytes": 84712,
+        "sha256": "b52588b32ae02b4da5690085998b592c1ffee8996e4e2348ce512f94b106cc99",
+        "type": "image/webp"
+      },
+      {
+        "id": "lantern",
+        "role": "Lantern optimized visual still",
+        "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/lantern-7fd6b8141c215e.webp",
+        "bytes": 137616,
+        "sha256": "7fd6b8141c215eb8f3db3c010ff602a447a70199edc27d75860631a9b0d485ce",
+        "type": "image/webp"
+      },
+      {
+        "id": "reader",
+        "role": "Reader optimized visual still",
+        "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/reader-8195ea38e82e46.webp",
+        "bytes": 76326,
+        "sha256": "8195ea38e82e460dae1967e31686be5d6f75a9d022cce1df151b6658e99a4dbb",
+        "type": "image/webp"
+      },
+      {
+        "id": "shepherd",
+        "role": "Shepherd optimized visual still",
+        "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/shepherd-839e7ccf6997ab.webp",
+        "bytes": 108560,
+        "sha256": "839e7ccf6997ab77259951176bd741b7ea6e4347bb4b6e43105e232e5e9ba82c",
+        "type": "image/webp"
+      },
+      {
+        "id": "poppins-400",
+        "role": "Poppins 400 licensed WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/poppins-400-3dc5d0c52428fe.woff2",
+        "bytes": 7900,
+        "sha256": "3dc5d0c52428fe1696264907a1054ebbaac07f8cbe45832c105f819c2ae397c0",
+        "type": "font/woff2"
+      },
+      {
+        "id": "poppins-500",
+        "role": "Poppins 500 licensed WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/poppins-500-289e0afc8be731.woff2",
+        "bytes": 7740,
+        "sha256": "289e0afc8be731a86822349e54557296f145926496bd2138db1bac0db77f77a2",
+        "type": "font/woff2"
+      },
+      {
+        "id": "poppins-600",
+        "role": "Poppins 600 licensed WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/poppins-600-872e862918591a.woff2",
+        "bytes": 7992,
+        "sha256": "872e862918591a9e824dc03ed92f05729435ffbb8ebbb10eff7eda26592b1798",
+        "type": "font/woff2"
+      }
+    ],
+    "prompt": "# Marblelight Gallery — spatial sculpture study\n\nCreate a responsive, self-contained virtual museum salon for a fictional classical marble collection. Design for a rich full-viewport photographic room, warm limestone palette and quiet spatial-computing glass. The visitor should immediately see a large sculpture on the floor in context, flanked by two smaller frosted glass selection cards. Use a small serif headline, Poppins for UI and unobtrusive historical labels. The five permitted generated still images are the actual gallery backdrop, curator portrait and three detailed marble studies.\n\nImplement a dimensional photographic relief, explicitly labeled as a relief study rather than a scan, using 21 independently translated image planes separated in depth with CSS perspective and preserve-3d. Both faces retain the original image and internal planes gently darken to communicate thickness. Drag or touch the centerpiece to rotate continuously, or use an accessible angle slider and arrow keys. The relief and angle indicator stay in sync modulo 360. Backward/forward controls, the three selectors and side cards switch through all studies; update their descriptive material, period, title and hotspot. A small detail marker opens an interpretive note. The setting is intentionally fictional. Save and remove studies in a browser-local study book; there are no server submissions. Glass density is adjustable.\n\nOn Expand room, smooth the backdrop with an anchored photographic scale and shift the centerpiece forward while fading supporting panels. Return reverses the transition. This is an independent still-image camera simulation, not the original video dolly or turntable footage. Do not fetch source video or audio. Use reduced-motion media queries, readable contrast, keyboard focus, semantic controls, mobile portrait layout with readable details and no overflow, and landscape layouts preserving controls. All assets are local in the runnable archive. No frameworks or external scripts. Test switching, wrap, dragging, angle controls, detail, saving/removing, expansion return and phone layouts. Use a screenshot from the actual finished public demo as the cover.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://marblelight-gallery.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/sculpture-gallery\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/rebuilt-site-preview-1a2a9b252a7dcc.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/source-9bd31ed2a5fdf6.zip\n- Room optimized visual still: https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/room-6b9a20518882f9.webp\n- Portrait optimized visual still: https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/portrait-b52588b32ae02b.webp\n- Lantern optimized visual still: https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/lantern-7fd6b8141c215e.webp\n- Reader optimized visual still: https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/reader-8195ea38e82e46.webp\n- Shepherd optimized visual still: https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/shepherd-839e7ccf6997ab.webp\n- Poppins 400 licensed WOFF2 font: https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/poppins-400-3dc5d0c52428fe.woff2\n- Poppins 500 licensed WOFF2 font: https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/poppins-500-289e0afc8be731.woff2\n- Poppins 600 licensed WOFF2 font: https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/poppins-600-872e862918591a.woff2\n\nComponent notices: https://lapis-slate-xvar.here.now/library/marblelight-gallery/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/marblelight-gallery/media/rebuilt-site-preview-1a2a9b252a7dcc.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 3,
+    "imageCount": 6,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/marblelight-gallery.txt",
+    "noticeSource": "licenses/marblelight-gallery.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Marblelight Gallery",
+        "url": "https://marblelight-gallery.neuronsarealsocool.chatgpt.site",
+        "note": "Browse three marble relief studies, turn each around, open the room and save your favourite studies."
+      }
+    ],
+    "fileCount": 4,
+    "mediaStatus": "Independent responsive spatial sculpture salon, five optimized still images, three licensed Poppins fonts, photographed relief-layer rotation, actual live screenshot and runnable source. No original video or audio, scans or transactions."
+  },
+  {
     "id": "thread-and-bloom",
     "title": "Thread & Bloom",
     "description": "A handmade floral showcase with six crochet bouquet palettes, knitted ribbon transitions, drifting petals and a scroll-led gallery gathering.",
