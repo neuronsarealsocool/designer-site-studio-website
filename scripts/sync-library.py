@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'softwave-sound-studio':('Interactive','A tactile one-screen studio identity with a real-time furry ring, four colour moods, frosted glass and locally interactive controls.',['WebGL2','Procedural graphics','Interactive branding'],'rebuilt public Site thumbnail',None,None),
 'willowglass-memory-pond':('Interactive','An immersive scroll descent into a spiral of photographs, ending at a peaceful koi pond where visitors collect nine floating memories.',['Scroll journey','Three.js','Interactive photography'],'rebuilt public Site thumbnail',None,None),
 'silvergrain-photo-lab':('Interactive','An interactive fictional analogue film lab where visitors lift prints from a pocket, develop them under red light, and turn them over to reveal handwritten stories.',['Interactive photography','Canvas reveal','Editorial'],'rebuilt public Site thumbnail',None,None),
 'potting-shed-workwear':('Commerce','A tactile fictional garden-workwear shop with a swaying garment rail, six interactive outfits and an animated tote basket.',['2D cut-outs','Interactive product rail','Commerce'],'rebuilt public Site thumbnail',None,None),
