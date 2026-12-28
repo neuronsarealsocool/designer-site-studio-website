@@ -1,5 +1,153 @@
 [
   {
+    "id": "thread-and-bloom",
+    "title": "Thread & Bloom",
+    "description": "A handmade floral showcase with six crochet bouquet palettes, knitted ribbon transitions, drifting petals and a scroll-led gallery gathering.",
+    "category": "Commerce",
+    "tags": [
+      "Product carousel",
+      "Scroll journey",
+      "Textile motion"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/rebuilt-site-preview-bc73e279a9a7f7.jpg",
+        "bytes": 123713,
+        "sha256": "bc73e279a9a7f7518a389bc0ef226c559b7feb70328dd9fd0392f12853d785bb",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/source-85f76d6bdee27a.zip",
+        "bytes": 4037862,
+        "sha256": "85f76d6bdee27aaa6b0b7ab8b22eb9b860c7f114888a23a641e19c5a755ab49d",
+        "type": "application/zip"
+      },
+      {
+        "id": "rose",
+        "role": "Rose optimized floral/knit asset",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/rose-0df263acecccf9.webp",
+        "bytes": 438046,
+        "sha256": "0df263acecccf93f617c86dbacbc374ba11cb1eb696c3bd5478cb2f4486be6ee",
+        "type": "image/webp"
+      },
+      {
+        "id": "tulip",
+        "role": "Tulip optimized floral/knit asset",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/tulip-3e415fa2fcd072.webp",
+        "bytes": 301876,
+        "sha256": "3e415fa2fcd072780b99af9f634a2a89a4504efab0c8d36269bf3c160d94e22b",
+        "type": "image/webp"
+      },
+      {
+        "id": "daisy",
+        "role": "Daisy optimized floral/knit asset",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/daisy-2b471cab58b130.webp",
+        "bytes": 269184,
+        "sha256": "2b471cab58b130d1360bc5267e3383a9b98ae0785665d2c5991521cbd671a9fb",
+        "type": "image/webp"
+      },
+      {
+        "id": "lavender",
+        "role": "Lavender optimized floral/knit asset",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/lavender-29cc88a3e362e9.webp",
+        "bytes": 337938,
+        "sha256": "29cc88a3e362e90fa109c2eb3657d8f82b3fc7690452ca8072be324946490ce4",
+        "type": "image/webp"
+      },
+      {
+        "id": "sunflower",
+        "role": "Sunflower optimized floral/knit asset",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/sunflower-ff5e90992ee32b.webp",
+        "bytes": 296942,
+        "sha256": "ff5e90992ee32b54d78159cb8c1eeb0f6c56f82a01b6b34077464a23111982ee",
+        "type": "image/webp"
+      },
+      {
+        "id": "bluebell",
+        "role": "Bluebell optimized floral/knit asset",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/bluebell-c1ec4e399a01ea.webp",
+        "bytes": 283078,
+        "sha256": "c1ec4e399a01ea68e26cd58ab3d75c6542f349dcf6b2ee28e88ffeceb01a4300",
+        "type": "image/webp"
+      },
+      {
+        "id": "petals",
+        "role": "Petals optimized floral/knit asset",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/petals-1230df24d554e7.webp",
+        "bytes": 357486,
+        "sha256": "1230df24d554e73454ee072f700a3914a5a6744d80ab51b4ec12af000069f88b",
+        "type": "image/webp"
+      },
+      {
+        "id": "big",
+        "role": "Big optimized floral/knit asset",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/big-329b31b1d72a86.webp",
+        "bytes": 678578,
+        "sha256": "329b31b1d72a86c74e3fd3b3b55562b8286daaebfc650cea0b4af85651a90952",
+        "type": "image/webp"
+      },
+      {
+        "id": "knit",
+        "role": "Knit optimized floral/knit asset",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/knit-146e2d51600c6f.webp",
+        "bytes": 78508,
+        "sha256": "146e2d51600c6f597add2935b46895ad7c9c6ca2427a008cce4f88b1b574182e",
+        "type": "image/webp"
+      },
+      {
+        "id": "newsreader",
+        "role": "Newsreader licensed WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/newsreader-6e4f2958c3a7c4.woff2",
+        "bytes": 132000,
+        "sha256": "6e4f2958c3a7c4a80acde4e5a679abe7e01bc1e30b92be3c7a8b696ef401d101",
+        "type": "font/woff2"
+      },
+      {
+        "id": "newsreader-italic",
+        "role": "Newsreader italic licensed WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/newsreader-italic-5dfcd10d24af8c.woff2",
+        "bytes": 146872,
+        "sha256": "5dfcd10d24af8c82927ba57f7983dd997f7b200594c09c35a1b1ed9fc4597506",
+        "type": "font/woff2"
+      },
+      {
+        "id": "instrument-sans",
+        "role": "Instrument sans licensed WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/instrument-sans-2ee17598a98d8a.woff2",
+        "bytes": 30092,
+        "sha256": "2ee17598a98d8a59e4df8152d015bec9ab8e4d5672cc0ab42bef806b568e3971",
+        "type": "font/woff2"
+      }
+    ],
+    "prompt": "# Thread & Bloom — Crochet bouquet collection\nBuild a warm editorial retail concept for six fictional handmade crochet bouquets. The visitor browses naturally styled cutout imagery, then gathers a collection in a scroll-led finale. Implement in semantic HTML, CSS and JavaScript, with no backend and no actual transaction. The precise neutral imagery is supplied as nine RGBA source optimizations: six bouquet cutouts (rose, tulip, daisy, lavender, sunflower and bluebell), small petal sheet, large petal sheet and knitted textile. Crop each sheet into its proportional 4×3 and 2×2 cells without cutting the subjects; trim only transparent margins. Use the licensed Newsreader regular/italic and Instrument Sans WOFF2 fonts.\nOpen with a 1.6–2.1-second growing rose assembled from layered large petal crops with a golden-angle arrangement. Scale outward then dissolve into the first slide; skip immediately on button, keyboard, or reduced-motion preference. The first slide is raspberry red, the subsequent slides blush, cream, lavender, honey and periwinkle. Each has a giant muted italic floral name behind the central bouquet, subtle floor shadow, a few gently drifting individual petals, a compact top navbar, a strong three-line editorial headline and short composition note. Use independently authored titles. Make the bouquet and background transition together; a curved knitted ribbon sweeps over the incoming bouquet then slips away. Use an SVG path textured with the supplied knit tile and animation via CSS, not video. Pause the automatic slideshow on interaction or reduced motion; provide previous/next controls, six slide indicators, pause/play, arrow keys and local-only bouquet selection. Keep controls readable at all widths.\nUse a second long chapter with a sticky stage that gathers all six bouquets from staggered positions into an orderly row as scroll progress reaches one. Shift from a headline about handmade flowers to a closing line about enduring blooms. On phone, settle into a 3×2 arrangement instead of compressing six bouquets into a narrow row. A standard scroll fallback keeps all products accessible even if sticky motion is unavailable; reduced motion presents the final arrangement without transforms. Each bouquet can be selected to reveal its composition and toggle inclusion in a local concept basket. Show a basket count and clearly label the local-only selection, with no external purchase, stock or delivery claims.\nTest: intro skip, automatic pause/resume, all six palettes, previous/next wrap, arrows, active indicator, ribbon animation, reduced motion, collection link, scroll forward/reverse, bouquet selection and basket remove, images loaded and desktop / portrait / short landscape overflow. Keep the source assets, derivative cells, readable prompt and license notices in runnable ZIP. Use actual screenshot of public site, not source preview.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://thread-and-bloom.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/bouquet-ribbon-slider\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/rebuilt-site-preview-bc73e279a9a7f7.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/source-85f76d6bdee27a.zip\n- Rose optimized floral/knit asset: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/rose-0df263acecccf9.webp\n- Tulip optimized floral/knit asset: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/tulip-3e415fa2fcd072.webp\n- Daisy optimized floral/knit asset: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/daisy-2b471cab58b130.webp\n- Lavender optimized floral/knit asset: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/lavender-29cc88a3e362e9.webp\n- Sunflower optimized floral/knit asset: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/sunflower-ff5e90992ee32b.webp\n- Bluebell optimized floral/knit asset: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/bluebell-c1ec4e399a01ea.webp\n- Petals optimized floral/knit asset: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/petals-1230df24d554e7.webp\n- Big optimized floral/knit asset: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/big-329b31b1d72a86.webp\n- Knit optimized floral/knit asset: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/knit-146e2d51600c6f.webp\n- Newsreader licensed WOFF2 font: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/newsreader-6e4f2958c3a7c4.woff2\n- Newsreader italic licensed WOFF2 font: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/newsreader-italic-5dfcd10d24af8c.woff2\n- Instrument sans licensed WOFF2 font: https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/instrument-sans-2ee17598a98d8a.woff2\n\nComponent notices: https://lapis-slate-xvar.here.now/library/thread-and-bloom/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/thread-and-bloom/media/rebuilt-site-preview-bc73e279a9a7f7.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 3,
+    "imageCount": 10,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/thread-and-bloom.txt",
+    "noticeSource": "licenses/thread-and-bloom.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Thread & Bloom",
+        "url": "https://thread-and-bloom.neuronsarealsocool.chatgpt.site",
+        "note": "Browse six knit-flower bouquets, watch the ribbon sweep and gather your own local concept bunch."
+      }
+    ],
+    "fileCount": 4,
+    "mediaStatus": "Independent responsive crochet bouquet carousel, nine optimized source images, local proportional crop derivatives, three licensed fonts, actual live screenshot and exact runnable source. No music, recordings, videos or transactions."
+  },
+  {
     "id": "softwave-sound-studio",
     "title": "Softwave Sound Studio",
     "description": "A tactile one-screen studio identity with a real-time furry ring, four colour moods, frosted glass and locally interactive controls.",
