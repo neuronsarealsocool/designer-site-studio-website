@@ -146,5 +146,12 @@
       "url": "https://cellular-observatory.neuronsarealsocool.chatgpt.site",
       "note": "Explore the drifting 3D cells, catalogue filters and illustrative sample profile."
     }
+  ],
+  "marginalia-book-archive": [
+    {
+      "label": "Explore Marginalia Book Archive",
+      "url": "https://marginalia-book-archive.neuronsarealsocool.chatgpt.site",
+      "note": "Browse twelve hardbacks, switch shelf layouts, rotate and open a volume, and try its silent reading sample."
+    }
   ]
 }

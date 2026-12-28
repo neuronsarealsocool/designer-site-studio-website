@@ -1,5 +1,177 @@
 [
   {
+    "id": "marginalia-book-archive",
+    "title": "Marginalia Book Archive",
+    "description": "A tactile 3D archive of twelve fictional hardbacks, interactive wave and shelf views, hinged covers and silent reading samples.",
+    "category": "Interactive",
+    "tags": [
+      "Three.js",
+      "Interactive 3D",
+      "Editorial archive"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/rebuilt-site-preview-9a3325f3d62704.jpg",
+        "bytes": 90774,
+        "sha256": "9a3325f3d62704802a11697a2979de156525943fc084f19f549ef882d4c2e64e",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/source-32d462ae3c4fe5.zip",
+        "bytes": 1846347,
+        "sha256": "32d462ae3c4fe5a355730aa2842275797cf522b07dcffbaa1180aa2510b52bd8",
+        "type": "application/zip"
+      },
+      {
+        "id": "cover-01",
+        "role": "Fictional book cover 01 WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-01-9a3da242c538e1.webp",
+        "bytes": 77082,
+        "sha256": "9a3da242c538e188a519d25abd93502b924eb5e887f98ce6de538065c8af40c0",
+        "type": "image/webp"
+      },
+      {
+        "id": "cover-02",
+        "role": "Fictional book cover 02 WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-02-93dcaa4fde21a4.webp",
+        "bytes": 83796,
+        "sha256": "93dcaa4fde21a4488102916a884bd0255fea0c977121f4980155c09fb4614273",
+        "type": "image/webp"
+      },
+      {
+        "id": "cover-03",
+        "role": "Fictional book cover 03 WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-03-b1adde45dea323.webp",
+        "bytes": 251472,
+        "sha256": "b1adde45dea3234f2de0d4c37952e0907d5c6a4e69f9def399bcf610e44ffc55",
+        "type": "image/webp"
+      },
+      {
+        "id": "cover-04",
+        "role": "Fictional book cover 04 WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-04-773181a6da292d.webp",
+        "bytes": 64704,
+        "sha256": "773181a6da292db0873f353b18bd05a8e399d7af48fa170ddcf0f1c70a221727",
+        "type": "image/webp"
+      },
+      {
+        "id": "cover-05",
+        "role": "Fictional book cover 05 WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-05-392a5f288b8e1b.webp",
+        "bytes": 192564,
+        "sha256": "392a5f288b8e1b7f02d8aea3e4dcdf083ad97e2afe18c3a40dacd82fb3321aa1",
+        "type": "image/webp"
+      },
+      {
+        "id": "cover-06",
+        "role": "Fictional book cover 06 WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-06-65dd723a2161b0.webp",
+        "bytes": 141222,
+        "sha256": "65dd723a2161b08f04f33b565242895581a785d6e0e637fb3b98dc4c6401c6af",
+        "type": "image/webp"
+      },
+      {
+        "id": "cover-07",
+        "role": "Fictional book cover 07 WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-07-013cfc283c6941.webp",
+        "bytes": 34488,
+        "sha256": "013cfc283c6941de27a9a1aa107a6eeab62a0e198ff673bd83a8965f0161a18d",
+        "type": "image/webp"
+      },
+      {
+        "id": "cover-08",
+        "role": "Fictional book cover 08 WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-08-af5c290122ea06.webp",
+        "bytes": 222522,
+        "sha256": "af5c290122ea06c22b7103313f02694c664b28d2610b8991341336f1f09aadbd",
+        "type": "image/webp"
+      },
+      {
+        "id": "cover-09",
+        "role": "Fictional book cover 09 WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-09-83c1b2f89d793f.webp",
+        "bytes": 195262,
+        "sha256": "83c1b2f89d793f91f861e3539787af4a983d69d38489312c42bb341174911e8a",
+        "type": "image/webp"
+      },
+      {
+        "id": "cover-10",
+        "role": "Fictional book cover 10 WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-10-bc84ddb00d31d9.webp",
+        "bytes": 72098,
+        "sha256": "bc84ddb00d31d9297df3dcaa6f5e4e1895c18aa8fd37efafc04a163dea360c95",
+        "type": "image/webp"
+      },
+      {
+        "id": "cover-11",
+        "role": "Fictional book cover 11 WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-11-c5b50c89ff220b.webp",
+        "bytes": 8106,
+        "sha256": "c5b50c89ff220b84053d66e7cbf58816ae3b1b1902e5ad835c803d1075b2fb1d",
+        "type": "image/webp"
+      },
+      {
+        "id": "cover-12",
+        "role": "Fictional book cover 12 WebP",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-12-ecb38a57b4964a.webp",
+        "bytes": 85006,
+        "sha256": "ecb38a57b4964a6a147c9291b4839cfa338350cef023b4614fd075e219062784",
+        "type": "image/webp"
+      },
+      {
+        "id": "caveat",
+        "role": "Caveat WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/caveat-c5e74a40a3772b.woff2",
+        "bytes": 51068,
+        "sha256": "c5e74a40a3772bf2ac4b8a051b066a2ac12247e3d8eda18aa8ea320112fd59a1",
+        "type": "font/woff2"
+      },
+      {
+        "id": "inter-tight",
+        "role": "Inter Tight WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/inter-tight-83d548cd73ef2e.woff2",
+        "bytes": 44916,
+        "sha256": "83d548cd73ef2e039167db3adb5ea9d7a7870466ffc8a162c9820bc348938aaf",
+        "type": "font/woff2"
+      },
+      {
+        "id": "jetbrains-mono",
+        "role": "JetBrains Mono WOFF2 font",
+        "url": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/jetbrains-mono-2c32b9b3ee358c.woff2",
+        "bytes": 31340,
+        "sha256": "2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4",
+        "type": "font/woff2"
+      }
+    ],
+    "prompt": "# Marginalia Book Archive — independent interactive editorial build\n\nCreate a tactile collection of twelve invented hardback books, with a midnight-charcoal editorial stage, lime-yellow catalogue marker, restrained technical labels and a substantial display title. Use the twelve corresponding approved cover images in their original aspect ratio; give each distinct cloth spine, physical page edges and cover-board thickness. Keep the gallery an immersive first screen rather than a grid of generic cards. Use flowing diagonal display books with a clearly highlighted active volume and a selectable shelf view of standing spines. Render procedural three-dimensional book meshes with locally pinned Three.js and provide a fully functional independent CSS 3D fallback for unsupported WebGL. Soft key, ambient and cool fill lights should reveal page edges and make the cover images legible. Use Inter Tight, JetBrains Mono and Caveat from the supplied licensed fonts. Preserve necessary notices in source files, not an unnecessary visible corner link.\n\nProvide a snapped horizontal navigation model: wheel or trackpad, drag, prev/next controls, arrow keys, year rail and a complete accessible catalogue index all select the same active book. The highlighted volume draws toward the visitor; title, author, year, genre, page count and brief original synopsis update together. A prominent Open volume action selects a dedicated detail state; allow a complete rotation via dragging and left/right buttons, a cover hinged at the spine that opens onto a fictional title page, and return to the gallery without losing the active title. The shelf must transform into its real spine-out view. A shuffle chooses a different book. Selection, mode and expanded state are accessible without pointer input.\n\nDetail view is a scrollable editorial continuation. Provide an original short fictional excerpt for each title with a silent 24-second reading simulation, a waveform timeline, elapsed time, play/pause, restart and stop, and seek via keyboard or mouse. No downloaded audio, synthesized music or protected music. Include a descriptive metadata table and oversized fit-to-width title. All titles, authors, dates and publishers are demonstrative fictional content; do not imply an actual book sale or publication. Provide an about/index dialog, close on Escape, and restore focus. Support reduced-motion mode, slow hardware, viewport resize, portrait touch and short landscape layouts without horizontal overflow. Test all twelve cover loads, wave/shelf, keyboard, index, opening/closing cover, rotation, sample timer, reset and back navigation in the actual public demo. Assets stay local in the runnable source.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://marginalia-book-archive.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/book-archive\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/rebuilt-site-preview-9a3325f3d62704.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/source-32d462ae3c4fe5.zip\n- Fictional book cover 01 WebP: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-01-9a3da242c538e1.webp\n- Fictional book cover 02 WebP: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-02-93dcaa4fde21a4.webp\n- Fictional book cover 03 WebP: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-03-b1adde45dea323.webp\n- Fictional book cover 04 WebP: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-04-773181a6da292d.webp\n- Fictional book cover 05 WebP: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-05-392a5f288b8e1b.webp\n- Fictional book cover 06 WebP: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-06-65dd723a2161b0.webp\n- Fictional book cover 07 WebP: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-07-013cfc283c6941.webp\n- Fictional book cover 08 WebP: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-08-af5c290122ea06.webp\n- Fictional book cover 09 WebP: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-09-83c1b2f89d793f.webp\n- Fictional book cover 10 WebP: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-10-bc84ddb00d31d9.webp\n- Fictional book cover 11 WebP: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-11-c5b50c89ff220b.webp\n- Fictional book cover 12 WebP: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/cover-12-ecb38a57b4964a.webp\n- Caveat WOFF2 font: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/caveat-c5e74a40a3772b.woff2\n- Inter Tight WOFF2 font: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/inter-tight-83d548cd73ef2e.woff2\n- JetBrains Mono WOFF2 font: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/jetbrains-mono-2c32b9b3ee358c.woff2\n\nComponent notices: https://lapis-slate-xvar.here.now/library/marginalia-book-archive/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/marginalia-book-archive/media/rebuilt-site-preview-9a3325f3d62704.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 3,
+    "imageCount": 13,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/marginalia-book-archive.txt",
+    "noticeSource": "licenses/marginalia-book-archive.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Marginalia Book Archive",
+        "url": "https://marginalia-book-archive.neuronsarealsocool.chatgpt.site",
+        "note": "Browse twelve hardbacks, switch shelf layouts, rotate and open a volume, and try its silent reading sample."
+      }
+    ],
+    "fileCount": 4,
+    "mediaStatus": "Independent public WebGL/CSS 3D book collection, actual live screenshot, exact runnable source, twelve original cover derivatives and three licensed fonts. Fictional books, no music or audio."
+  },
+  {
     "id": "cellular-observatory",
     "title": "Cellular Observatory",
     "description": "An immersive fictional laboratory design study with animated 3D cells, a sample dashboard and interactive catalogue.",

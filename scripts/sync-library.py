@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'marginalia-book-archive':('Interactive','A tactile 3D archive of twelve fictional hardbacks, interactive wave and shelf views, hinged covers and silent reading samples.',['Three.js','Interactive 3D','Editorial archive'],'rebuilt public Site thumbnail',None,None),
 'cellular-observatory':('Interactive','An immersive fictional laboratory design study with animated 3D cells, a sample dashboard and interactive catalogue.',['Three.js','Scroll-driven 3D','Science visualisation'],'rebuilt public Site thumbnail',None,None),
 'winterglass-atelier':('Commerce','A winter ornament showroom with scroll-led 3D product chapters, actual product imagery and an interactive local demo basket.',['Three.js','Scroll-driven 3D','Commerce'],'rebuilt public Site thumbnail',None,None),
 'pearl-hearing-studio':('Interactive','A cinematic 3D product journey from a pearl charging case to touch controls and a glowing precision core.',['Three.js','Scroll-driven 3D','Product reveal'],'rebuilt public Site thumbnail',None,None),
