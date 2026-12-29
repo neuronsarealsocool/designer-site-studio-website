@@ -202,5 +202,12 @@
       "url": "https://kinetic-brief.neuronsarealsocool.chatgpt.site",
       "note": "Browse ten product concepts, drag to focus, play the collection and save a local creative brief."
     }
+  ],
+  "morrow-korea": [
+    {
+      "label": "Explore Morrow Korea",
+      "url": "https://morrow-korea.neuronsarealsocool.chatgpt.site",
+      "note": "Explore the illustrated three-chapter route, navigate by keyboard and save an itinerary locally."
+    }
   ]
 }
