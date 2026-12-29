@@ -1,5 +1,137 @@
 [
   {
+    "id": "kinetic-brief",
+    "title": "Kinetic Brief Studio",
+    "description": "A tactile curved reel of ten original illustrated product concepts, drag and keyboard navigation, optional stepping, and locally saved creative briefs.",
+    "category": "Interactive",
+    "tags": [
+      "Curved carousel",
+      "Product concepts",
+      "Creative direction"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/rebuilt-site-preview-d28719c82d4dfc.jpg",
+        "bytes": 108527,
+        "sha256": "d28719c82d4dfc4b9722b827a8241df087bbbac9f7f8fa13524f7ea63141e15c",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/source-969a2be1768df8.zip",
+        "bytes": 16407,
+        "sha256": "969a2be1768df88f3bea1b36c42eb6b199bbdd2d5c8e2253626a970d2cbfcef4",
+        "type": "application/zip"
+      },
+      {
+        "id": "concept-01",
+        "role": "Original product illustration 01",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-01-9fb640f383a2db.svg",
+        "bytes": 2040,
+        "sha256": "9fb640f383a2db87fa2b1c842e1b683f1b303b3b3a9837789d3a9067601d7853",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "concept-02",
+        "role": "Original product illustration 02",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-02-f9fd853f244730.svg",
+        "bytes": 1955,
+        "sha256": "f9fd853f2447306a14f2fda8bab88f8858ef76c09568e461636c976d03b9f4e1",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "concept-03",
+        "role": "Original product illustration 03",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-03-86444e361f1442.svg",
+        "bytes": 2051,
+        "sha256": "86444e361f14425f527a78bced29b2bacd4b714dae6434ff27ed6aaaede20b2e",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "concept-04",
+        "role": "Original product illustration 04",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-04-5938b3250900dd.svg",
+        "bytes": 2021,
+        "sha256": "5938b3250900ddb5219fd3f6843aa5335ee423e68dcc72a2dc3265f00897c4f5",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "concept-05",
+        "role": "Original product illustration 05",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-05-b5c5270a92b562.svg",
+        "bytes": 1912,
+        "sha256": "b5c5270a92b56243818c453a00699a176b21520ba1457ac3512e46352d3ab38b",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "concept-06",
+        "role": "Original product illustration 06",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-06-b4e1215c281b4a.svg",
+        "bytes": 2025,
+        "sha256": "b4e1215c281b4af9a85ecc4cd6b4467db815eb1d4f86b056c511a1783fadeac7",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "concept-07",
+        "role": "Original product illustration 07",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-07-07d102a1d8f3cb.svg",
+        "bytes": 1947,
+        "sha256": "07d102a1d8f3cb3aba169502ea4c7a0b4cbc13aa5246df1a304e08d20f92eae9",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "concept-08",
+        "role": "Original product illustration 08",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-08-84393bb521e0eb.svg",
+        "bytes": 1966,
+        "sha256": "84393bb521e0eb4ddaf8f019201243b4ceb93ba8419390be1b5a192601d7192e",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "concept-09",
+        "role": "Original product illustration 09",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-09-1d8b8532e1c19c.svg",
+        "bytes": 1987,
+        "sha256": "1d8b8532e1c19cd53bad864dba3fbda31fb1e80f60fe73d5cf353fb000c8e1df",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "concept-10",
+        "role": "Original product illustration 10",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-10-6bea86e7360d01.svg",
+        "bytes": 1947,
+        "sha256": "6bea86e7360d01b69045d2c0cf673ba8ac48c24458ccd31d6c2525279e1995c2",
+        "type": "image/svg+xml"
+      }
+    ],
+    "prompt": "# Kinetic Brief Studio\nBuild a polished, independently authored creative-direction website for a fictional product-content studio. Use a dark blue-black stage, warm ivory typography and acid-lime accents. The central composition should be an infinite bowed strip of ten portrait product-story cards, with a single central card largest and the outer cards gradually scaled, tilted and lowered. Responsive layout, not a fixed scaled desktop canvas. Create original editorial product illustrations with different palettes and shapes; use a simple motion treatment (light sweep and subtle parallax) rather than source video. No audio. Avoid external requests, commercial logos or factual client claims.\n\nThe user can drag horizontally with inertia or tap a visible card to focus it, go backwards/forwards with buttons or arrows, toggle an optional automatic stepping sequence, and read the currently focused product's creative direction. Do not trap vertical mobile scrolling. Use accessible labeled buttons, focus outlines, reduced-motion support, and a live region for the current concept. The Book a concept button opens a local briefing panel with chosen concept and objective; no real bookings, submission or analytics. Ensure the cards' labels are readable on phone and all controls work. Keep the source independently implemented and assets original; source reference https://scrollhaus.ai/sites/loopline/ (free HTML specimen), no video downloaded or copied. \n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://kinetic-brief.neuronsarealsocool.chatgpt.site\nSource design reference: https://scrollhaus.ai/sites/loopline/\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/kinetic-brief/media/rebuilt-site-preview-d28719c82d4dfc.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/kinetic-brief/media/source-969a2be1768df8.zip\n- Original product illustration 01: https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-01-9fb640f383a2db.svg\n- Original product illustration 02: https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-02-f9fd853f244730.svg\n- Original product illustration 03: https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-03-86444e361f1442.svg\n- Original product illustration 04: https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-04-5938b3250900dd.svg\n- Original product illustration 05: https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-05-b5c5270a92b562.svg\n- Original product illustration 06: https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-06-b4e1215c281b4a.svg\n- Original product illustration 07: https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-07-07d102a1d8f3cb.svg\n- Original product illustration 08: https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-08-84393bb521e0eb.svg\n- Original product illustration 09: https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-09-1d8b8532e1c19c.svg\n- Original product illustration 10: https://lapis-slate-xvar.here.now/library/kinetic-brief/media/concept-10-6bea86e7360d01.svg\n\nComponent notices: https://lapis-slate-xvar.here.now/library/kinetic-brief/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/kinetic-brief/media/rebuilt-site-preview-d28719c82d4dfc.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 11,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/kinetic-brief.txt",
+    "noticeSource": "licenses/kinetic-brief.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Kinetic Brief Studio",
+        "url": "https://kinetic-brief.neuronsarealsocool.chatgpt.site",
+        "note": "Browse ten product concepts, drag to focus, play the collection and save a local creative brief."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Independent responsive product-concept reel, ten original SVG illustrations, drag/keyboard navigation, optional stepping, local creative brief, actual live screenshot and runnable source. No source imagery, video, audio or real transactions."
+  },
+  {
     "id": "marblelight-gallery",
     "title": "Marblelight Gallery",
     "description": "A spatial museum salon with three rotatable marble photographic reliefs, frosted glass, detail notes, room expansion and a local study book.",

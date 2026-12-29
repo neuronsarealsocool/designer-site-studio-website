@@ -195,5 +195,12 @@
       "url": "https://marblelight-gallery.neuronsarealsocool.chatgpt.site",
       "note": "Browse three marble relief studies, turn each around, open the room and save your favourite studies."
     }
+  ],
+  "kinetic-brief": [
+    {
+      "label": "Explore Kinetic Brief Studio",
+      "url": "https://kinetic-brief.neuronsarealsocool.chatgpt.site",
+      "note": "Browse ten product concepts, drag to focus, play the collection and save a local creative brief."
+    }
   ]
 }

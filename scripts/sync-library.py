@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'kinetic-brief':('Interactive','A tactile curved reel of ten original illustrated product concepts, drag and keyboard navigation, optional stepping, and locally saved creative briefs.',['Curved carousel','Product concepts','Creative direction'],'rebuilt public Site thumbnail',None,None),
 'marblelight-gallery':('Interactive','A spatial museum salon with three rotatable marble photographic reliefs, frosted glass, detail notes, room expansion and a local study book.',['Spatial interface','Photo relief','Museum experience'],'rebuilt public Site thumbnail',None,None),
 'thread-and-bloom':('Commerce','A handmade floral showcase with six crochet bouquet palettes, knitted ribbon transitions, drifting petals and a scroll-led gallery gathering.',['Product carousel','Scroll journey','Textile motion'],'rebuilt public Site thumbnail',None,None),
 'softwave-sound-studio':('Interactive','A tactile one-screen studio identity with a real-time furry ring, four colour moods, frosted glass and locally interactive controls.',['WebGL2','Procedural graphics','Interactive branding'],'rebuilt public Site thumbnail',None,None),
