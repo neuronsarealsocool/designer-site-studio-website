@@ -244,5 +244,12 @@
       "url": "https://emberform-lighting.neuronsarealsocool.chatgpt.site",
       "note": "Explore the collection, switch construction views, choose a ceramic finish and save the simulated light level."
     }
+  ],
+  "lantern-ledger": [
+    {
+      "label": "Explore Lantern Ledger",
+      "url": "https://lantern-ledger.neuronsarealsocool.chatgpt.site",
+      "note": "Inspect three illustrated maps, collect evidence, solve fictional cases and save progress locally."
+    }
   ]
 }

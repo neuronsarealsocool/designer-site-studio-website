@@ -1,5 +1,81 @@
 [
   {
+    "id": "lantern-ledger",
+    "title": "Lantern Ledger",
+    "description": "An independent illustrated mystery journal with three fictional lost-object puzzles, interactive evidence maps, a movable lens and locally saved case solutions.",
+    "category": "Interactive",
+    "tags": [
+      "Illustrated journal",
+      "Interactive evidence",
+      "Local puzzle game"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/media/rebuilt-site-preview-2dbfe46db3ea4b.jpg",
+        "bytes": 138000,
+        "sha256": "2dbfe46db3ea4b2edcec256a2b5456b3ba4d7ae9ffc699d04623c171a736bee6",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/media/source-4dd6d53ae9febd.zip",
+        "bytes": 10718,
+        "sha256": "4dd6d53ae9febd4c7550d0a9930c7e88c3f1612d49d8dfbfb1e799727905c982",
+        "type": "application/zip"
+      },
+      {
+        "id": "canal",
+        "role": "Original canal district map",
+        "url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/media/canal-9d3ea44ff44ea6.svg",
+        "bytes": 4471,
+        "sha256": "9d3ea44ff44ea63da06cbda9e68f15b05af6ea3ae85f275690d9868fef577ecc",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "glasshouse",
+        "role": "Original glasshouse map",
+        "url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/media/glasshouse-c1fa42938beae2.svg",
+        "bytes": 8115,
+        "sha256": "c1fa42938beae29953685a9598cf0c9d0a2391dce6b401b6983fe9e28e3128e5",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "observatory",
+        "role": "Original observatory map",
+        "url": "https://lapis-slate-xvar.here.now/library/lantern-ledger/media/observatory-c725f7991aa51c.svg",
+        "bytes": 4119,
+        "sha256": "c725f7991aa51ce15f91cbedee465cdd43dea6e199e41e30fedee03d76310ed5",
+        "type": "image/svg+xml"
+      }
+    ],
+    "prompt": "# Lantern Ledger — an interactive illustrated notebook\nCreate an original cozy, fictional investigation game as a static, self-contained browser site. No external network, media, accounts, or real case references. Three lost-object puzzles take place in a canal town, a greenhouse, and a small observatory. Design it like a handcrafted field journal on a dark teal desk, with brass corners, warm paper, a painted map and clipped clue slips. A large literary serif headline anchors a narrow introduction; the journal occupies most of the desktop width. On phones place the introduction and journal in vertical sequence, retaining a large map and usable touch targets.\nMake three distinct, original illustrated SVG maps: an arched canal lock and kiosk, glass greenhouse paths and benches, and an observatory under a crescent moon. Each uses an ink engraving style and colored wash, with path, building and landscape details. Each puzzle has three named locations; draw three marked points on the map. Use a circular brass inspection lens that follows pointer movement over the map; tapping, clicking or keyboard-activating an evidence marker records its hidden note and reveals the note in a live status area. Show discovered marks and a count. Allow keyboard and touch users to use the explicit evidence controls and do not require dragging. Three case tabs switch maps with a brief paper-like fade, show the case narrative and clue notes; after inspecting three points, choose a location and check the answer. Show a helpful clue if incorrect; mark the case solved if correct and persist each case's discoveries and solution in localStorage. Include a reset control and clear instructions. Respect reduced-motion, accessible labels, visible focus, no horizontal overflow at 320 px, and no audio. Use system serif/sans and independently authored vector art instead of source assets. Test pointer and keyboard evidence, solution, case switching, persistence and reset. Original illustrative assets: assets/canal.svg, assets/glasshouse.svg, assets/observatory.svg.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://lantern-ledger.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/casebook\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/lantern-ledger/media/rebuilt-site-preview-2dbfe46db3ea4b.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/lantern-ledger/media/source-4dd6d53ae9febd.zip\n- Original canal district map: https://lapis-slate-xvar.here.now/library/lantern-ledger/media/canal-9d3ea44ff44ea6.svg\n- Original glasshouse map: https://lapis-slate-xvar.here.now/library/lantern-ledger/media/glasshouse-c1fa42938beae2.svg\n- Original observatory map: https://lapis-slate-xvar.here.now/library/lantern-ledger/media/observatory-c725f7991aa51c.svg\n\nComponent notices: https://lapis-slate-xvar.here.now/library/lantern-ledger/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/lantern-ledger/media/rebuilt-site-preview-2dbfe46db3ea4b.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 4,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/lantern-ledger.txt",
+    "noticeSource": "licenses/lantern-ledger.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Lantern Ledger",
+        "url": "https://lantern-ledger.neuronsarealsocool.chatgpt.site",
+        "note": "Inspect three illustrated maps, collect evidence, solve fictional cases and save progress locally."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Independent responsive illustrated mystery game, three original SVG maps, evidence inspection by pointer or keyboard, solution checking, local persistence, actual screenshot and runnable source. No source media or real cases."
+  },
+  {
     "id": "emberform-lighting",
     "title": "Emberform Lighting",
     "description": "An independent ceramic pendant-light concept with editorial collection, exploded component study, selectable finishes and a locally saved light-level configurator.",
