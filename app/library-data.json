@@ -1,5 +1,105 @@
 [
   {
+    "id": "emberform-lighting",
+    "title": "Emberform Lighting",
+    "description": "An independent ceramic pendant-light concept with editorial collection, exploded component study, selectable finishes and a locally saved light-level configurator.",
+    "category": "Commerce",
+    "tags": [
+      "Product study",
+      "Exploded view",
+      "Light configurator"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/rebuilt-site-preview-7b7f4e76311391.jpg",
+        "bytes": 66409,
+        "sha256": "7b7f4e76311391baa9bee009665141e3549e666d00466c2f472a53ae67e8f13d",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/source-64e266549721ee.zip",
+        "bytes": 10303,
+        "sha256": "64e266549721ee85175fb060f017cb87d4e37b0734a0da2da7d30d28424e8be3",
+        "type": "application/zip"
+      },
+      {
+        "id": "collection",
+        "role": "Original four-pendant collection illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/collection-d4b44c890076fa.svg",
+        "bytes": 5356,
+        "sha256": "d4b44c890076fa45a7b450e81cf2198787f1bfe3bc76a09670f6d2713a280adf",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "clay",
+        "role": "Original clay pendant illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/clay-a70edbc17b1c85.svg",
+        "bytes": 1405,
+        "sha256": "a70edbc17b1c8505f589e01a3348daa772262ecd843dcd65344509802d6f426b",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "chalk",
+        "role": "Original chalk pendant illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/chalk-1e13edd21ed8ae.svg",
+        "bytes": 1409,
+        "sha256": "1e13edd21ed8ae81f4e5e4a9d3d80704d6f563762cc88f68c2dec69346b469dd",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "sage",
+        "role": "Original sage pendant illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/sage-ecd8a934e1c3f8.svg",
+        "bytes": 1405,
+        "sha256": "ecd8a934e1c3f8d1a7fc611f997187b0d57e6ea1adb7ba52adb72221db1b4b54",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "carbon",
+        "role": "Original carbon pendant illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/carbon-b0aff53fdc073e.svg",
+        "bytes": 1413,
+        "sha256": "b0aff53fdc073e879876b15231f8ef24bdb87c095e354fb9115bf69f5e1cde16",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "exploded",
+        "role": "Original exploded component illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/exploded-703fb266cff3ff.svg",
+        "bytes": 1477,
+        "sha256": "703fb266cff3ff998eb1525fc2ad53364fa4fddc25641b8d18b6f79c4b17a5c9",
+        "type": "image/svg+xml"
+      }
+    ],
+    "prompt": "Create Emberform Lighting, an independent fictional ceramic-lighting atelier and interactive product study. Its signature is an airy editorial sequence of three normal-scroll sections: collection, material construction, and light studio. Create original SVG pendant silhouettes with curved ceramic shells and luminous diffusers, suspended at varied heights across the opening; overlap the illustrations with huge but readable typography. Avoid any external source imagery, video or font. Use a cream paper ground, dark brown serif/sans pairing, clay, chalk, sage and carbon finishes. Animate pendant entrances and section titles using subtle independent CSS transitions, with normal scrolling and anchored navigation rather than hijacking wheel events. The construction section uses an original exploded technical drawing, separated shade/diffuser/socket components and an accessible toggle between assembled and exploded views. Final section is a live lighting configurator: select finish, set a local brightness from 0–100, update the rendered illustration and ambient glow, provide an optional local concept save with explicit feedback. No real sale or pricing, payment, contact or account. Preserve the visual direction on portrait and landscape with responsive composition, visible controls and readable typography. Use local illustrations only, accessible labels, keyboard controls and reduced-motion fallback. The primary cover should be an actual photograph-like screenshot of the working rebuilt page, not the original template screenshot.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://emberform-lighting.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/pendant-lamp\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/emberform-lighting/media/rebuilt-site-preview-7b7f4e76311391.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/emberform-lighting/media/source-64e266549721ee.zip\n- Original four-pendant collection illustration: https://lapis-slate-xvar.here.now/library/emberform-lighting/media/collection-d4b44c890076fa.svg\n- Original clay pendant illustration: https://lapis-slate-xvar.here.now/library/emberform-lighting/media/clay-a70edbc17b1c85.svg\n- Original chalk pendant illustration: https://lapis-slate-xvar.here.now/library/emberform-lighting/media/chalk-1e13edd21ed8ae.svg\n- Original sage pendant illustration: https://lapis-slate-xvar.here.now/library/emberform-lighting/media/sage-ecd8a934e1c3f8.svg\n- Original carbon pendant illustration: https://lapis-slate-xvar.here.now/library/emberform-lighting/media/carbon-b0aff53fdc073e.svg\n- Original exploded component illustration: https://lapis-slate-xvar.here.now/library/emberform-lighting/media/exploded-703fb266cff3ff.svg\n\nComponent notices: https://lapis-slate-xvar.here.now/library/emberform-lighting/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/emberform-lighting/media/rebuilt-site-preview-7b7f4e76311391.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 7,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/emberform-lighting.txt",
+    "noticeSource": "licenses/emberform-lighting.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Emberform Lighting",
+        "url": "https://emberform-lighting.neuronsarealsocool.chatgpt.site",
+        "note": "Explore the collection, switch construction views, choose a ceramic finish and save the simulated light level."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Independent responsive pendant lighting design, six original SVG illustrations, assembly toggle, four material finishes, light-level simulation, local save, actual live screenshot and runnable source. No source media, real purchases or performance claims."
+  },
+  {
     "id": "fieldmark-harvest",
     "title": "Fieldmark Harvest",
     "description": "A fictional vineyard operations dashboard with an illustrated field map, synchronized work orders, harvest metrics and locally persisted simulated state.",

@@ -237,5 +237,12 @@
       "url": "https://fieldmark-harvest.neuronsarealsocool.chatgpt.site",
       "note": "Explore five map fields, start and complete fictional picking jobs, verify linked metrics and reset the demo."
     }
+  ],
+  "emberform-lighting": [
+    {
+      "label": "Explore Emberform Lighting",
+      "url": "https://emberform-lighting.neuronsarealsocool.chatgpt.site",
+      "note": "Explore the collection, switch construction views, choose a ceramic finish and save the simulated light level."
+    }
   ]
 }
