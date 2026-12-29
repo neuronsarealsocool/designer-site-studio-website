@@ -1,5 +1,105 @@
 [
   {
+    "id": "serein-field",
+    "title": "Serein Field",
+    "description": "An independent illustrated fictional fragrance gallery with three scent families, six bottle studies, detail notes and a local demo collection.",
+    "category": "Commerce",
+    "tags": [
+      "Fragrance gallery",
+      "Category navigation",
+      "Local collection"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/rebuilt-site-preview-2e5a7cbfe36e47.jpg",
+        "bytes": 96459,
+        "sha256": "2e5a7cbfe36e474127acf69975ffdedeb4dec3f0f5726cdd7af76a98adb9d363",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/source-9fbf83c0de4435.zip",
+        "bytes": 16672,
+        "sha256": "9fbf83c0de44353a367756d73eb79effa1e9dd2e4d4abdc091468a328edba3a6",
+        "type": "application/zip"
+      },
+      {
+        "id": "fern-mist",
+        "role": "Original illustrated fern mist bottle",
+        "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/fern-mist-78e9e0a46f772a.svg",
+        "bytes": 4020,
+        "sha256": "78e9e0a46f772a8a3f4f0d2ff9e08f6f7a15ac8795cc812201764dbea151a11e",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "white-petal",
+        "role": "Original illustrated white petal bottle",
+        "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/white-petal-879e97b2bcdc5a.svg",
+        "bytes": 3604,
+        "sha256": "879e97b2bcdc5a01698b4b03102ae49f750c32e5ce71b54cc0f9f4c17fc62bd1",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "slate-rain",
+        "role": "Original illustrated slate rain bottle",
+        "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/slate-rain-e8b2153af8600a.svg",
+        "bytes": 3038,
+        "sha256": "e8b2153af8600a8a0f193f7ac944071d283e304ac79787b055ae200830731cb4",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "amber-dune",
+        "role": "Original illustrated amber dune bottle",
+        "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/amber-dune-f03f1c4d1a5dd0.svg",
+        "bytes": 3694,
+        "sha256": "f03f1c4d1a5dd04e5644c1ede7254215832f0ec17a05e560d4c94fe766886eb6",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "fig-rind",
+        "role": "Original illustrated fig rind bottle",
+        "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/fig-rind-40c2bd66aecc9a.svg",
+        "bytes": 3370,
+        "sha256": "40c2bd66aecc9ae3349315917edbe384d2451b423d8cc74628851baa1371fbc6",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "orange-leaf",
+        "role": "Original illustrated orange leaf bottle",
+        "url": "https://lapis-slate-xvar.here.now/library/serein-field/media/orange-leaf-e215ac2beef2f1.svg",
+        "bytes": 4522,
+        "sha256": "e215ac2beef2f1a77c8aee6ea3b37828dfaa1f9c69a52f72627647e4e19d2b94",
+        "type": "image/svg+xml"
+      }
+    ],
+    "prompt": "# Serein Field — fragrance as a curated field library\nCreate an independently authored fictional fragrance gallery with a quiet design-led editorial composition. Build a static self-contained web application: three scent families (Botanical, Mineral, Orchard), each with two distinct fictional fragrances. Instead of source image sheets or fonts, create six original vector still lifes showing geometric glass bottles, unique labels and a symbolic ingredient silhouette. Use tall architectural arch frames instead of the reference's ovals; ink navy, pearl, warm terracotta and pale botanical colors, fine editorial dividers, large classical serif type and readable system sans-serif metadata. The landing view should show the selected family, a pair of prominently framed fragrance artworks and brief descriptions. Category tabs switch the pair immediately, with restrained fade and no required scrolling.\nClicking a fragrance opens an accessible in-page detail view with large original bottle still life, distinct top/heart/base notes, fictional description, 30 mL/50 mL size selector and demo price. Back returns to the exact selected family. Save a sample to the local collection; show count, quantity controls, remove and total in an accessible drawer. Persist collection across reload. No payment or actual retail transaction, no external content, no claims of real composition or performance. Provide keyboard-friendly product and size buttons, Escape close, meaningful image alt labels, visible focus and no network beyond serving local assets. On phones use a responsive stacked layout, large touch targets and no horizontal overflow at 320px. Test family switching, correct detail/notes, size changes, saved collection, quantity/removal and persistence at desktop and mobile. Capture the actual public category hero as thumbnail.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://serein-field.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/oval-fragrance-store\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/serein-field/media/rebuilt-site-preview-2e5a7cbfe36e47.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/serein-field/media/source-9fbf83c0de4435.zip\n- Original illustrated fern mist bottle: https://lapis-slate-xvar.here.now/library/serein-field/media/fern-mist-78e9e0a46f772a.svg\n- Original illustrated white petal bottle: https://lapis-slate-xvar.here.now/library/serein-field/media/white-petal-879e97b2bcdc5a.svg\n- Original illustrated slate rain bottle: https://lapis-slate-xvar.here.now/library/serein-field/media/slate-rain-e8b2153af8600a.svg\n- Original illustrated amber dune bottle: https://lapis-slate-xvar.here.now/library/serein-field/media/amber-dune-f03f1c4d1a5dd0.svg\n- Original illustrated fig rind bottle: https://lapis-slate-xvar.here.now/library/serein-field/media/fig-rind-40c2bd66aecc9a.svg\n- Original illustrated orange leaf bottle: https://lapis-slate-xvar.here.now/library/serein-field/media/orange-leaf-e215ac2beef2f1.svg\n\nComponent notices: https://lapis-slate-xvar.here.now/library/serein-field/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/serein-field/media/rebuilt-site-preview-2e5a7cbfe36e47.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 7,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/serein-field.txt",
+    "noticeSource": "licenses/serein-field.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Serein Field",
+        "url": "https://serein-field.neuronsarealsocool.chatgpt.site",
+        "note": "Explore three scent families, open six illustrated fragrance studies and save an example size in the local collection."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Independent responsive fictional fragrance gallery, six original SVG bottle illustrations, family navigation, individual scent notes, size selection and local collection, actual screenshot and runnable source. No source media, external checkout or real purchases."
+  },
+  {
     "id": "copper-noodle",
     "title": "Copper & Noodle",
     "description": "An independent illustrated fictional pasta storefront with scroll-linked sauce chapters, three original cartons and a functional local demo basket.",

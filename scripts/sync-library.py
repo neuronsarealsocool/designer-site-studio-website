@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'serein-field':('Commerce','An independent illustrated fictional fragrance gallery with three scent families, six bottle studies, detail notes and a local demo collection.',['Fragrance gallery','Category navigation','Local collection'],'rebuilt public Site thumbnail',None,None),
 'copper-noodle':('Commerce','An independent illustrated fictional pasta storefront with scroll-linked sauce chapters, three original cartons and a functional local demo basket.',['Illustrated product','Scroll-linked','Local basket'],'rebuilt public Site thumbnail',None,None),
 'bloomfield-morphology':('Interactive','An independent botanical point-cloud exhibit with 2,400 procedural particles that morph between seed, frond and blossom, driven by scrolling or direct controls.',['Particle morph','Scroll-linked','Procedural geometry'],'rebuilt public Site thumbnail',None,None),
 'lantern-ledger':('Interactive','An independent illustrated mystery journal with three fictional lost-object puzzles, interactive evidence maps, a movable lens and locally saved case solutions.',['Illustrated journal','Interactive evidence','Local puzzle game'],'rebuilt public Site thumbnail',None,None),
