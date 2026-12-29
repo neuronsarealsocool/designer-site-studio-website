@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'bloomfield-morphology':('Interactive','An independent botanical point-cloud exhibit with 2,400 procedural particles that morph between seed, frond and blossom, driven by scrolling or direct controls.',['Particle morph','Scroll-linked','Procedural geometry'],'rebuilt public Site thumbnail',None,None),
 'lantern-ledger':('Interactive','An independent illustrated mystery journal with three fictional lost-object puzzles, interactive evidence maps, a movable lens and locally saved case solutions.',['Illustrated journal','Interactive evidence','Local puzzle game'],'rebuilt public Site thumbnail',None,None),
 'emberform-lighting':('Commerce','An independent ceramic pendant-light concept with editorial collection, exploded component study, selectable finishes and a locally saved light-level configurator.',['Product study','Exploded view','Light configurator'],'rebuilt public Site thumbnail',None,None),
 'fieldmark-harvest':('Workflows','A fictional vineyard operations dashboard with an illustrated field map, synchronized work orders, harvest metrics and locally persisted simulated state.',['Operations dashboard','Interactive map','Local simulation'],'rebuilt public Site thumbnail',None,None),

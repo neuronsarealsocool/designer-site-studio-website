@@ -1,5 +1,65 @@
 [
   {
+    "id": "bloomfield-morphology",
+    "title": "Bloomfield Morphology",
+    "description": "An independent botanical point-cloud exhibit with 2,400 procedural particles that morph between seed, frond and blossom, driven by scrolling or direct controls.",
+    "category": "Interactive",
+    "tags": [
+      "Particle morph",
+      "Scroll-linked",
+      "Procedural geometry"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/bloomfield-morphology/media/rebuilt-site-preview-af6a491f3275f3.jpg",
+        "bytes": 74623,
+        "sha256": "af6a491f3275f3a15332307752c4531ecdf52f0273d4393ca28b80e3f915e5f5",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/bloomfield-morphology/media/source-92bb7716adfa56.zip",
+        "bytes": 8560,
+        "sha256": "92bb7716adfa560afe03bb9f8bea6473b1141facbec7fc72b6e98cea0a820189",
+        "type": "application/zip"
+      },
+      {
+        "id": "phase-motif",
+        "role": "Original three-form botanical line diagram",
+        "url": "https://lapis-slate-xvar.here.now/library/bloomfield-morphology/media/phase-motif-a7aff2dc1e908d.svg",
+        "bytes": 1081,
+        "sha256": "a7aff2dc1e908d33c8e352e52e73858bcbadaf274aa32a719fe6b6bbe7ca86eb",
+        "type": "image/svg+xml"
+      }
+    ],
+    "prompt": "# Bloomfield Morphology — a procedural botanical field study\nBuild an independently authored responsive single-page interactive exhibit about change in natural forms. Use the broad idea of scroll-controlled particle transitions, but do not copy existing models, anatomical forms, text, code, assets, or branding. Design a quiet contemporary scientific gallery: nearly black forest-toned backdrop, luminous jade and amber pinpoints, warm pale lettering, a two-column scene and field-note panel. Three chapters: Dormancy (elongated ridged seed), Emergence (frond made of a curved stem and pairs of leaflets), and Open Bloom (five curled petals around an amber center). These are artistic, not scientific simulations. Use a deterministic set of 2,400 points per stage, independently generated from parametric surfaces and continuous interpolation. Make a lightweight Canvas 2D renderer using rotated 3D coordinates and perspective projection, depth-varying brightness and point sizes, no external 3D dependencies, models or network. Recalculate resolution using device pixel ratio capped at 2; fit the scene to the container. Add a diagrammatic grid, quiet orbit rings and specimen index, not decorative interface clutter.\nUse a scroll-linked scene: as the three distinct chapter panels meet the viewport, interpolate along a continuous normalized parameter between seed, frond and bloom; make the desktop specimen card sticky within its chapter journey. Also provide an explicit range slider and three named phase buttons, so the entire change works without scrolling and works by keyboard, pointer and touch. Manual input should override scroll until the visitor scrolls again; changing the slider must update phase label, progress readout and real rendered point cloud. A small rotation button toggles slow camera motion; keyboard-accessible, pointer tilt optional, and pause by default if reduced motion requested. Avoid excessive animation and stop drawing on hidden tabs. Use a compact mobile layout with specimen controls within reach, no horizontal overflow on 320 px. Include an independently drawn three-form educational motif SVG as supporting asset; all main particles are code-generated. No external media, audio, network or login. Test each phase, slider extremes, scrolling forward and reverse, rotation toggle and mobile layout; capture the finished live bloom stage for cover.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://bloomfield-morphology.neuronsarealsocool.chatgpt.site\nSource design reference: https://github.com/amj1994/scrollhaus-free/tree/main/sites/morphos\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/bloomfield-morphology/media/rebuilt-site-preview-af6a491f3275f3.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/bloomfield-morphology/media/source-92bb7716adfa56.zip\n- Original three-form botanical line diagram: https://lapis-slate-xvar.here.now/library/bloomfield-morphology/media/phase-motif-a7aff2dc1e908d.svg\n\nComponent notices: https://lapis-slate-xvar.here.now/library/bloomfield-morphology/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/bloomfield-morphology/media/rebuilt-site-preview-af6a491f3275f3.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 2,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/bloomfield-morphology.txt",
+    "noticeSource": "licenses/bloomfield-morphology.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Bloomfield Morphology",
+        "url": "https://bloomfield-morphology.neuronsarealsocool.chatgpt.site",
+        "note": "Scroll through seed, frond and blossom, or use the phase buttons and slider to morph the live particle scene."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Independent responsive botanical field study, procedural 2,400-point projected 3D canvas, scroll interpolation, direct phase and slider controls, optional camera rotation, original SVG line diagram, actual live screenshot and runnable source. No source assets or scientific simulation."
+  },
+  {
     "id": "lantern-ledger",
     "title": "Lantern Ledger",
     "description": "An independent illustrated mystery journal with three fictional lost-object puzzles, interactive evidence maps, a movable lens and locally saved case solutions.",
