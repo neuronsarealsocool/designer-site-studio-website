@@ -1,5 +1,97 @@
 [
   {
+    "id": "prismline-optics",
+    "title": "Prismline Optics",
+    "description": "An independent fictional optical design showcase with scroll-guided frame, lens-layer and profile chapters, three illustrated tints and local concept saving.",
+    "category": "Commerce",
+    "tags": [
+      "Product story",
+      "Scroll chapters",
+      "Tint selector"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/rebuilt-site-preview-1963673b981025.jpg",
+        "bytes": 63411,
+        "sha256": "1963673b98102543e5ceeefd62309d2a89dd1d46a1f394d4863ede985b463e8d",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/source-01b88d6d8c8320.zip",
+        "bytes": 10459,
+        "sha256": "01b88d6d8c8320c6aa0a033fb7537445f8d67965c260bc1ccacea6ce68ec8258",
+        "type": "application/zip"
+      },
+      {
+        "id": "smoke",
+        "role": "Original smoke lens illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/smoke-2a113f0092f9b7.svg",
+        "bytes": 2281,
+        "sha256": "2a113f0092f9b75183588b2e3408efdee8d9678076862e0ad0faefd7ac50fccf",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "amber",
+        "role": "Original amber lens illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/amber-08bcc3d82d819b.svg",
+        "bytes": 2281,
+        "sha256": "08bcc3d82d819baa57ba9f40b97c4ed7fbe78bc321557e8832b0026c68649218",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "glacier",
+        "role": "Original glacier lens illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/glacier-bfefde04122ff1.svg",
+        "bytes": 2283,
+        "sha256": "bfefde04122ff1cede7178214b12e17c7e73eca16b39a1b79f136684fef2ef3c",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "layers",
+        "role": "Original exploded optical layer diagram",
+        "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/layers-13174fb815ea9b.svg",
+        "bytes": 1658,
+        "sha256": "13174fb815ea9b4204b65e96ae82f8c572f9d71d6bfdca82d332b5c2dbbc2b2f",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "side",
+        "role": "Original side profile illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/side-f12d3ad056c697.svg",
+        "bytes": 1053,
+        "sha256": "f12d3ad056c6974df6fc0413b5824a29c7ee662234250f15f13d7acac346e43b",
+        "type": "image/svg+xml"
+      }
+    ],
+    "prompt": "Create Prismline Optics, an independent fictional optical-design studio showcasing a new wraparound frame. Use an immersive pinned desktop product stage over three scroll chapters, with large editorial typography, precise material notes and a dark graphite/acid-green art direction. Draw original scalable eyewear geometry, not stock photography or original template video. Use an independent full frontal silhouette, exploded lens construction and side-arm illustration. Animate the original stage with scale, rotation and a soft crossfade driven by scroll position; the user should also be able to change chapters through explicit keyboard-accessible controls. Give each chapter a contrasting heading, readable copy, descriptive alt text and a stable layout. Offer three illustrative lens tints (Smoke, Amber, Glacier), visibly updating the front lens art and the current finish label. A local save button adds the selected fictional specification to browser storage and confirms it, not a purchase or external form. On compact screens use normal-flow sections with a static product illustration and short chapter controls; no scroll trap or forced video. Respect reduced motion, keyboard navigation, contrast, text scaling and local-only state. Use original SVGs, no remote scripts or media, and no audio. Preserve the independent design and fictional product language. Keep notices in the pack, not as decorative badges on the demo.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://prismline-optics.neuronsarealsocool.chatgpt.site\nSource design reference: https://github.com/amj1994/scrollhaus-free/tree/main/sites/orven\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/prismline-optics/media/rebuilt-site-preview-1963673b981025.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/prismline-optics/media/source-01b88d6d8c8320.zip\n- Original smoke lens illustration: https://lapis-slate-xvar.here.now/library/prismline-optics/media/smoke-2a113f0092f9b7.svg\n- Original amber lens illustration: https://lapis-slate-xvar.here.now/library/prismline-optics/media/amber-08bcc3d82d819b.svg\n- Original glacier lens illustration: https://lapis-slate-xvar.here.now/library/prismline-optics/media/glacier-bfefde04122ff1.svg\n- Original exploded optical layer diagram: https://lapis-slate-xvar.here.now/library/prismline-optics/media/layers-13174fb815ea9b.svg\n- Original side profile illustration: https://lapis-slate-xvar.here.now/library/prismline-optics/media/side-f12d3ad056c697.svg\n\nComponent notices: https://lapis-slate-xvar.here.now/library/prismline-optics/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/prismline-optics/media/rebuilt-site-preview-1963673b981025.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 6,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/prismline-optics.txt",
+    "noticeSource": "licenses/prismline-optics.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Prismline Optics",
+        "url": "https://prismline-optics.neuronsarealsocool.chatgpt.site",
+        "note": "Explore the frame, exploded lens layers and side profile, choose a tint and save a local concept."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Independent responsive optical product narrative, five original SVG illustrations, chapter controls, scroll-led image selection, selectable tints, local save, actual live screenshot and runnable source. No source media, audio, real purchases or performance claims."
+  },
+  {
     "id": "velum-roadworks",
     "title": "Velum Roadworks",
     "description": "An editorial fictional road bicycle showcase with a pinned three-chapter visual study, illustrated frame finishes and local concept saving.",
