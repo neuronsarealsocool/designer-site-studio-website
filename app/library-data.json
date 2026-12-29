@@ -1,5 +1,113 @@
 [
   {
+    "id": "formshift-studio",
+    "title": "Formshift Studio",
+    "description": "A bold fictional creative portfolio with an original sculptural hero, opposing-scroll art strips, stacked project cards and a local brief builder.",
+    "category": "Interactive",
+    "tags": [
+      "Creative portfolio",
+      "Scroll strips",
+      "Sticky project cards"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/rebuilt-site-preview-aaf517ad8644f4.jpg",
+        "bytes": 87283,
+        "sha256": "aaf517ad8644f4af2c300cbd21bccd529797f614f794b6725fb42bd3f374a03f",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/source-42c36778c76197.zip",
+        "bytes": 11622,
+        "sha256": "42c36778c76197d857292e81f910e428f453493f9f18c4c9d41499b18efec510",
+        "type": "application/zip"
+      },
+      {
+        "id": "folded-core",
+        "role": "Original sculptural hero",
+        "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/folded-core-369b60292515cc.svg",
+        "bytes": 3343,
+        "sha256": "369b60292515cc738c6602156c3a01e318f9f59b5e2a627dc1b8c08775e48411",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "study-01",
+        "role": "Original graphic study 01",
+        "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-01-50dcc1a49b0ab4.svg",
+        "bytes": 2332,
+        "sha256": "50dcc1a49b0ab4575940166990458156b681431712da8f6eb0197c0792c897a7",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "study-02",
+        "role": "Original graphic study 02",
+        "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-02-8db858c4094fbb.svg",
+        "bytes": 1886,
+        "sha256": "8db858c4094fbb35a5c723c46ec3d1875630ca96a80be92c93edd663a8a9ab47",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "study-03",
+        "role": "Original graphic study 03",
+        "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-03-2cfe8cfec349e4.svg",
+        "bytes": 2127,
+        "sha256": "2cfe8cfec349e443fed7cb8f17964ec728e8d0925bfba05830d48211053f0ac0",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "study-04",
+        "role": "Original graphic study 04",
+        "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-04-8812b57ae3d924.svg",
+        "bytes": 1727,
+        "sha256": "8812b57ae3d9249e835ce919235bdf9b5a45d3daee28dc7b4d41aa5c0f7310cf",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "study-05",
+        "role": "Original graphic study 05",
+        "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-05-a05f485d8dbac3.svg",
+        "bytes": 2799,
+        "sha256": "a05f485d8dbac3efacc5fd5ab222cd5d8c4ec1c14e7cc7aeac9fecb2070f3ccf",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "study-06",
+        "role": "Original graphic study 06",
+        "url": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-06-28ce857ce9d38b.svg",
+        "bytes": 2794,
+        "sha256": "28ce857ce9d38b4e3af6fca7b6a4407f21f2f2bac706658941b319028cc55e40",
+        "type": "image/svg+xml"
+      }
+    ],
+    "prompt": "# Formshift Studio\n\nDesign a fictional independent multidisciplinary 3D and motion designer's portfolio. Think oversized graphic type, sharply contrasting editorial surfaces, and an original sculptural hero that responds gently to a pointer without obstructing the headline. Make the visual identity warm orange, graphite and chalk-white. The hero is an original stylized folded metallic form, not a person's portrait or copied commercial image. Add two opposite-direction scrolling strips of original abstract art studies after the introduction, followed by a short manifesto, four clearly numbered services, and three stacked project cards with a different original abstract image and project narrative. The project cards should overlap progressively on desktop scroll, but use normal readable vertical cards on narrow screens. A project details interaction reveals more written context without leaving the page. A contact section lets visitors compose and copy a local draft brief; do not transmit it or claim actual client work.\n\nUse responsive semantic HTML, vanilla JavaScript and CSS. Avoid external libraries, fonts, third-party portraits, embedded footage and music. Make all controls accessible by keyboard; preserve focus and reduced-motion behavior. No forms submit externally. Source reference: Scrollhaus free sampler Rune (https://github.com/amj1994/scrollhaus-free/tree/main/sites/rune). Build an independent working design from this brief rather than republishing the original template; privately preserve the source snapshot.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://formshift-studio.neuronsarealsocool.chatgpt.site\nSource design reference: https://github.com/amj1994/scrollhaus-free/tree/main/sites/rune\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/formshift-studio/media/rebuilt-site-preview-aaf517ad8644f4.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/formshift-studio/media/source-42c36778c76197.zip\n- Original sculptural hero: https://lapis-slate-xvar.here.now/library/formshift-studio/media/folded-core-369b60292515cc.svg\n- Original graphic study 01: https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-01-50dcc1a49b0ab4.svg\n- Original graphic study 02: https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-02-8db858c4094fbb.svg\n- Original graphic study 03: https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-03-2cfe8cfec349e4.svg\n- Original graphic study 04: https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-04-8812b57ae3d924.svg\n- Original graphic study 05: https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-05-a05f485d8dbac3.svg\n- Original graphic study 06: https://lapis-slate-xvar.here.now/library/formshift-studio/media/study-06-28ce857ce9d38b.svg\n\nComponent notices: https://lapis-slate-xvar.here.now/library/formshift-studio/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/formshift-studio/media/rebuilt-site-preview-aaf517ad8644f4.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 8,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/formshift-studio.txt",
+    "noticeSource": "licenses/formshift-studio.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Formshift Studio",
+        "url": "https://formshift-studio.neuronsarealsocool.chatgpt.site",
+        "note": "Explore the sculptural hero, six studies, project notes and local brief builder."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Independent responsive design portfolio, seven original authored SVG images, opposing scroll strips, accessible project notes, local brief save and copy, actual live screenshot and runnable source. No source media, audio or real client work."
+  },
+  {
     "id": "morrow-korea",
     "title": "Morrow Korea",
     "description": "An illustrated Korean travel journal with layered dawn parallax, an interactive three-chapter itinerary, schematic map and local saving.",
