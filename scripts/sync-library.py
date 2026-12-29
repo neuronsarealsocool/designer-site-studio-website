@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'velum-roadworks':('Commerce','An editorial fictional road bicycle showcase with a pinned three-chapter visual study, illustrated frame finishes and local concept saving.',['Product story','Scroll chapters','Finish selector'],'rebuilt public Site thumbnail',None,None),
 'formshift-studio':('Interactive','A bold fictional creative portfolio with an original sculptural hero, opposing-scroll art strips, stacked project cards and a local brief builder.',['Creative portfolio','Scroll strips','Sticky project cards'],'rebuilt public Site thumbnail',None,None),
 'morrow-korea':('Interactive','An illustrated Korean travel journal with layered dawn parallax, an interactive three-chapter itinerary, schematic map and local saving.',['Layered parallax','Travel journal','Itinerary chapters'],'rebuilt public Site thumbnail',None,None),
 'kinetic-brief':('Interactive','A tactile curved reel of ten original illustrated product concepts, drag and keyboard navigation, optional stepping, and locally saved creative briefs.',['Curved carousel','Product concepts','Creative direction'],'rebuilt public Site thumbnail',None,None),
