@@ -1,5 +1,105 @@
 [
   {
+    "id": "copper-noodle",
+    "title": "Copper & Noodle",
+    "description": "An independent illustrated fictional pasta storefront with scroll-linked sauce chapters, three original cartons and a functional local demo basket.",
+    "category": "Commerce",
+    "tags": [
+      "Illustrated product",
+      "Scroll-linked",
+      "Local basket"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/rebuilt-site-preview-27105be3bd4ae3.jpg",
+        "bytes": 89874,
+        "sha256": "27105be3bd4ae39f85f49b6e4d220b4b3f9f86ecbe505efbd13a5b1a89476d17",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/source-2ab09b7dc2daea.zip",
+        "bytes": 15456,
+        "sha256": "2ab09b7dc2daea4c74f58c7bf687938e70456e0f5be2b2decf839cc5ec4cf92b",
+        "type": "application/zip"
+      },
+      {
+        "id": "jar",
+        "role": "Original roasted peanut jar illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/jar-7447372c34a191.svg",
+        "bytes": 4016,
+        "sha256": "7447372c34a1917041f558b16dfe580c4684497c5ee1ee08c26006614d617c74",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "ribbons",
+        "role": "Original folded pasta illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/ribbons-5b0636a4aa23aa.svg",
+        "bytes": 8128,
+        "sha256": "5b0636a4aa23aabbd89e2835a793752fa9a7074331301217049b31ea1c1bd373",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "bowl",
+        "role": "Original finished bowl illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/bowl-cbc0d8f9f0c558.svg",
+        "bytes": 7996,
+        "sha256": "cbc0d8f9f0c5587d95f7a45a5e98aa3cf28b49036482d73249ccb30a687921a1",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "twists",
+        "role": "Original twists carton illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/twists-c5679ea732af74.svg",
+        "bytes": 2617,
+        "sha256": "c5679ea732af74cc84a0011c729afe9572ad13c06fca5f57e6726b44a5113cc4",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "ribbons-pack",
+        "role": "Original ribbons carton illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/ribbons-pack-dba72419c2c4bf.svg",
+        "bytes": 2618,
+        "sha256": "dba72419c2c4bfa0b2de9bf52841eb018307eb4fada75f597ba84844dc64ee8a",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "tubes",
+        "role": "Original tubes carton illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/tubes-6d005ef64910e1.svg",
+        "bytes": 2987,
+        "sha256": "6d005ef64910e1bf70afa21e108be097099244aef1c80e357d1220502c4e8052",
+        "type": "image/svg+xml"
+      }
+    ],
+    "prompt": "# Copper & Noodle — an illustrated sauce journey\nCreate a fictional pasta storefront as a complete static HTML/CSS/JS prototype that runs without external services. Use a dark forest green, warm ochre and ivory palette with copper-brown sauce, editorial slab/serif lettering and original vector artwork. Design a three-part visual journey from a roasting jar of sauce, through folded noodles, to a finished bowl. Instead of copyrighted source footage or photos, build three independently illustrated SVG scenes and animate a continuous curved ribbon as the visitor scrolls. Place the broad scene on the right, with text and an explicit 01/02/03 chapter selector on the left. Keep the same visual frame through a sticky chapter sequence; interpolate illustration positions/opacities, colors and ribbon progress in both scroll directions. Three chapter buttons and a continue-to-shop link make the experience accessible without scrolling. On small screens show a readable stacked treatment, adequately sized controls and a compact stage. Respect reduced motion.\nBelow the story, display three distinct original, illustrated pasta cartons in a bright market-style product grid: Twists, Ribbons and Tubes. Each has a clear demo price and add-to-basket button. Make the local basket usable: increment, decrement, remove, total and local persistence, accessible drawer with close and keyboard Escape, no payment or actual checkout. Add a short illustrated preparation section and plain-language fictional allergen notice for peanut-based sauce. Clearly identify the shop as fictional. Use only independently authored SVG scene and carton assets; no copied media, music, logos, fonts or code. Test scroll forward/back, chapter navigation, responsive 320/390px and landscape, basket count, total, removal and reload persistence. Capture our own finished live hero as the library cover.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://copper-noodle.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/peanut-pasta\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/copper-noodle/media/rebuilt-site-preview-27105be3bd4ae3.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/copper-noodle/media/source-2ab09b7dc2daea.zip\n- Original roasted peanut jar illustration: https://lapis-slate-xvar.here.now/library/copper-noodle/media/jar-7447372c34a191.svg\n- Original folded pasta illustration: https://lapis-slate-xvar.here.now/library/copper-noodle/media/ribbons-5b0636a4aa23aa.svg\n- Original finished bowl illustration: https://lapis-slate-xvar.here.now/library/copper-noodle/media/bowl-cbc0d8f9f0c558.svg\n- Original twists carton illustration: https://lapis-slate-xvar.here.now/library/copper-noodle/media/twists-c5679ea732af74.svg\n- Original ribbons carton illustration: https://lapis-slate-xvar.here.now/library/copper-noodle/media/ribbons-pack-dba72419c2c4bf.svg\n- Original tubes carton illustration: https://lapis-slate-xvar.here.now/library/copper-noodle/media/tubes-6d005ef64910e1.svg\n\nComponent notices: https://lapis-slate-xvar.here.now/library/copper-noodle/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/copper-noodle/media/rebuilt-site-preview-27105be3bd4ae3.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 7,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/copper-noodle.txt",
+    "noticeSource": "licenses/copper-noodle.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Copper & Noodle",
+        "url": "https://copper-noodle.neuronsarealsocool.chatgpt.site",
+        "note": "Explore the jar, toss and table chapters, then add, adjust and remove fictional pasta products in the local demo basket."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Independent responsive fictional pasta storefront, six original SVG illustrations, scroll-linked chapter crossfade, direct controls, local basket with quantity and removal, actual screenshot and runnable source. No source media, external checkout or real purchases."
+  },
+  {
     "id": "bloomfield-morphology",
     "title": "Bloomfield Morphology",
     "description": "An independent botanical point-cloud exhibit with 2,400 procedural particles that morph between seed, frond and blossom, driven by scrolling or direct controls.",
