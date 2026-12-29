@@ -1,5 +1,73 @@
 [
   {
+    "id": "fieldmark-harvest",
+    "title": "Fieldmark Harvest",
+    "description": "A fictional vineyard operations dashboard with an illustrated field map, synchronized work orders, harvest metrics and locally persisted simulated state.",
+    "category": "Workflows",
+    "tags": [
+      "Operations dashboard",
+      "Interactive map",
+      "Local simulation"
+    ],
+    "kind": "Workflow",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/rebuilt-site-preview-a93bf033e494a5.jpg",
+        "bytes": 129899,
+        "sha256": "a93bf033e494a565f6663bb3f64439dec913821d483d000b5d60bf6d2e0b0809",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/source-75c92f356e559e.zip",
+        "bytes": 14333,
+        "sha256": "75c92f356e559e53b512850df5214aef5e354791fff4b89606f9a1a6c3bef94a",
+        "type": "application/zip"
+      },
+      {
+        "id": "field-map",
+        "role": "Original autumn vineyard map illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/field-map-78689f4f2761cd.svg",
+        "bytes": 93142,
+        "sha256": "78689f4f2761cd18b9ae34d5ddc59b5e2f860d56250cf826719f12c897dda8b4",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "grape-mark",
+        "role": "Original grape cluster illustration",
+        "url": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/grape-mark-fc11e8b82d4c6c.svg",
+        "bytes": 1727,
+        "sha256": "fc11e8b82d4c6c816f83f00798e49806c906df1ca62edc30f630585757723994",
+        "type": "image/svg+xml"
+      }
+    ],
+    "prompt": "Build Fieldmark Harvest, a fictional vineyard field-operations dashboard for a seasonal work crew. The key idea is an interactive landscape with field blocks whose state changes the overview, task queue and activity feed together. Use an original illustrative aerial map of an autumn vineyard rather than any external photography or footage. On a wide screen, establish a clear three-part composition: left harvest overview and activity, central map with selectable field pins, right selected-block detail and work order. Dark warm panels, rust and sage accents, legible system type, daylight agricultural colours and precise tabular counts. The landscape must be a friendly schematic not an actual geographic map. Place five accessible block buttons over matching field positions, with names, status and readable selected state. The selected field shows variety, fictional hectares, crew readiness and a local action. Start picking on ready blocks moves them to active, logs the operation, updates picking/ready/tonnage overview, and changes work-order status; mark picked when active; completed block cannot start again. Other blocks are not ready until selected and read, preserve sensible simulated states. Persist simulated progress in browser-local storage, provide clear reset demo state and no external submission. Use a compact status legend, original vineyard geometry and subtle CSS motion only. On phones the map sits above stacked overview, selected block and feed, with large touch targets and no clipped text. Respect keyboard and reduced motion, use semantic headings and live status. All data is fictional; no actual agricultural recommendation or operation.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://fieldmark-harvest.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/vineyard-ops\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/rebuilt-site-preview-a93bf033e494a5.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/source-75c92f356e559e.zip\n- Original autumn vineyard map illustration: https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/field-map-78689f4f2761cd.svg\n- Original grape cluster illustration: https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/grape-mark-fc11e8b82d4c6c.svg\n\nComponent notices: https://lapis-slate-xvar.here.now/library/fieldmark-harvest/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/fieldmark-harvest/media/rebuilt-site-preview-a93bf033e494a5.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 3,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/fieldmark-harvest.txt",
+    "noticeSource": "licenses/fieldmark-harvest.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Fieldmark Harvest",
+        "url": "https://fieldmark-harvest.neuronsarealsocool.chatgpt.site",
+        "note": "Explore five map fields, start and complete fictional picking jobs, verify linked metrics and reset the demo."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Independent responsive vineyard dashboard, two original SVG illustrations, five selectable fields, synchronized simulated work orders, harvest overview, activity feed and local persistence/reset. Actual live screenshot and runnable source. No original source media or real operations."
+  },
+  {
     "id": "prismline-optics",
     "title": "Prismline Optics",
     "description": "An independent fictional optical design showcase with scroll-guided frame, lens-layer and profile chapters, three illustrated tints and local concept saving.",
