@@ -1,5 +1,97 @@
 [
   {
+    "id": "cinder-and-crumb",
+    "title": "Cinder & Crumb",
+    "description": "An independent illustrated dessert workshop with four scroll-linked assembly chapters, five original SVG layers, two garnish choices and local recipe saving.",
+    "category": "Interactive",
+    "tags": [
+      "Scroll assembly",
+      "Illustrated layers",
+      "Recipe selector"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/rebuilt-site-preview-46922212ee11e0.jpg",
+        "bytes": 73960,
+        "sha256": "46922212ee11e019d3e816c3bc385bbeb2e7403a4d5265f82b986831e150abfe",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/source-686109c81fc8e3.zip",
+        "bytes": 9587,
+        "sha256": "686109c81fc8e3a98526ddb8867d2fd9cf0c07edb7f2811fdb456e8f4643a638",
+        "type": "application/zip"
+      },
+      {
+        "id": "brownie",
+        "role": "Original illustrated brownie dessert layer",
+        "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/brownie-8b1e4e99b65458.svg",
+        "bytes": 1757,
+        "sha256": "8b1e4e99b65458fe9fe1270dc598bf9c8d74bf7a35e2ee786f0f8e61952813bf",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "cream",
+        "role": "Original illustrated cream dessert layer",
+        "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/cream-c103dada0885f0.svg",
+        "bytes": 1068,
+        "sha256": "c103dada0885f09635ea0a2fee2cee4df9d33c67000f4d2922c07226263c3925",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "glaze",
+        "role": "Original illustrated glaze dessert layer",
+        "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/glaze-75154858e937d4.svg",
+        "bytes": 773,
+        "sha256": "75154858e937d42a884210778dbcce1dfad683d0bc590cffdeec9ccc60809380",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "berry",
+        "role": "Original illustrated berry dessert layer",
+        "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/berry-2920c46fb592e9.svg",
+        "bytes": 1056,
+        "sha256": "2920c46fb592e9cf7201731bb35562df343c9d2441f779d7dbd4aeeb0391d020",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "hazelnut",
+        "role": "Original illustrated hazelnut dessert layer",
+        "url": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/hazelnut-6a7cb3f2f9ccba.svg",
+        "bytes": 887,
+        "sha256": "6a7cb3f2f9ccbafd072cf8788277b8a23d1e4505a9499beefa702b46f9e6fccb",
+        "type": "image/svg+xml"
+      }
+    ],
+    "prompt": "# Cinder & Crumb — Build the bite\nDesign an independently created dessert workshop with an editorial scroll narrative. A four-stage recipe builds a fictional brownie sundae in the viewer: baked chocolate square, cold cream, warm chocolate ribbons, then a berry or hazelnut finishing accent. Instead of using an existing film, construct original illustrated food layers as separate grouped SVG artwork with shaded isometric edges, crumb texture, subtle reflections and a plate shadow. Use a cream-and-ink masthead, dark chocolate scene, brush-red fruit accents and tall editorial type. Let scroll advance and reverse the physical assembly: sticky stage, four text chapters, responsive phase indicator, layer transitions that can be inspected at each chapter. Support real stage buttons, direct step navigation, smooth scroll, keyboard access and no blank frames. Provide two finishing selections on the final chapter with immediate visible change, a fictional recipe card and local preference storage; no actual commerce or external connections. On phone, use a compact sticky illustrated assembly above readable stacked chapters, with direct buttons and no horizontal overflow; in reduced motion, all phase changes are immediate, no auto playback. Original vector media and system typography only. Distinct brand, arrangement and copy from any reference, no external videos, assets, copied source or trademarks.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://cinder-and-crumb.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/waffle-layer-scroll\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/rebuilt-site-preview-46922212ee11e0.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/source-686109c81fc8e3.zip\n- Original illustrated brownie dessert layer: https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/brownie-8b1e4e99b65458.svg\n- Original illustrated cream dessert layer: https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/cream-c103dada0885f0.svg\n- Original illustrated glaze dessert layer: https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/glaze-75154858e937d4.svg\n- Original illustrated berry dessert layer: https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/berry-2920c46fb592e9.svg\n- Original illustrated hazelnut dessert layer: https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/hazelnut-6a7cb3f2f9ccba.svg\n\nComponent notices: https://lapis-slate-xvar.here.now/library/cinder-and-crumb/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/cinder-and-crumb/media/rebuilt-site-preview-46922212ee11e0.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 6,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/cinder-and-crumb.txt",
+    "noticeSource": "licenses/cinder-and-crumb.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Cinder & Crumb",
+        "url": "https://cinder-and-crumb.neuronsarealsocool.chatgpt.site",
+        "note": "Scroll through a four-stage brownie assembly, choose berry or hazelnut, and save a local example recipe."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Independent responsive fictional dessert workshop, five original illustrated SVG layers, reversible scroll-linked assembly, direct chapter controls, two garnish choices, reduced-motion support and local recipe saving. Actual screenshot and runnable source; no source media or real purchasing."
+  },
+  {
     "id": "amberfield-living-archive",
     "title": "Amberfield",
     "description": "An independent botanical-material exhibit with an original illustrated honey specimen, three selectable varieties, motion controls and locally saved selection.",
