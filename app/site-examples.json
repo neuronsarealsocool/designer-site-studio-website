@@ -300,5 +300,12 @@
       "url": "https://moss-and-mill.neuronsarealsocool.chatgpt.site",
       "note": "Explore grind, pour, whisk and ceramic selection, then save or reset a local sample ritual."
     }
+  ],
+  "tide-and-still": [
+    {
+      "label": "Explore Tide & Still",
+      "url": "https://tide-and-still.neuronsarealsocool.chatgpt.site",
+      "note": "Explore three procedural ocean shapes and a silent timer, then remember a local scene."
+    }
   ]
 }
