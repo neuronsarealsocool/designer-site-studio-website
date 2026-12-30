@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'amberfield-living-archive':('Interactive','An independent botanical-material exhibit with an original illustrated honey specimen, three selectable varieties, motion controls and locally saved selection.',['Material study','Animated vector','Specimen selector'],'rebuilt public Site thumbnail',None,None),
 'serein-field':('Commerce','An independent illustrated fictional fragrance gallery with three scent families, six bottle studies, detail notes and a local demo collection.',['Fragrance gallery','Category navigation','Local collection'],'rebuilt public Site thumbnail',None,None),
 'copper-noodle':('Commerce','An independent illustrated fictional pasta storefront with scroll-linked sauce chapters, three original cartons and a functional local demo basket.',['Illustrated product','Scroll-linked','Local basket'],'rebuilt public Site thumbnail',None,None),
 'bloomfield-morphology':('Interactive','An independent botanical point-cloud exhibit with 2,400 procedural particles that morph between seed, frond and blossom, driven by scrolling or direct controls.',['Particle morph','Scroll-linked','Procedural geometry'],'rebuilt public Site thumbnail',None,None),

@@ -1,5 +1,65 @@
 [
   {
+    "id": "amberfield-living-archive",
+    "title": "Amberfield",
+    "description": "An independent botanical-material exhibit with an original illustrated honey specimen, three selectable varieties, motion controls and locally saved selection.",
+    "category": "Interactive",
+    "tags": [
+      "Material study",
+      "Animated vector",
+      "Specimen selector"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/amberfield-living-archive/media/rebuilt-site-preview-77216a32ce7905.jpg",
+        "bytes": 95913,
+        "sha256": "77216a32ce7905963937370df192a8ee6a49d761efadd7da61babb209a1bbd77",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/amberfield-living-archive/media/source-8a579e8904cdb3.zip",
+        "bytes": 7775,
+        "sha256": "8a579e8904cdb3f040172aa53561a9c255fbeb8c1e86454e7a11a7b3fd8c36f0",
+        "type": "application/zip"
+      },
+      {
+        "id": "liquid-specimen",
+        "role": "Original vector honey specimen and pedestal",
+        "url": "https://lapis-slate-xvar.here.now/library/amberfield-living-archive/media/liquid-specimen-1d9ce7244b053a.svg",
+        "bytes": 3979,
+        "sha256": "1d9ce7244b053af62ca23290df9d99aa53bbe44adb9ed9a7a40852753ee76ef6",
+        "type": "image/svg+xml"
+      }
+    ],
+    "prompt": "# Amberfield — The living archive\nDesign an independently authored, fictional botanical-material research exhibit for a honey studio. It should feel like a museum specimen and contemporary editorial rather than a shop template. Use one warm, softly illuminated composition with a large honey-colored evolving sculptural specimen hovering above a brushed-metal stand. Make a unique procedural illustration: irregular lobes, translucent warm-gold gradients, tiny suspended bubbles and a slow orbital tilt, with separate shadow and metallic base. Do not use source video, imagery, or its layout, copy or branding. Draw the object in original vector paths and provide a static fallback when reduced motion is requested. \nBuild a responsive accessible static HTML, CSS and JS experience with a strong two-column desktop grid; monochrome terracotta editorial typography, a column of three selectable honey specimen varieties, a descriptive data panel, and a large stage. Distinct specimens should change color, viscosity description, region (fictional), object silhouette and numeric viscosity index. Make motion independently pauseable, preserve choice locally, provide keyboard navigation and a polite status message. Avoid medical claims or real research data. On narrow screens, stack the editorial heading, specimen illustration and controls; no horizontal overflow. Use only original vector illustration, system type and code. Include clear labels, focus-visible styles, large touch targets and meaningful reduced-motion behavior. \n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://amberfield-living-archive.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/honey-lab\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/amberfield-living-archive/media/rebuilt-site-preview-77216a32ce7905.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/amberfield-living-archive/media/source-8a579e8904cdb3.zip\n- Original vector honey specimen and pedestal: https://lapis-slate-xvar.here.now/library/amberfield-living-archive/media/liquid-specimen-1d9ce7244b053a.svg\n\nComponent notices: https://lapis-slate-xvar.here.now/library/amberfield-living-archive/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/amberfield-living-archive/media/rebuilt-site-preview-77216a32ce7905.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 2,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/amberfield-living-archive.txt",
+    "noticeSource": "licenses/amberfield-living-archive.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Amberfield",
+        "url": "https://amberfield-living-archive.neuronsarealsocool.chatgpt.site",
+        "note": "Explore three fictional honey varieties, change the specimen tone and silhouette, and pause the ambient motion."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Independent responsive fictional material exhibit, original SVG honey specimen, three selectable tints and silhouettes, paused motion and local selection, actual screenshot and runnable source. No source media, medical claims or real lab data."
+  },
+  {
     "id": "serein-field",
     "title": "Serein Field",
     "description": "An independent illustrated fictional fragrance gallery with three scent families, six bottle studies, detail notes and a local demo collection.",
