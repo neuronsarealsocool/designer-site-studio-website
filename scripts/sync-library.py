@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'moss-and-mill':('Interactive','An independent illustrated green-tea ritual with four scroll-linked chapters, interactive grinding, pouring and whisking, selectable ceramics and local ritual saving.',['Illustrated ritual','Scroll navigation','Ceramic selector'],'rebuilt public Site thumbnail',None,None),
 'juniper-and-steel':('Interactive','An independent illustrated neighborhood barber studio with three scroll-linked perspective scenes, direct chapter navigation and locally saved example service preferences.',['Illustrated walkthrough','Scroll chapters','Service selector'],'rebuilt public Site thumbnail',None,None),
 'cinder-and-crumb':('Interactive','An independent illustrated dessert workshop with four scroll-linked assembly chapters, five original SVG layers, two garnish choices and local recipe saving.',['Scroll assembly','Illustrated layers','Recipe selector'],'rebuilt public Site thumbnail',None,None),
 'amberfield-living-archive':('Interactive','An independent botanical-material exhibit with an original illustrated honey specimen, three selectable varieties, motion controls and locally saved selection.',['Material study','Animated vector','Specimen selector'],'rebuilt public Site thumbnail',None,None),

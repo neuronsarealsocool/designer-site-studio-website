@@ -1,5 +1,89 @@
 [
   {
+    "id": "moss-and-mill",
+    "title": "Moss & Mill",
+    "description": "An independent illustrated green-tea ritual with four scroll-linked chapters, interactive grinding, pouring and whisking, selectable ceramics and local ritual saving.",
+    "category": "Interactive",
+    "tags": [
+      "Illustrated ritual",
+      "Scroll navigation",
+      "Ceramic selector"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/rebuilt-site-preview-5c1a62f9e3abfb.jpg",
+        "bytes": 62101,
+        "sha256": "5c1a62f9e3abfbfcfec2dc6dcc9cd5839c9d081a4e01bb1dc651bb4797109fad",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/source-5214ac549afb2b.zip",
+        "bytes": 10644,
+        "sha256": "5214ac549afb2b71bdfc174879e50d391311b1191fb4f895c88cf02d9ea214fa",
+        "type": "application/zip"
+      },
+      {
+        "id": "mill",
+        "role": "Original illustrated mill tea ritual scene",
+        "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/mill-06fd4f3895738e.svg",
+        "bytes": 2559,
+        "sha256": "06fd4f3895738edbebaa1817af22f6eae3f841a2d4cd0b6584b9541c2964b60e",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "pour",
+        "role": "Original illustrated pour tea ritual scene",
+        "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/pour-15345692bd7169.svg",
+        "bytes": 2072,
+        "sha256": "15345692bd71692c95ddf8e15882fa6e0e18cd5c10ea48d4ff85bc565dfa3af8",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "whisk",
+        "role": "Original illustrated whisk tea ritual scene",
+        "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/whisk-c3f29dd231544e.svg",
+        "bytes": 1874,
+        "sha256": "c3f29dd231544e51426036c0e84e6361b67c2bc48cede03cc510de55769d92b8",
+        "type": "image/svg+xml"
+      },
+      {
+        "id": "vessel",
+        "role": "Original illustrated vessel tea ritual scene",
+        "url": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/vessel-56692b38713b7b.svg",
+        "bytes": 1460,
+        "sha256": "56692b38713b7b279104fbb599d6f6fea8cbb129a81f433d5fda0d7cbfe56cae",
+        "type": "image/svg+xml"
+      }
+    ],
+    "prompt": "# Moss & Mill — A slower ritual\nCreate an independent fictional stone-ground green-tea studio. Design an airy cream and soft botanical-green composition with a giant editorial title, original illustration and precise tactile controls. Present four meaningful chapters: stone mill, measured water, whisked bowl, chosen ceramic vessel. Use original SVG drawings with independently authored textures and shaded forms instead of the reference film: a circular stone hand mill with a wooden handle and green powder, a pouring kettle and ceramic bowl, a frothy ceramic bowl with whisk, and four ceramic tints. Stages respond to scroll and direct step navigation; controls must actually change simulated grind, water and whisk values and visual state. A bowl choice modifies the final illustration, and save a sample ritual preference locally without implying any purchase or real recipe advice. Include a progress readout, reset, keyboard operability, meaningful alternative text and immediate reduced-motion mode. The visual experience is illustrated and interactive, not continuous film. Mobile uses a compact top composition and touch-friendly stage controls, no overflow. Use original media, system fonts and static HTML/CSS/JS only; no copied source code, source assets or external service calls.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://moss-and-mill.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/stone-mill-matcha\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/moss-and-mill/media/rebuilt-site-preview-5c1a62f9e3abfb.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/moss-and-mill/media/source-5214ac549afb2b.zip\n- Original illustrated mill tea ritual scene: https://lapis-slate-xvar.here.now/library/moss-and-mill/media/mill-06fd4f3895738e.svg\n- Original illustrated pour tea ritual scene: https://lapis-slate-xvar.here.now/library/moss-and-mill/media/pour-15345692bd7169.svg\n- Original illustrated whisk tea ritual scene: https://lapis-slate-xvar.here.now/library/moss-and-mill/media/whisk-c3f29dd231544e.svg\n- Original illustrated vessel tea ritual scene: https://lapis-slate-xvar.here.now/library/moss-and-mill/media/vessel-56692b38713b7b.svg\n\nComponent notices: https://lapis-slate-xvar.here.now/library/moss-and-mill/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/moss-and-mill/media/rebuilt-site-preview-5c1a62f9e3abfb.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 5,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/moss-and-mill.txt",
+    "noticeSource": "licenses/moss-and-mill.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Moss & Mill",
+        "url": "https://moss-and-mill.neuronsarealsocool.chatgpt.site",
+        "note": "Explore grind, pour, whisk and ceramic selection, then save or reset a local sample ritual."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Independent responsive fictional green-tea studio, four original illustrative SVG scenes, scroll and direct chapter navigation, interactive grind/pour/whisk controls and ceramic tints, local saving and reset. Actual screenshot and runnable source; no source media, true measurements or purchases."
+  },
+  {
     "id": "juniper-and-steel",
     "title": "Juniper & Steel",
     "description": "An independent illustrated neighborhood barber studio with three scroll-linked perspective scenes, direct chapter navigation and locally saved example service preferences.",
