@@ -1,5 +1,57 @@
 [
   {
+    "id": "strata-object-lab",
+    "title": "Strata Object Lab",
+    "description": "An original interactive sectional sculpture exhibit with ceramic shell, copper framework, amber core and locally saved depth and rotation controls.",
+    "category": "Interactive",
+    "tags": [
+      "Sectional illustration",
+      "Material study",
+      "Local preferences"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/strata-object-lab/media/rebuilt-site-preview-0decf83f9be043.jpg",
+        "bytes": 100893,
+        "sha256": "0decf83f9be04310e0f4f2c886056e14fdf0534d70f493f8fcb0cb0286eff66e",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/strata-object-lab/media/source-5057da4511225f.zip",
+        "bytes": 5368,
+        "sha256": "5057da4511225f320ebce089c559c5aab852c4620ebe6a62c7f0058d726b2b78",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "# Strata Object Lab\nCreate a completely independent, silent editorial exhibit for a fictional material research studio. Use midnight graphite, limestone, warm copper and translucent amber. Present a large cutaway sculpture showing the relationship between outer skin, supporting ribs and inner core. Generate the form entirely with inline SVG and procedural geometry rather than using any source assets. Place the sculpture on a subtly gridded dark stage with a large first-screen editorial headline, short contextual copy and a clear control panel. Provide three section modes: Surface, Framework and Core. The form uses an oblique 3D-like projection of elliptical layers whose opacity and spacing change with section selection. Add a keyboard-operable rotation range and depth range; the rotation changes projection and the depth shifts the slice edge. Display meaningful values and descriptive text for each mode, and preserve range/mode locally. Offer a reset button; maintain a usable stacked layout on narrow screens, no horizontal overflow, no automatic audio and no motion required. Below, explain the three material studies through original vector diagram panels. Use real button names, accessible range labels, clear focus indicators, and no third-party calls or contact submission. All data and studio content are fictional, all art and code original.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://strata-object-lab.neuronsarealsocool.chatgpt.site\nSource design reference: https://scrollhaus.ai/sites/plenum/index.html\nOriginal live preview: https://scrollhaus.ai/?live=plenum\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/strata-object-lab/media/rebuilt-site-preview-0decf83f9be043.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/strata-object-lab/media/source-5057da4511225f.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/strata-object-lab/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/strata-object-lab/media/rebuilt-site-preview-0decf83f9be043.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/strata-object-lab.txt",
+    "noticeSource": "licenses/strata-object-lab.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Strata Object Lab",
+        "url": "https://strata-object-lab.neuronsarealsocool.chatgpt.site",
+        "note": "Inspect three material layers and adjust the projected sectional vessel."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original responsive SVG sectional vessel with three material modes, adjustable rotation and depth, and local memory. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "fieldnote-atlas",
     "title": "Fieldnote Atlas",
     "description": "An original interactive climate-story atlas with schematic regions, illustrated fictional stories and a locally saved reading list.",

@@ -405,5 +405,12 @@
       "url": "https://fieldnote-atlas.neuronsarealsocool.chatgpt.site",
       "note": "Explore five fictional regional climate stories and save a local reading list."
     }
+  ],
+  "strata-object-lab": [
+    {
+      "label": "Explore Strata Object Lab",
+      "url": "https://strata-object-lab.neuronsarealsocool.chatgpt.site",
+      "note": "Inspect three material layers and adjust the projected sectional vessel."
+    }
   ]
 }
