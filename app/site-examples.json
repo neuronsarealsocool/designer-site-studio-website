@@ -342,5 +342,12 @@
       "url": "https://spritz-signal.neuronsarealsocool.chatgpt.site",
       "note": "Choose a flavour, explore the projected product and build a local demo tasting flight."
     }
+  ],
+  "rallyfield-tennis-club": [
+    {
+      "label": "Explore Rallyfield Tennis Club",
+      "url": "https://rallyfield-tennis-club.neuronsarealsocool.chatgpt.site",
+      "note": "Explore three court surfaces and create a locally saved practice plan."
+    }
   ]
 }

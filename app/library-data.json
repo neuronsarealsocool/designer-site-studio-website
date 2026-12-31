@@ -1,5 +1,57 @@
 [
   {
+    "id": "rallyfield-tennis-club",
+    "title": "Rallyfield Tennis Club",
+    "description": "An original illustrated fictional tennis club with interactive court surfaces, scroll-guided ball motion and a locally saved practice planner.",
+    "category": "Sports",
+    "tags": [
+      "Tennis",
+      "Interactive courts",
+      "Local practice planner"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/rallyfield-tennis-club/media/rebuilt-site-preview-1b0c5c05219f76.jpg",
+        "bytes": 110877,
+        "sha256": "1b0c5c05219f76c3dc7ced9e42994804856ee8d59f7c9afb9ee5e9fb68959e6e",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/rallyfield-tennis-club/media/source-b9c127f74f2b68.zip",
+        "bytes": 6127,
+        "sha256": "b9c127f74f2b68a07ac2b3b442edaa63c5b6126d7989d11aad8c968cbbb9f1d0",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "# Rallyfield Tennis Club — independent interactive reference\nCreate a polished responsive fictional tennis academy with an expressive original illustrated aerial clay court and distinctive cream, rust, and dark forest palette. Organise the visitor journey around a split hero, a tactile court explorer, an academy lesson selector, and a local practice plan. The hero should pair oversized editorial typography with an independently drawn court, ball and racket: use SVG geometry, no external imagery, no source media or copied assets. Add a discreet visual ball trace controlled by scroll position and a pause control respecting reduced-motion preferences. Keep text legible and responsive at 320px. Use native buttons and labelled controls with focus indication. The court explorer should offer clay, grass and hard court, changing the illustration, statistics and advice; the lesson planner should offer three levels and three time choices, displaying and storing a practice plan locally, never submitting a real reservation. Include transparent fictional rates and reset. Prefer original copy, original artwork, and accessible interactions, no paid assets, remote requests or music. Include source and licence notes separately, never place a decorative licence link in the interface.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://rallyfield-tennis-club.neuronsarealsocool.chatgpt.site\nSource design reference: https://www.getlayers.ai/layer/baseline\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/rallyfield-tennis-club/media/rebuilt-site-preview-1b0c5c05219f76.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/rallyfield-tennis-club/media/source-b9c127f74f2b68.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/rallyfield-tennis-club/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/rallyfield-tennis-club/media/rebuilt-site-preview-1b0c5c05219f76.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/rallyfield-tennis-club.txt",
+    "noticeSource": "licenses/rallyfield-tennis-club.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Rallyfield Tennis Club",
+        "url": "https://rallyfield-tennis-club.neuronsarealsocool.chatgpt.site",
+        "note": "Explore three court surfaces and create a locally saved practice plan."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Responsive tennis academy: original court illustration, reversible scroll motion, three surface choices and local practice plan. Actual public screenshot and runnable source; no original source media or audio."
+  },
+  {
     "id": "spritz-signal",
     "title": "Spritz Signal",
     "description": "An original interactive botanical beverage showcase with a procedurally projected cylindrical can, cursor-responsive ornaments, three flavour worlds and a locally saved demo basket.",
