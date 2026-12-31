@@ -321,5 +321,12 @@
       "url": "https://daybreak-roastery.neuronsarealsocool.chatgpt.site",
       "note": "Adjust morning light, explore three roasts and plan a quiet brew."
     }
+  ],
+  "northmere-field-lodges": [
+    {
+      "label": "Explore Northmere Field Lodges",
+      "url": "https://northmere-field-lodges.neuronsarealsocool.chatgpt.site",
+      "note": "Explore three quiet shelters, switch nightfall and save a fictional stay plan."
+    }
   ]
 }
