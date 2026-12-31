@@ -419,5 +419,12 @@
       "url": "https://sundown-coach-routes.neuronsarealsocool.chatgpt.site",
       "note": "Explore three fictional routes, four journey scenes and a local seat plan."
     }
+  ],
+  "signal-loom-studio": [
+    {
+      "label": "Explore Signal Loom Studio",
+      "url": "https://signal-loom-studio.neuronsarealsocool.chatgpt.site",
+      "note": "Explore three original patterns with adjustable intensity and local settings."
+    }
   ]
 }

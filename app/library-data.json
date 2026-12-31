@@ -1,5 +1,57 @@
 [
   {
+    "id": "signal-loom-studio",
+    "title": "Signal Loom Studio",
+    "description": "An original silent procedural motion studio with three interference patterns, adjustable intensity and locally saved settings.",
+    "category": "Interactive",
+    "tags": [
+      "Procedural canvas",
+      "Motion",
+      "Local preferences"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/signal-loom-studio/media/rebuilt-site-preview-ce8f25614f21ff.jpg",
+        "bytes": 162168,
+        "sha256": "ce8f25614f21ff953ab21cb9e60519725b4f5e34f18e236a6e924dc2fdb2a1f4",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/signal-loom-studio/media/source-647c07e2382ee1.zip",
+        "bytes": 4680,
+        "sha256": "647c07e2382ee167261a21392b53322210ed18f5b852b013ff00611619235553",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "Create Signal Loom Studio, an original fictional experimental visual design studio. Its one-page experience opens a dark charcoal exhibition with warm off-white oversized typography and a luminous acid-green woven field. Use an original canvas drawing with concentric, displaced contours, three selectable interference patterns (Phase, Drift, Echo), a continuous intensity control, optional pause, reduced-motion support, and saved local preferences. Include a concise introduction, three selectable experiment cards with distinct visuals and explanatory text, and a project concept section; use no actual contact or booking, no external assets, no audio or video. The field should respond to the chosen pattern and intensity, and subtly evolve when motion is enabled. On narrow screens stack the controls and preserve the readable composition. Ensure keyboard-accessible buttons, labels, contrast, clear focus, and reset. Reference direction: Scrollhaus INTERFERENCE; independently implement all visuals, code and copy. Do not reproduce or fetch the source video, original imagery, brand or wording.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://signal-loom-studio.neuronsarealsocool.chatgpt.site\nSource design reference: https://scrollhaus.ai/sites/interference/index.html\nOriginal live preview: https://scrollhaus.ai/?live=interference\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/signal-loom-studio/media/rebuilt-site-preview-ce8f25614f21ff.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/signal-loom-studio/media/source-647c07e2382ee1.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/signal-loom-studio/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/signal-loom-studio/media/rebuilt-site-preview-ce8f25614f21ff.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/signal-loom-studio.txt",
+    "noticeSource": "licenses/signal-loom-studio.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Signal Loom Studio",
+        "url": "https://signal-loom-studio.neuronsarealsocool.chatgpt.site",
+        "note": "Explore three original patterns with adjustable intensity and local settings."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original responsive procedural canvas motion studies, three patterns, intensity and local settings. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "sundown-coach-routes",
     "title": "Sundown Coach Routes",
     "description": "An original fictional illustrated scenic coach journey with four selectable chapters, three routes, cabin seat selection and browser-local preferences.",
