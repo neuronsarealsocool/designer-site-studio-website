@@ -363,5 +363,12 @@
       "url": "https://flowmark-ledger.neuronsarealsocool.chatgpt.site",
       "note": "Explore synchronized sample cashflow periods, filters and a local illustrative goal."
     }
+  ],
+  "harborline-cargo": [
+    {
+      "label": "Explore Harborline Cargo",
+      "url": "https://harborline-cargo.neuronsarealsocool.chatgpt.site",
+      "note": "Explore three fictional transport modes, keyboard progress and a local shipment brief."
+    }
   ]
 }

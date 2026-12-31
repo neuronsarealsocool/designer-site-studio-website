@@ -1,5 +1,57 @@
 [
   {
+    "id": "harborline-cargo",
+    "title": "Harborline Cargo",
+    "description": "An original illustrated multimodal freight route atlas, with three transport modes, keyboard-controlled journey progress and a browser-local downloadable shipment brief.",
+    "category": "Interactive",
+    "tags": [
+      "Transport",
+      "Route atlas",
+      "Local brief"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/harborline-cargo/media/rebuilt-site-preview-e456e53ca0aac3.jpg",
+        "bytes": 114727,
+        "sha256": "e456e53ca0aac3af5502903d917d7e0840e3056a721859a9112878d44040a240",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/harborline-cargo/media/source-1e044aa3c462ac.zip",
+        "bytes": 6549,
+        "sha256": "1e044aa3c462ac03c8908c86eac965f58186599983727b0a04d6c76b69020b87",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "# Harborline Cargo — independent website prompt\nCreate a self-contained responsive browser-local editorial experience for a fictional freight coordinator. Independent visual concept: a night-blue/navy charting desk, oversized cream type and vivid lime marker accents. Draw an original inline SVG coastline/harbour, stylised cargo ship, route geometry and map grids without external imagery or media. Set the top page as a two-column editorial masthead and cartographic hero. Animate a small cargo marker along an SVG route when the visitor moves a progress slider; preserve direct manipulation, keyboard access, readable controls and reduced motion. Provide three selectable modes (ocean, air, rail), each with a different route geometry, illustrative transit time, mode description and milestone labels; never present sample values as live tracking or real quotes. Build an accessible locally saved shipment brief form with origin, destination, load units and mode; display the summary and allow a plain text file download, with a reset option. No backend or network requests, contact submissions, external audio, source images, models, code or copied marketing text. Add an explicit fictional demonstration label, test at 320px, 390px and desktop. All imagery is original code-drawn illustration; retain this prompt and independent implementation notice in downloadable pack.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://harborline-cargo.neuronsarealsocool.chatgpt.site\nSource design reference: https://scrollhaus.ai/sites/freight-forward/index.html\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/harborline-cargo/media/rebuilt-site-preview-e456e53ca0aac3.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/harborline-cargo/media/source-1e044aa3c462ac.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/harborline-cargo/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/harborline-cargo/media/rebuilt-site-preview-e456e53ca0aac3.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/harborline-cargo.txt",
+    "noticeSource": "licenses/harborline-cargo.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Harborline Cargo",
+        "url": "https://harborline-cargo.neuronsarealsocool.chatgpt.site",
+        "note": "Explore three fictional transport modes, keyboard progress and a local shipment brief."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Responsive fictional transport atlas: original SVG route chart, ocean/air/rail modes, illustrative progress and local shipment brief. Actual public screenshot and runnable source; no provider media or audio."
+  },
+  {
     "id": "flowmark-ledger",
     "title": "Flowmark Ledger",
     "description": "An original fictional cashflow workspace with synchronized sample charts, period and activity filters, and locally saved illustrative spending goals.",
