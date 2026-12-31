@@ -384,5 +384,12 @@
       "url": "https://foldline-cycles.neuronsarealsocool.chatgpt.site",
       "note": "Configure an original bicycle illustration, select components, and save a local demo bag."
     }
+  ],
+  "kinetic-kiln": [
+    {
+      "label": "Explore Kinetic Kiln",
+      "url": "https://kinetic-kiln.neuronsarealsocool.chatgpt.site",
+      "note": "Arrange a virtual ceramic bead field, adjust gravity and save local composition settings."
+    }
   ]
 }

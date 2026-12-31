@@ -1,5 +1,57 @@
 [
   {
+    "id": "kinetic-kiln",
+    "title": "Kinetic Kiln",
+    "description": "An original interactive ceramic bead sculpture with spring-arranged geometric compositions, simulated gravity, scatter, pause and browser-local preferences.",
+    "category": "Interactive",
+    "tags": [
+      "Procedural art",
+      "Particle physics",
+      "Local preferences"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-kiln/media/rebuilt-site-preview-4a793754a77170.jpg",
+        "bytes": 118741,
+        "sha256": "4a793754a771706bdd0f76a40fda2a051aef354365a5fb34c9a088fbc40f9ea5",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/kinetic-kiln/media/source-cce2c61f6f5f19.zip",
+        "bytes": 6333,
+        "sha256": "cce2c61f6f5f19dc865cec3e7d1c41142300aefc63650bea1def06c39c5820ed",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "# Kinetic Kiln — a tactile computational sculpture\n\nBuild a silent, independently authored interactive digital ceramic workshop. Use no source code, source visuals, brand, fonts, textures or third-party media. Design an editorial exhibition with a charcoal and warm clay palette, sculptural type, a subtle studio-lighting background and a large native Canvas2D artwork. The artwork comprises roughly 90 individually shaded ceramic-like beads. Arrange them into a precise hollow ring, a rising wave or a two-turn spiral. Choosing a composition should animate balls toward their respective target coordinates using damped springs. A Drop action switches the simulation to gravity and boundary collisions; resolve overlaps conservatively and allow the beads to settle at the bottom. Pointer interactions impart a gentle local repulsion. The gravity slider has a numerical, accessible readout and controls actual acceleration in Drop mode. A pause switch, a one-step scatter action, reset and keyboard controls make the simulation an interactive exhibit rather than a looping decoration. Give the user an optional local save of composition and gravity, with restoration on reload. Make the stage responsive, high-DPI, and useful at 320px; offer static composition on reduced-motion until explicit interaction. Show mode, simulation speed/gravity and bead count in a compact instrument strip. All geometry, motion and lighting are generated from original plain HTML/CSS/JS; no sound or network calls.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://kinetic-kiln.neuronsarealsocool.chatgpt.site\nSource design reference: https://www.getlayers.ai/layer/gravity-webgl\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/kinetic-kiln/media/rebuilt-site-preview-4a793754a77170.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/kinetic-kiln/media/source-cce2c61f6f5f19.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/kinetic-kiln/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/kinetic-kiln/media/rebuilt-site-preview-4a793754a77170.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/kinetic-kiln.txt",
+    "noticeSource": "licenses/kinetic-kiln.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Kinetic Kiln",
+        "url": "https://kinetic-kiln.neuronsarealsocool.chatgpt.site",
+        "note": "Arrange a virtual ceramic bead field, adjust gravity and save local composition settings."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Responsive original ceramic sculpture: shaded Canvas2D beads, geometric arrangements, gravity collision modes, scatter, pause and local preferences. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "foldline-cycles",
     "title": "Foldline Cycles",
     "description": "An original illustrated folding bicycle showroom with three selectable models, live component customization, folding demonstration and a browser-local demo bag.",
