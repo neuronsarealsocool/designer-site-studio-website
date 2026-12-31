@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'northbank-founder-journal':('Interactive','An original illustrated fictional founder portfolio with a five-milestone timeline, venture category filters and locally saved reading collection.',['Founder portfolio','Interactive timeline','Local collection'],'rebuilt public Site thumbnail',None,None),
 'signal-loom-studio':('Interactive','An original silent procedural motion studio with three interference patterns, adjustable intensity and locally saved settings.',['Procedural canvas','Motion','Local preferences'],'rebuilt public Site thumbnail',None,None),
 'sundown-coach-routes':('Interactive','An original fictional illustrated scenic coach journey with four selectable chapters, three routes, cabin seat selection and browser-local preferences.',['Scenic journey','Seat selection','Local preferences'],'rebuilt public Site thumbnail',None,None),
 'strata-object-lab':('Interactive','An original interactive sectional sculpture exhibit with ceramic shell, copper framework, amber core and locally saved depth and rotation controls.',['Sectional illustration','Material study','Local preferences'],'rebuilt public Site thumbnail',None,None),

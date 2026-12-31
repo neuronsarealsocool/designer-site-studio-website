@@ -1,5 +1,57 @@
 [
   {
+    "id": "northbank-founder-journal",
+    "title": "Northbank Founder Journal",
+    "description": "An original illustrated fictional founder portfolio with a five-milestone timeline, venture category filters and locally saved reading collection.",
+    "category": "Interactive",
+    "tags": [
+      "Founder portfolio",
+      "Interactive timeline",
+      "Local collection"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/northbank-founder-journal/media/rebuilt-site-preview-177b1c08a22fa7.jpg",
+        "bytes": 88715,
+        "sha256": "177b1c08a22fa79876c67d83b02b151dee88c72c7be721cbc6b6364a6c5461b5",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/northbank-founder-journal/media/source-a2a91982277baf.zip",
+        "bytes": 5440,
+        "sha256": "a2a91982277bafadacd9374c713fa43b4ab9a53c01fd239be37b2494047359d1",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "Design Northbank Founder Journal as an original editorial portfolio for fictional entrepreneur Rowan Vale. The concept borrows only the general technique of layering enormous display typography behind a portrait-like illustration, paired with a long-form founder narrative, ventures, and perspectives. Reimagine the palette in ink black, warm ivory, copper and pale sky. Build a bespoke illustrated portrait using geometric vector shapes, not source photos. Hero: oversized typographic name, illustrated side profile, short editorial statement, navigation to a career ledger. Provide five fictional milestones in a keyboard-accessible timeline with a changing detail panel. Feature four fictional ventures with selectable category filters and a locally saved reading collection, save and reset controls, and a responsive stack on phones. Add progressive text motion only when reduced-motion preferences permit; no forced preloader, actual investment advice, claims about real people, contact forms, remote services or media. Use native HTML, CSS, JavaScript and original inline SVG. Keep source references in the separate notice, not a visible badge.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://northbank-founder-journal.neuronsarealsocool.chatgpt.site\nSource design reference: https://www.getlayers.ai/layer/marcus-vane\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/northbank-founder-journal/media/rebuilt-site-preview-177b1c08a22fa7.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/northbank-founder-journal/media/source-a2a91982277baf.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/northbank-founder-journal/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/northbank-founder-journal/media/rebuilt-site-preview-177b1c08a22fa7.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/northbank-founder-journal.txt",
+    "noticeSource": "licenses/northbank-founder-journal.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Northbank Founder Journal",
+        "url": "https://northbank-founder-journal.neuronsarealsocool.chatgpt.site",
+        "note": "Explore five fictional milestones and save a venture collection."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original responsive SVG fictional founder portrait, interactive timeline, venture filters and local collection. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "signal-loom-studio",
     "title": "Signal Loom Studio",
     "description": "An original silent procedural motion studio with three interference patterns, adjustable intensity and locally saved settings.",
