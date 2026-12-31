@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'pebble-desk-pal':('Interactive','An expressive original desktop companion with pointer-following gaze, playful mood buttons and locally saved colourways.',['Interactive character','SVG illustration','Local preferences'],'rebuilt public Site thumbnail',None,None),
 'kinetic-kiln':('Interactive','An original interactive ceramic bead sculpture with spring-arranged geometric compositions, simulated gravity, scatter, pause and browser-local preferences.',['Procedural art','Particle physics','Local preferences'],'rebuilt public Site thumbnail',None,None),
 'foldline-cycles':('Interactive','An original illustrated folding bicycle showroom with three selectable models, live component customization, folding demonstration and a browser-local demo bag.',['Vector illustration','Product configuration','Local demo bag'],'rebuilt public Site thumbnail',None,None),
 'meridian-relay':('Interactive','An original procedural global network observatory with a rotating spherical atlas, selectable sample regional nodes, and browser-local illustrative traffic scenarios.',['Procedural globe','Local scenario','Synthetic metrics'],'rebuilt public Site thumbnail',None,None),
