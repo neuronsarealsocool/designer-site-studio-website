@@ -1,5 +1,57 @@
 [
   {
+    "id": "aerie-trust-studio",
+    "title": "Aerie Trust Studio",
+    "description": "An original fictional resilience studio with a geometric avian sculpture, three illustrative signal-flow scenarios and a locally saved checklist.",
+    "category": "Interactive",
+    "tags": [
+      "Illustrated hero",
+      "Signal flow",
+      "Local checklist"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/aerie-trust-studio/media/rebuilt-site-preview-3d11c1882e19a5.jpg",
+        "bytes": 110835,
+        "sha256": "3d11c1882e19a51c2b2919a4fb1049227f563374c8828fc80cfb9e592b23125d",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/aerie-trust-studio/media/source-89507e656c085f.zip",
+        "bytes": 5518,
+        "sha256": "89507e656c085f0d20d229de279974db6b649d5f3aeda5735f59af5eaa449e45",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "Create Aerie Trust Studio, an independent fictional digital resilience service demonstration. Use a polished editorial layout with ivory and deep petroleum green, an original geometric avian sculpture built with SVG as a metaphor for awareness, and a calm hero with a compact illustrative signal meter. Reimagine the visual design and copy; use no original source media, code, or wording. The key interaction is a clearly labelled simulation of three ordinary organizational scenarios (new teammate, service interruption, routine review): select a scenario, advance through Observe, Coordinate, Review and see mock signal state, status and a short plain-language explanation. Provide a no-data local checklist with three completed-state controls, save and reset. No network monitoring, scoring real security, personal data, contact submission, or external requests. Layout works at phone sizes and with keyboard/reduced motion. Use accessible controls, original SVG vector art, native HTML/CSS/JS, and no sound.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://aerie-trust-studio.neuronsarealsocool.chatgpt.site\nSource design reference: https://scrollhaus.ai/sites/kestrel/index.html\nOriginal live preview: https://scrollhaus.ai/?live=kestrel\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/aerie-trust-studio/media/rebuilt-site-preview-3d11c1882e19a5.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/aerie-trust-studio/media/source-89507e656c085f.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/aerie-trust-studio/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/aerie-trust-studio/media/rebuilt-site-preview-3d11c1882e19a5.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 1,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/aerie-trust-studio.txt",
+    "noticeSource": "licenses/aerie-trust-studio.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Aerie Trust Studio",
+        "url": "https://aerie-trust-studio.neuronsarealsocool.chatgpt.site",
+        "note": "Explore three fictional signal scenarios and a local checklist."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original responsive SVG avian sculpture, three illustrative signal-flow scenarios and local checklist. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "northbank-founder-journal",
     "title": "Northbank Founder Journal",
     "description": "An original illustrated fictional founder portfolio with a five-milestone timeline, venture category filters and locally saved reading collection.",
