@@ -412,5 +412,12 @@
       "url": "https://strata-object-lab.neuronsarealsocool.chatgpt.site",
       "note": "Inspect three material layers and adjust the projected sectional vessel."
     }
+  ],
+  "sundown-coach-routes": [
+    {
+      "label": "Explore Sundown Coach Routes",
+      "url": "https://sundown-coach-routes.neuronsarealsocool.chatgpt.site",
+      "note": "Explore three fictional routes, four journey scenes and a local seat plan."
+    }
   ]
 }
