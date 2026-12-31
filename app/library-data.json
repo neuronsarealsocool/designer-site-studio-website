@@ -1,5 +1,57 @@
 [
   {
+    "id": "fieldnote-atlas",
+    "title": "Fieldnote Atlas",
+    "description": "An original interactive climate-story atlas with schematic regions, illustrated fictional stories and a locally saved reading list.",
+    "category": "Interactive",
+    "tags": [
+      "Interactive map",
+      "Editorial stories",
+      "Local preferences"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/fieldnote-atlas/media/rebuilt-site-preview-3b8722fe438d80.jpg",
+        "bytes": 110881,
+        "sha256": "3b8722fe438d80a2b7a18ea72c05824511077820afe6dd86f61ebac40dc0393b",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/fieldnote-atlas/media/source-9cca6b6d005d7a.zip",
+        "bytes": 5737,
+        "sha256": "9cca6b6d005d7a2398f738f51fa8b250aefeb1df0205cc7a41d86a21054c7961",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "# Fieldnote Atlas\nCreate an independently designed, silent editorial climate stories atlas. Use a deep pine green outer background, pale mineral paper map with a schematic outline of North America, warm rust accents, and big serif headlines. Original inline SVG art only; never load source footage, photos, scripts or map data. Clearly label the map as schematic and every story as fictional illustrative content. Include five selectable regions (Pacific, Prairie, Boreal, Atlantic and Gulf), each with clickable map markers and keyboard-accessible text buttons. Selecting a region changes an original vector landscape story illustration, article headline, intro and theme. Include All stories if useful, a local Save story toggle and a visible saved count with a clear control. Store only selected region and saved IDs in browser local storage; no external tracking, sign-in or real climate metrics. Use a dark editorial masthead, hero title, large SVG on a light paper field and readable split story panel. Responsive mobile stack, accessible focus, no horizontal scroll, reduced motion respected. Test region selection, local storage across reload, clear saved, and mobile layout. Document reference provenance privately and produce an actual live screenshot and standalone ZIP.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://fieldnote-atlas.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/halden-stories\nOriginal live preview: https://motionsites.ai/preview/halden-stories\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/fieldnote-atlas/media/rebuilt-site-preview-3b8722fe438d80.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/fieldnote-atlas/media/source-9cca6b6d005d7a.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/fieldnote-atlas/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/fieldnote-atlas/media/rebuilt-site-preview-3b8722fe438d80.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/fieldnote-atlas.txt",
+    "noticeSource": "licenses/fieldnote-atlas.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Fieldnote Atlas",
+        "url": "https://fieldnote-atlas.neuronsarealsocool.chatgpt.site",
+        "note": "Explore five fictional regional climate stories and save a local reading list."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original responsive SVG regional atlas with fictional climate stories, selectable map regions and local reading list. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "pebble-desk-pal",
     "title": "Pebble Desk Pal",
     "description": "An expressive original desktop companion with pointer-following gaze, playful mood buttons and locally saved colourways.",
