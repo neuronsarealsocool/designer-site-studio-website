@@ -356,5 +356,12 @@
       "url": "https://anvil-continuum.neuronsarealsocool.chatgpt.site",
       "note": "Orbit the original metallic sculpture and compare three finishes."
     }
+  ],
+  "flowmark-ledger": [
+    {
+      "label": "Explore Flowmark Ledger",
+      "url": "https://flowmark-ledger.neuronsarealsocool.chatgpt.site",
+      "note": "Explore synchronized sample cashflow periods, filters and a local illustrative goal."
+    }
   ]
 }

@@ -1,5 +1,57 @@
 [
   {
+    "id": "flowmark-ledger",
+    "title": "Flowmark Ledger",
+    "description": "An original fictional cashflow workspace with synchronized sample charts, period and activity filters, and locally saved illustrative spending goals.",
+    "category": "Dashboard",
+    "tags": [
+      "Cashflow",
+      "Local goals",
+      "Sample data"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/flowmark-ledger/media/rebuilt-site-preview-81b9e9c6bcd31c.jpg",
+        "bytes": 97664,
+        "sha256": "81b9e9c6bcd31c6c1727f10f105ef83789ca52775ce5f006853355296d303532",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/flowmark-ledger/media/source-5cbaec278dd6e2.zip",
+        "bytes": 5722,
+        "sha256": "5cbaec278dd6e203efb0cc3bbda2b7f9794c6c612e8126db20a4f1ea2fa2a827",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "# Flowmark Ledger — independent fictional cashflow workspace\nDesign a premium responsive fictional cashflow dashboard on dark ink with an electric mint accent. The dashboard is educational demonstration data only, not a bank connection, wallet, trade or financial recommendation. Create a coherent visual composition in original HTML/CSS/JavaScript, with a side navigation, spending overview, original SVG line chart, simple cashflow categories and recent sample activity. Provide toggles between week and month that synchronise every headline, line chart and activity row; category filters; an editable illustrative spending goal with validation and local storage. No data leaves the browser, no external accounts, no real payments, no assets or code from the source. Support keyboard, touch, 320px viewport and reduced motion. Keep the sample-data label visible. Use original fictional copy and values. An explanatory detail view should make the logic clear. Include the provenance and notices separately.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://flowmark-ledger.neuronsarealsocool.chatgpt.site\nSource design reference: https://scrollhaus.ai/sites/zapline/\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/flowmark-ledger/media/rebuilt-site-preview-81b9e9c6bcd31c.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/flowmark-ledger/media/source-5cbaec278dd6e2.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/flowmark-ledger/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/flowmark-ledger/media/rebuilt-site-preview-81b9e9c6bcd31c.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 1,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/flowmark-ledger.txt",
+    "noticeSource": "licenses/flowmark-ledger.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Flowmark Ledger",
+        "url": "https://flowmark-ledger.neuronsarealsocool.chatgpt.site",
+        "note": "Explore synchronized sample cashflow periods, filters and a local illustrative goal."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Responsive fictional cashflow dashboard: synchronized periods, original synthetic charts, activity filters and local illustrative spending goals. Actual public screenshot and runnable source; no original source media or audio."
+  },
+  {
     "id": "anvil-continuum",
     "title": "Anvil Continuum",
     "description": "An original sculptural exhibition with a procedural projected braided metal mesh, orbit controls, three metallic finishes and local material memory.",
