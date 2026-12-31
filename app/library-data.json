@@ -1,5 +1,57 @@
 [
   {
+    "id": "stillpoint-workspace",
+    "title": "Stillpoint Workspace",
+    "description": "An independent silent productivity workspace with procedural ink ribbons, a focus timer, editable intention and browser-local task plan.",
+    "category": "Interactive",
+    "tags": [
+      "Procedural artwork",
+      "Focus timer",
+      "Local task plan"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/stillpoint-workspace/media/rebuilt-site-preview-8d2271484489a8.jpg",
+        "bytes": 106206,
+        "sha256": "8d2271484489a82bc0a029478d09fde13bf9ef2f393a054071d365e531fa6b87",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/stillpoint-workspace/media/source-0a44518b266ff9.zip",
+        "bytes": 5348,
+        "sha256": "0a44518b266ff93852fd21d800f38427e818dff33b0def0e5a59626b18d8ca30",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "Create Stillpoint Workspace, a working browser-local productivity concept. Design a near-black spacious editorial interface with a silent canvas of flowing translucent silk curves, generated mathematically in original teal, indigo and amber palettes. The artwork gently follows pointer position and can be paused independently; respect reduced motion. Overlay an accessible work-session planner with one editable local intention, selectable 15/25/45-minute durations, start/pause/resume/reset timer based on elapsed wall clock, a session completion counter, and a local three-task list with add, check and remove. Store the plan only in localStorage, never transmit it. No external resources or audio. Make the composition legible on desktop and narrow mobile with a responsive stack and high contrast controls; no fake waitlist, external CTA or real accounts. Provide keyboard-friendly controls, labels and status, and a clear local reset. Use original typography, structure, graphics, text and code, no copy of source materials.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://stillpoint-workspace.neuronsarealsocool.chatgpt.site\nSource design reference: https://www.getlayers.ai/layer/flowstate\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/stillpoint-workspace/media/rebuilt-site-preview-8d2271484489a8.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/stillpoint-workspace/media/source-0a44518b266ff9.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/stillpoint-workspace/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/stillpoint-workspace/media/rebuilt-site-preview-8d2271484489a8.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 1,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/stillpoint-workspace.txt",
+    "noticeSource": "licenses/stillpoint-workspace.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Stillpoint Workspace",
+        "url": "https://stillpoint-workspace.neuronsarealsocool.chatgpt.site",
+        "note": "Choose a focus duration, write an intention and maintain a local plan."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original responsive procedural ink ribbons, three palettes, accessible timer and local task planner. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "opal-motion-desk",
     "title": "Opal Motion Desk",
     "description": "An original fictional motion design portfolio with an illustrated holographic desk, two workspace moods, three selectable project studies and local saved studies.",
