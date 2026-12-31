@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'anvil-continuum':('Portfolio','An original sculptural exhibition with a procedural projected braided metal mesh, orbit controls, three metallic finishes and local material memory.',['Procedural 3D','Metallic materials','Scroll orbit'],'rebuilt public Site thumbnail',None,None),
 'rallyfield-tennis-club':('Sports','An original illustrated fictional tennis club with interactive court surfaces, scroll-guided ball motion and a locally saved practice planner.',['Tennis','Interactive courts','Local practice planner'],'rebuilt public Site thumbnail',None,None),
 'spritz-signal':('Commerce','An original interactive botanical beverage showcase with a procedurally projected cylindrical can, cursor-responsive ornaments, three flavour worlds and a locally saved demo basket.',['Procedural 3D','Interactive flavours','Local basket'],'rebuilt public Site thumbnail',None,None),
 'winter-letterhouse':('Interactive','An original illustrated coastal winter story with four scroll-linked chapters, selectable letters, a controllable lighthouse beacon and local story memory.',['Illustrated fable','Scroll chapters','Interactive beacon'],'rebuilt public Site thumbnail',None,None),

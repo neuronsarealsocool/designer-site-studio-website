@@ -1,5 +1,57 @@
 [
   {
+    "id": "anvil-continuum",
+    "title": "Anvil Continuum",
+    "description": "An original sculptural exhibition with a procedural projected braided metal mesh, orbit controls, three metallic finishes and local material memory.",
+    "category": "Portfolio",
+    "tags": [
+      "Procedural 3D",
+      "Metallic materials",
+      "Scroll orbit"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/anvil-continuum/media/rebuilt-site-preview-688617c634275b.jpg",
+        "bytes": 94822,
+        "sha256": "688617c634275b429ce3fb17c0b334c3fc15c1f729af4128aaca6cf0d156539b",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/anvil-continuum/media/source-551553207e01b5.zip",
+        "bytes": 5751,
+        "sha256": "551553207e01b517dfa081f1d9a94bdfe83c020c3fe97cd3d63fe1a572d03c2c",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "# Anvil Continuum — independent metallic sculpture study\nBuild a fictional contemporary sculpture exhibition, with a dark graphite environment and a warm, luminous procedural metal loop as the centrepiece. Create the visual entirely from mathematical geometry: a closed braided knot, swept flattened cross section, projected three-dimensional mesh, depth-ordered face rendering and view-dependent highlights; no imported object, photograph, shader source or source artwork. Present it in an asymmetric editorial composition beside explanatory text. Three material choices (brushed bronze, blue titanium, pale pewter) must visibly affect shading and update the display. Allow an orbit range control, automatic rotation with pause, and a reversible scroll-linked view when that mode is selected. Add three editorial chapters about the imagined making process, with meaningful direct chapter links. Ensure controls are keyboard and touch accessible, reduced motion defaults to paused, no horizontal overflow at 320px, and local-only persistence for selected material. Render a representative high-quality scene in desktop and mobile. No audio, account details, paid assets, real transactions, external code or embedded source media. Include separate provenance and notices.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://anvil-continuum.neuronsarealsocool.chatgpt.site\nSource design reference: https://www.getlayers.ai/layer/laocoon\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/anvil-continuum/media/rebuilt-site-preview-688617c634275b.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/anvil-continuum/media/source-551553207e01b5.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/anvil-continuum/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/anvil-continuum/media/rebuilt-site-preview-688617c634275b.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/anvil-continuum.txt",
+    "noticeSource": "licenses/anvil-continuum.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Anvil Continuum",
+        "url": "https://anvil-continuum.neuronsarealsocool.chatgpt.site",
+        "note": "Orbit the original metallic sculpture and compare three finishes."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Responsive sculpture exhibition: procedural 3D projection, orbit and scroll controls, three metallic materials, and local finish memory. Actual public screenshot and runnable source; no original source media or audio."
+  },
+  {
     "id": "rallyfield-tennis-club",
     "title": "Rallyfield Tennis Club",
     "description": "An original illustrated fictional tennis club with interactive court surfaces, scroll-guided ball motion and a locally saved practice planner.",
