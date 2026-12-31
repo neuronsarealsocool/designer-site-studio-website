@@ -1,5 +1,57 @@
 [
   {
+    "id": "clearbrook-service-co",
+    "title": "Clearbrook Service Co.",
+    "description": "An independent fictional neighbourhood service site with a reactive canvas water illustration, service finder, selectable area map and local demo-request storage.",
+    "category": "Interactive",
+    "tags": [
+      "Reactive canvas",
+      "Service finder",
+      "Interactive map"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/clearbrook-service-co/media/rebuilt-site-preview-3b7abbb93b12b9.jpg",
+        "bytes": 139447,
+        "sha256": "3b7abbb93b12b9510e29fc514ca6df672ee0f72d842a8cff74b4a2605e4d65b1",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/clearbrook-service-co/media/source-3e94485e50c141.zip",
+        "bytes": 8554,
+        "sha256": "3e94485e50c14139883dc1381f61a21f4c6f3670d56a77b4447ef7d550821f3c",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "# Clearbrook Service Co. — independent interactive service-business website\n\nBuild an original, responsive, silent fictional plumbing-service demo. The reference idea is an approachable local-business landing page with water-reactive motion, a service finder and an interactive area map, not a reproduction of the source design. Create a distinct industrial editorial identity: ink navy and porcelain, turquoise water, warm copper details, generous typography, a split hero with a functional service finder beside an original animated technical illustration. No external images, fonts, footage, audio, brand marks, reviews, claims, or contact details. Make the visual a procedural 2D canvas water surface intersecting a schematic copper pipe; pointer/touch movement adds ripples to the animated wave surface. Provide a pause/play control and respect reduced motion. Use subtle layers of water contour lines, refracted light and rounded fittings; original geometry only.\n\nUse five explicitly fictional service categories with estimate ranges labelled illustrative; selection updates a detailed service panel with actionable next steps. The finder should offer an issue and area dropdown, display an on-device summary when submitted, and never contact a real business or transmit information. Provide clear navigation to the service explorer, an accessible schematic map of four invented districts, each keyboard/touch selectable with a corresponding service note, and a three-step plain-language process. No fabricated customer testimonials or operational statistics. Give the visitor a way to save the current demo request locally, view its saved status, and reset it. Use semantic headings, labelled controls and accessible focus, correct responsive layouts down to 320px, keyboard-compliant interaction and no overflow. Keep the entire experience self-contained with no network dependencies. Include an unobtrusive fictional-demo disclosure. Capture the actual independent finished demo, not the reference, for the Studio thumbnail.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://clearbrook-service-co.neuronsarealsocool.chatgpt.site\nSource design reference: https://scrollhaus.ai/?site=stillwater\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/clearbrook-service-co/media/rebuilt-site-preview-3b7abbb93b12b9.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/clearbrook-service-co/media/source-3e94485e50c141.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/clearbrook-service-co/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/clearbrook-service-co/media/rebuilt-site-preview-3b7abbb93b12b9.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/clearbrook-service-co.txt",
+    "noticeSource": "licenses/clearbrook-service-co.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Clearbrook Service Co.",
+        "url": "https://clearbrook-service-co.neuronsarealsocool.chatgpt.site",
+        "note": "Explore a reactive water illustration, plan a fictional service request and discover local areas."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Responsive original service-business demo: pointer-reactive canvas water with copper pipe illustration, accessible service and map selection, local request storage and motion controls. Actual public screenshot and runnable source; no original source media or audio."
+  },
+  {
     "id": "tide-and-still",
     "title": "Tide & Still",
     "description": "An independently built underwater visual study with 10,500 seeded canvas particles morphing between three ocean forms, a quiet timed breathing interval and local scene memory.",
