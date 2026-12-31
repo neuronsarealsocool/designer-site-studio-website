@@ -1,5 +1,57 @@
 [
   {
+    "id": "meridian-relay",
+    "title": "Meridian Relay",
+    "description": "An original procedural global network observatory with a rotating spherical atlas, selectable sample regional nodes, and browser-local illustrative traffic scenarios.",
+    "category": "Interactive",
+    "tags": [
+      "Procedural globe",
+      "Local scenario",
+      "Synthetic metrics"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/meridian-relay/media/rebuilt-site-preview-ac8e499ba1886f.jpg",
+        "bytes": 111826,
+        "sha256": "ac8e499ba1886f07c3880f601c1d8215a00a51016cb6d5e852c5c452abe59c3c",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/meridian-relay/media/source-95de8e15dba628.zip",
+        "bytes": 5951,
+        "sha256": "95de8e15dba628811c63ad3588d986566765d692d079de2d864c98b0fbc70e1d",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "# Meridian Relay — independent website prompt\nBuild a static fictional network coverage observatory. Use a dark indigo editorial landing page with a bright teal / peach control palette and a prominent procedural spherical atlas constructed from original mathematical points projected into a Canvas 2D view with depth clipping, shaded radial illumination, latitude arcs, scattered deterministic land-like clusters and luminous labelled sample regional nodes. No source model, data, textures, images, code, audio or external assets. Explain all network data as synthetic demonstration values, not real measurements or coverage. Set an animated globe rotation default, with pause/resume, rotation sensitivity via accessible keyboard slider, regional focus buttons for Americas, Europe and Asia Pacific that change selected coordinates and the adjacent fictional relay metrics, and a toggle for traffic load scenario that changes synthetic values. Allow a local preference save/reset; retain reduced-motion detection and keep keyboard and screen-reader equivalents for all visual controls. Use robust responsive composition with visible globe, controls below at narrow widths and clear labels. Use original wording and geometry, no copied logos or source marketing. Supply a single runnable HTML file, independently written prompt, and implementation notice in downloadable ZIP.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://meridian-relay.neuronsarealsocool.chatgpt.site\nSource design reference: https://www.getlayers.ai/layer/ascend\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/meridian-relay/media/rebuilt-site-preview-ac8e499ba1886f.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/meridian-relay/media/source-95de8e15dba628.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/meridian-relay/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/meridian-relay/media/rebuilt-site-preview-ac8e499ba1886f.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/meridian-relay.txt",
+    "noticeSource": "licenses/meridian-relay.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Meridian Relay",
+        "url": "https://meridian-relay.neuronsarealsocool.chatgpt.site",
+        "note": "Explore a procedural globe with three illustrative regions, rotation control and a local traffic scenario."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Responsive fictional network observatory: original procedural spherical visualization, selectable regional nodes, rotation controls and local traffic scenarios. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "harborline-cargo",
     "title": "Harborline Cargo",
     "description": "An original illustrated multimodal freight route atlas, with three transport modes, keyboard-controlled journey progress and a browser-local downloadable shipment brief.",

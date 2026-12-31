@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'meridian-relay':('Interactive','An original procedural global network observatory with a rotating spherical atlas, selectable sample regional nodes, and browser-local illustrative traffic scenarios.',['Procedural globe','Local scenario','Synthetic metrics'],'rebuilt public Site thumbnail',None,None),
 'harborline-cargo':('Interactive','An original illustrated multimodal freight route atlas, with three transport modes, keyboard-controlled journey progress and a browser-local downloadable shipment brief.',['Transport','Route atlas','Local brief'],'rebuilt public Site thumbnail',None,None),
 'flowmark-ledger':('Dashboard','An original fictional cashflow workspace with synchronized sample charts, period and activity filters, and locally saved illustrative spending goals.',['Cashflow','Local goals','Sample data'],'rebuilt public Site thumbnail',None,None),
 'anvil-continuum':('Portfolio','An original sculptural exhibition with a procedural projected braided metal mesh, orbit controls, three metallic finishes and local material memory.',['Procedural 3D','Metallic materials','Scroll orbit'],'rebuilt public Site thumbnail',None,None),

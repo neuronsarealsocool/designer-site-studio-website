@@ -370,5 +370,12 @@
       "url": "https://harborline-cargo.neuronsarealsocool.chatgpt.site",
       "note": "Explore three fictional transport modes, keyboard progress and a local shipment brief."
     }
+  ],
+  "meridian-relay": [
+    {
+      "label": "Explore Meridian Relay",
+      "url": "https://meridian-relay.neuronsarealsocool.chatgpt.site",
+      "note": "Explore a procedural globe with three illustrative regions, rotation control and a local traffic scenario."
+    }
   ]
 }
