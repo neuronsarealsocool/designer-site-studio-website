@@ -335,5 +335,12 @@
       "url": "https://winter-letterhouse.neuronsarealsocool.chatgpt.site",
       "note": "Seal a message, light the beacon and guide the ferry home."
     }
+  ],
+  "spritz-signal": [
+    {
+      "label": "Explore Spritz Signal",
+      "url": "https://spritz-signal.neuronsarealsocool.chatgpt.site",
+      "note": "Choose a flavour, explore the projected product and build a local demo tasting flight."
+    }
   ]
 }
