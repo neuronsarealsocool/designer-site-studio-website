@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'opal-motion-desk':('Interactive','An original fictional motion design portfolio with an illustrated holographic desk, two workspace moods, three selectable project studies and local saved studies.',['Illustrated hero','Mode toggle','Project studies'],'rebuilt public Site thumbnail',None,None),
 'aerie-trust-studio':('Interactive','An original fictional resilience studio with a geometric avian sculpture, three illustrative signal-flow scenarios and a locally saved checklist.',['Illustrated hero','Signal flow','Local checklist'],'rebuilt public Site thumbnail',None,None),
 'northbank-founder-journal':('Interactive','An original illustrated fictional founder portfolio with a five-milestone timeline, venture category filters and locally saved reading collection.',['Founder portfolio','Interactive timeline','Local collection'],'rebuilt public Site thumbnail',None,None),
 'signal-loom-studio':('Interactive','An original silent procedural motion studio with three interference patterns, adjustable intensity and locally saved settings.',['Procedural canvas','Motion','Local preferences'],'rebuilt public Site thumbnail',None,None),

@@ -1,5 +1,57 @@
 [
   {
+    "id": "opal-motion-desk",
+    "title": "Opal Motion Desk",
+    "description": "An original fictional motion design portfolio with an illustrated holographic desk, two workspace moods, three selectable project studies and local saved studies.",
+    "category": "Interactive",
+    "tags": [
+      "Illustrated hero",
+      "Mode toggle",
+      "Project studies"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/opal-motion-desk/media/rebuilt-site-preview-fd8c7e5bf34d9a.jpg",
+        "bytes": 120633,
+        "sha256": "fd8c7e5bf34d9ad929a12ebb2aca5870cdffa50307d529fbe2db85a4c263f296",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/opal-motion-desk/media/source-22ad18bb490c2c.zip",
+        "bytes": 5521,
+        "sha256": "22ad18bb490c2c864e0a246a351381f9503edef68154be6f48936de4fc2d8063",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "Build Opal Motion Desk, a fictional creative motion designer's playful workspace. Implement a single responsive HTML page using original scalable geometric illustration, not source images or videos. A dark ink-and-periwinkle hero pairs a concise oversized heading with an isometric desk, floating holographic layers, and an illuminated projector. A keyboard-operable toggle switches between Focus and Daydream modes; change the scene's palette, layered artwork and supporting copy, persist the mode only in the browser, and respect prefers-reduced-motion. Three selectable miniature projects (Paper Orbit, Soft Circuit, Colour Relay) alter the projection and descriptive project panel; include a local save-to-study collection and reset. Include a short about section, no outbound form, real client claims, network media, or music. Keep a polished compact hierarchy on small screens, visible focus states and no horizontal overflow. Use accessible buttons and live status; all illustrated work is fictional. Reference source identity privately, use independent text, geometry and CSS.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://opal-motion-desk.neuronsarealsocool.chatgpt.site\nSource design reference: https://scrollhaus.ai/sites/noor/index.html\nOriginal live preview: https://scrollhaus.ai/?live=noor\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/opal-motion-desk/media/rebuilt-site-preview-fd8c7e5bf34d9a.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/opal-motion-desk/media/source-22ad18bb490c2c.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/opal-motion-desk/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/opal-motion-desk/media/rebuilt-site-preview-fd8c7e5bf34d9a.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/opal-motion-desk.txt",
+    "noticeSource": "licenses/opal-motion-desk.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Opal Motion Desk",
+        "url": "https://opal-motion-desk.neuronsarealsocool.chatgpt.site",
+        "note": "Explore two creative desk moods and three original fictional project studies."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original responsive SVG holographic workbench, two workspace moods, selectable project artwork and local saved studies. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "aerie-trust-studio",
     "title": "Aerie Trust Studio",
     "description": "An original fictional resilience studio with a geometric avian sculpture, three illustrative signal-flow scenarios and a locally saved checklist.",
