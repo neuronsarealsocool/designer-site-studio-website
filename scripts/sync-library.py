@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'daybreak-roastery':('Ecommerce','An independent fictional coffee roastery with adjustable dawn SVG illustration, editorial origin story, local demo bag, brew calculator, silent timer and delivery preference.',['Adjustable dawn','Demo store','Brew calculator'],'rebuilt public Site thumbnail',None,None),
 'clearbrook-service-co':('Interactive','An independent fictional neighbourhood service site with a reactive canvas water illustration, service finder, selectable area map and local demo-request storage.',['Reactive canvas','Service finder','Interactive map'],'rebuilt public Site thumbnail',None,None),
 'tide-and-still':('Interactive','An independently built underwater visual study with 10,500 seeded canvas particles morphing between three ocean forms, a quiet timed breathing interval and local scene memory.',['Particle morphing','Scroll navigation','Silent timer'],'rebuilt public Site thumbnail',None,None),
 'moss-and-mill':('Interactive','An independent illustrated green-tea ritual with four scroll-linked chapters, interactive grinding, pouring and whisking, selectable ceramics and local ritual saving.',['Illustrated ritual','Scroll navigation','Ceramic selector'],'rebuilt public Site thumbnail',None,None),

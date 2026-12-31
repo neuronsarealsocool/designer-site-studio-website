@@ -1,5 +1,57 @@
 [
   {
+    "id": "daybreak-roastery",
+    "title": "Daybreak Roastery",
+    "description": "An independent fictional coffee roastery with adjustable dawn SVG illustration, editorial origin story, local demo bag, brew calculator, silent timer and delivery preference.",
+    "category": "Ecommerce",
+    "tags": [
+      "Adjustable dawn",
+      "Demo store",
+      "Brew calculator"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/daybreak-roastery/media/rebuilt-site-preview-5e538653d1dfd8.jpg",
+        "bytes": 97319,
+        "sha256": "5e538653d1dfd86e368689205d3d6f889690837853a01286260b50b5cf79ca9d",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/daybreak-roastery/media/source-8672c56d71d160.zip",
+        "bytes": 8562,
+        "sha256": "8672c56d71d16090d6b8efb32ef8304e4313cdf8a2f3b180a1f2a3a8fe0231e0",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "# Daybreak Roastery — original coffee editorial and shop concept\n\nCreate a complete independent fictional specialty-coffee experience. Take the broad idea of a morning light transition, origin storytelling, a shoppable set of beans, brew calculator and repeat-delivery planning; use a wholly original brand, composition, illustrations, names, text, palette and interaction implementation. No source video, product images, audio, contact data or original code. Use an original procedural SVG still life: a ceramic cup and a paper coffee bag on a wooden sill with a dramatic oval sunrise and soft angled shadows. A dawn-to-morning range control smoothly shifts the sky gradient, sunrise position, shadows and light reading, with descriptive time labels. Initial frame should have a warm amber edge, deep forest green editorial identity, off-white typography, distinct modern serif and a large asymmetric still life.\n\nAdd three distinct fictional roast offerings, each with original hand-drawn geometric bag artworks, flavor tags and pretend prices, and functional local-only bag quantity/add/remove/reset controls. No actual purchases. Add an origin section with a schematic terraced coffee landscape and truthful fictional disclosure instead of fabricated testimonials or sourcing claims. Build a brewing calculator that lets visitors choose pour-over, immersion or press, adjust dose in grams, calculates water from the chosen ratio, shows an adjustable method duration, and provides start/pause/reset silent local brew countdown. Add a delivery cadence selector and local saved preference, without checkout or email collection. Use full semantic markup, responsive layouts down to 320px, keyboard/touch controls, contrast, reduced motion support and no external dependencies. Link to the public independent demo; include notices in the downloadable source, not a visible licence badge. Capture the actual finished hero as the pack thumbnail.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://daybreak-roastery.neuronsarealsocool.chatgpt.site\nSource design reference: https://scrollhaus.ai/?site=alba\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/daybreak-roastery/media/rebuilt-site-preview-5e538653d1dfd8.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/daybreak-roastery/media/source-8672c56d71d160.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/daybreak-roastery/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/daybreak-roastery/media/rebuilt-site-preview-5e538653d1dfd8.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/daybreak-roastery.txt",
+    "noticeSource": "licenses/daybreak-roastery.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Daybreak Roastery",
+        "url": "https://daybreak-roastery.neuronsarealsocool.chatgpt.site",
+        "note": "Adjust morning light, explore three roasts and plan a quiet brew."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Responsive original coffee editorial: interactive dawn illustration, local demo bag, brew ratio calculator and silent timer, local cadence preference. Actual public screenshot and runnable source; no original source media or audio."
+  },
+  {
     "id": "clearbrook-service-co",
     "title": "Clearbrook Service Co.",
     "description": "An independent fictional neighbourhood service site with a reactive canvas water illustration, service finder, selectable area map and local demo-request storage.",
