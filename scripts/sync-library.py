@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'winter-letterhouse':('Interactive','An original illustrated coastal winter story with four scroll-linked chapters, selectable letters, a controllable lighthouse beacon and local story memory.',['Illustrated fable','Scroll chapters','Interactive beacon'],'rebuilt public Site thumbnail',None,None),
 'northmere-field-lodges':('Architecture','An independent illustrated fictional Nordic-inspired lodging journey with three selectable shelters, daytime and nightfall moods, quiet rituals and a local stay planner.',['Illustrated landscape','Day/night mood','Stay planner'],'rebuilt public Site thumbnail',None,None),
 'daybreak-roastery':('Ecommerce','An independent fictional coffee roastery with adjustable dawn SVG illustration, editorial origin story, local demo bag, brew calculator, silent timer and delivery preference.',['Adjustable dawn','Demo store','Brew calculator'],'rebuilt public Site thumbnail',None,None),
 'clearbrook-service-co':('Interactive','An independent fictional neighbourhood service site with a reactive canvas water illustration, service finder, selectable area map and local demo-request storage.',['Reactive canvas','Service finder','Interactive map'],'rebuilt public Site thumbnail',None,None),

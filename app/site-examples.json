@@ -328,5 +328,12 @@
       "url": "https://northmere-field-lodges.neuronsarealsocool.chatgpt.site",
       "note": "Explore three quiet shelters, switch nightfall and save a fictional stay plan."
     }
+  ],
+  "winter-letterhouse": [
+    {
+      "label": "Explore Winter Letterhouse",
+      "url": "https://winter-letterhouse.neuronsarealsocool.chatgpt.site",
+      "note": "Seal a message, light the beacon and guide the ferry home."
+    }
   ]
 }
