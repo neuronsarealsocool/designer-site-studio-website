@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'sundial-portrait-atelier':('Interactive','An original illustrated portrait atelier with adjustable lighting, three atmospheric palettes and locally saved studies.',['SVG portrait','Light studies','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'rippleprint-studio':('Interactive','An original graphic-print atelier with three procedural canvas artworks, decaying pointer ripples, adjustable intensity and locally saved edition studies.',['Canvas artwork','Pointer interaction','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'drape-vector-atelier':('Interactive','An original digital fashion lab with a vector mannequin, adjustable garment silhouettes and textile palettes, and browser-local design studies.',['Digital fashion','Vector illustration','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'verdant-metrics-studio':('Interactive','An original botanical data studio with a radial illustrative garden, linked sample charts, adjustable goals and a browser-local design brief.',['Data visualization','Vector illustration','Local persistence'],'rebuilt public Site thumbnail',None,None),

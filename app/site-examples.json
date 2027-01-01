@@ -517,5 +517,12 @@
       "url": "https://rippleprint-studio.neuronsarealsocool.chatgpt.site",
       "note": "Select an edition, adjust intensity and ripple the original print."
     }
+  ],
+  "sundial-portrait-atelier": [
+    {
+      "label": "Explore Sundial Portrait Atelier",
+      "url": "https://sundial-portrait-atelier.neuronsarealsocool.chatgpt.site",
+      "note": "Select an atmosphere, adjust intensity and save the original portrait study."
+    }
   ]
 }
