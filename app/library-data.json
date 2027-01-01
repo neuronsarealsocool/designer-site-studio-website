@@ -1,5 +1,57 @@
 [
   {
+    "id": "rippleprint-studio",
+    "title": "Rippleprint Studio",
+    "description": "An original graphic-print atelier with three procedural canvas artworks, decaying pointer ripples, adjustable intensity and locally saved edition studies.",
+    "category": "Interactive",
+    "tags": [
+      "Canvas artwork",
+      "Pointer interaction",
+      "Local persistence"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/rippleprint-studio/media/rebuilt-site-preview-d257d10d329c8d.jpg",
+        "bytes": 124707,
+        "sha256": "d257d10d329c8d035e1001c58eaa6e146062b2f1b0c95a39912ef27fd017d423",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/rippleprint-studio/media/source-efc40e610286b9.zip",
+        "bytes": 4866,
+        "sha256": "efc40e610286b97f6b84158f33cc4ba016382016a6ab72cbe5520f798aec24ba",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "Create Rippleprint Studio, an independent experimental graphic-print atelier. Present a single large kinetic canvas artwork alongside a confident editorial column, with ink-black ground, paper-cream lettering and fluorescent coral accents. Build three genuinely original graphic editions from procedural Canvas 2D geometry: a scarlet eclipse with concentric etched rings, a turquoise current of layered curved ribbons, and a gold architectural grid with stepped shapes. Let pointer movement and a labelled Ripple button temporarily distort the print through decaying waves; let the user choose edition, set intensity, toggle motion and save a local study. Preserve clean artwork when motion stops and respect reduced-motion preferences, including a usable static preview and manual controls. Show a meaningful edition label and readout, reset state, and avoid horizontal overflow down to 320px. Use no external imagery, original source assets or audio, backend, analytics or account data. All artwork and code newly authored.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://rippleprint-studio.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/liquid-ripple-agency\nOriginal live preview: https://motionsites.ai/preview/liquid-ripple-agency\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/rippleprint-studio/media/rebuilt-site-preview-d257d10d329c8d.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/rippleprint-studio/media/source-efc40e610286b9.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/rippleprint-studio/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/rippleprint-studio/media/rebuilt-site-preview-d257d10d329c8d.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 1,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/rippleprint-studio.txt",
+    "noticeSource": "licenses/rippleprint-studio.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Rippleprint Studio",
+        "url": "https://rippleprint-studio.neuronsarealsocool.chatgpt.site",
+        "note": "Select an edition, adjust intensity and ripple the original print."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Three original Canvas 2D print editions with manual and pointer-triggered liquid ripples, intensity, pause and local saved study. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "drape-vector-atelier",
     "title": "Drape Vector Atelier",
     "description": "An original digital fashion lab with a vector mannequin, adjustable garment silhouettes and textile palettes, and browser-local design studies.",

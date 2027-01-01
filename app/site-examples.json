@@ -510,5 +510,12 @@
       "url": "https://drape-vector-atelier.neuronsarealsocool.chatgpt.site",
       "note": "Change silhouette, textile and breadth to explore the original garment illustration."
     }
+  ],
+  "rippleprint-studio": [
+    {
+      "label": "Explore Rippleprint Studio",
+      "url": "https://rippleprint-studio.neuronsarealsocool.chatgpt.site",
+      "note": "Select an edition, adjust intensity and ripple the original print."
+    }
   ]
 }
