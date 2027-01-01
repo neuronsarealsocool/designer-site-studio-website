@@ -524,5 +524,12 @@
       "url": "https://sundial-portrait-atelier.neuronsarealsocool.chatgpt.site",
       "note": "Select an atmosphere, adjust intensity and save the original portrait study."
     }
+  ],
+  "pocket-grove-club": [
+    {
+      "label": "Explore Pocket Grove Club",
+      "url": "https://pocket-grove-club.neuronsarealsocool.chatgpt.site",
+      "note": "Choose a pretend reward, add practice tokens and revisit the locally saved goal."
+    }
   ]
 }
