@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'copperbeam-computer-club':('Interactive','An original fictional retro computer clubhouse with a drawn CRT, three procedural screen experiments, signal intensity and locally saved setups.',['CSS illustration','Canvas experiments','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'pocket-grove-club':('Interactive','An original woodland mascot and pretend-token goal board with three rewards, adjustable practice tokens and local saving.',['SVG mascot','Goal board','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'sundial-portrait-atelier':('Interactive','An original illustrated portrait atelier with adjustable lighting, three atmospheric palettes and locally saved studies.',['SVG portrait','Light studies','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'rippleprint-studio':('Interactive','An original graphic-print atelier with three procedural canvas artworks, decaying pointer ripples, adjustable intensity and locally saved edition studies.',['Canvas artwork','Pointer interaction','Local persistence'],'rebuilt public Site thumbnail',None,None),

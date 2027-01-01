@@ -531,5 +531,12 @@
       "url": "https://pocket-grove-club.neuronsarealsocool.chatgpt.site",
       "note": "Choose a pretend reward, add practice tokens and revisit the locally saved goal."
     }
+  ],
+  "copperbeam-computer-club": [
+    {
+      "label": "Explore Copperbeam Computer Club",
+      "url": "https://copperbeam-computer-club.neuronsarealsocool.chatgpt.site",
+      "note": "Choose a signal experiment, adjust intensity and save the setup locally."
+    }
   ]
 }

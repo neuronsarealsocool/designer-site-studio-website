@@ -1,5 +1,57 @@
 [
   {
+    "id": "copperbeam-computer-club",
+    "title": "Copperbeam Computer Club",
+    "description": "An original fictional retro computer clubhouse with a drawn CRT, three procedural screen experiments, signal intensity and locally saved setups.",
+    "category": "Interactive",
+    "tags": [
+      "CSS illustration",
+      "Canvas experiments",
+      "Local persistence"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/copperbeam-computer-club/media/rebuilt-site-preview-7a642649ec028d.jpg",
+        "bytes": 133425,
+        "sha256": "7a642649ec028d3b517f11e8f9df838b3adcf13509f2fa85d6dd54a93efff88b",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/copperbeam-computer-club/media/source-4cea7339f89b97.zip",
+        "bytes": 5444,
+        "sha256": "4cea7339f89b97c855cb42ab34b5b764e062e2f71e2cd63422963bbea639d8f7",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "Build Copperbeam Computer Club, a fictional creative computing club and tactile online workshop. Use original HTML/CSS/SVG and no external media, music, brand names or licensed assets. A charcoal workshop opening should pair a bold modern typographic statement with a hand-illustrated beige CRT monitor, keyboard, circuit-board detail and green phosphor screen. Present three distinct mini experiments using a local screen: a starfield, a pixel mosaic, and a wave trace. Provide explicit button navigation, keyboard-friendly controls, a range for signal intensity, a pause/resume control, and a save-to-local-workbench button. Saved preferences must survive reload and reset without real accounts, network connections or data collection. Show an accessible text explanation for each experiment. Add a short original introduction and approachable lab descriptions. Avoid autoplay media; honor reduced motion. Responsive design should stack the hero and workbench at narrow widths, avoid horizontal overflow, and provide comfortable touch targets. Treat the monitor as a drawn object, not a source image. Include a small footer, visible focus states, and local status feedback.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://copperbeam-computer-club.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/crt-dive\nOriginal live preview: https://motionsites.ai/preview/crt-dive\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/copperbeam-computer-club/media/rebuilt-site-preview-7a642649ec028d.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/copperbeam-computer-club/media/source-4cea7339f89b97.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/copperbeam-computer-club/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/copperbeam-computer-club/media/rebuilt-site-preview-7a642649ec028d.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/copperbeam-computer-club.txt",
+    "noticeSource": "licenses/copperbeam-computer-club.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Copperbeam Computer Club",
+        "url": "https://copperbeam-computer-club.neuronsarealsocool.chatgpt.site",
+        "note": "Choose a signal experiment, adjust intensity and save the setup locally."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original CSS-illustrated CRT and three procedural canvas experiments with signal intensity, pause/resume and locally saved setups. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "pocket-grove-club",
     "title": "Pocket Grove Club",
     "description": "An original woodland mascot and pretend-token goal board with three rewards, adjustable practice tokens and local saving.",
