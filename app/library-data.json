@@ -1,5 +1,57 @@
 [
   {
+    "id": "wordbloom-atelier",
+    "title": "Wordbloom Atelier",
+    "description": "An independent interactive typographic garden with phrase-driven original vector flowers, adjustable petal count, three palettes and browser-local persistence.",
+    "category": "Interactive",
+    "tags": [
+      "Procedural artwork",
+      "Typography",
+      "Local persistence"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/wordbloom-atelier/media/rebuilt-site-preview-649d562604e501.jpg",
+        "bytes": 98755,
+        "sha256": "649d562604e5012508af269dced272f5683bd28a15af4ae42442d0cd598027dc",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/wordbloom-atelier/media/source-5b9a2915e354bb.zip",
+        "bytes": 4184,
+        "sha256": "5b9a2915e354bb41c09ec2186cdc8e82f9cf7c28f005e430258ad528b037dd8b",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "Build Wordbloom Atelier, a responsive single-page interactive typographic garden. Use an original silent vector flower as a large focal point on midnight ink, editorial serif type, pale paper, and a bright citron accent. The page should feel like an artist's type specimen: left panel contains a short phrase editor, petals slider, and three palettes; right panel displays the phrase and a procedural botanical specimen grown deterministically from the phrase. Single-word edits change petal angles, hue and geometry; add a seed action and restore button. Show layered petals with delicate vein lines and a soft halo, using SVG and locally defined geometry only. Preserve phrase, petal count and palette locally in the browser; reset returns to initial specimen. Use responsive stacking at small screens, accessible labeled controls, and reduced-motion support. No external network, source assets, uploaded media, music, account or form submission. Include original notice in files, not an on-page badge.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://wordbloom-atelier.neuronsarealsocool.chatgpt.site\nSource design reference: https://www.getlayers.ai/layer/loopstack\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/wordbloom-atelier/media/rebuilt-site-preview-649d562604e501.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/wordbloom-atelier/media/source-5b9a2915e354bb.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/wordbloom-atelier/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/wordbloom-atelier/media/rebuilt-site-preview-649d562604e501.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 1,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/wordbloom-atelier.txt",
+    "noticeSource": "licenses/wordbloom-atelier.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Wordbloom Atelier",
+        "url": "https://wordbloom-atelier.neuronsarealsocool.chatgpt.site",
+        "note": "Type a phrase, choose a palette, change petal count and grow a unique specimen."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original phrase-driven SVG flowers, three palettes, petal control and local persistence. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "stillpoint-workspace",
     "title": "Stillpoint Workspace",
     "description": "An independent silent productivity workspace with procedural ink ribbons, a focus timer, editable intention and browser-local task plan.",

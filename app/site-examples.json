@@ -454,5 +454,12 @@
       "url": "https://stillpoint-workspace.neuronsarealsocool.chatgpt.site",
       "note": "Choose a focus duration, write an intention and maintain a local plan."
     }
+  ],
+  "wordbloom-atelier": [
+    {
+      "label": "Explore Wordbloom Atelier",
+      "url": "https://wordbloom-atelier.neuronsarealsocool.chatgpt.site",
+      "note": "Type a phrase, choose a palette, change petal count and grow a unique specimen."
+    }
   ]
 }
