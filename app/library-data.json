@@ -1,5 +1,57 @@
 [
   {
+    "id": "drape-vector-atelier",
+    "title": "Drape Vector Atelier",
+    "description": "An original digital fashion lab with a vector mannequin, adjustable garment silhouettes and textile palettes, and browser-local design studies.",
+    "category": "Interactive",
+    "tags": [
+      "Digital fashion",
+      "Vector illustration",
+      "Local persistence"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/drape-vector-atelier/media/rebuilt-site-preview-b624a3e0714b71.jpg",
+        "bytes": 105087,
+        "sha256": "b624a3e0714b715193974cc33a7fe4dac46d325ed0d8616e400f6f3458d3c19f",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/drape-vector-atelier/media/source-fbd814ac7bd2fe.zip",
+        "bytes": 5074,
+        "sha256": "fbd814ac7bd2fed4059af5fe770b2a412f9a138a86f357a77b695f98ff4cd61b",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "Build Drape Vector Atelier, an original interactive digital-fashion fitting showroom. Design a charcoal and oxblood editorial canvas with huge clean typography, an architecturally drawn faceless articulated mannequin wearing a layered vector garment, an illuminated studio backdrop and annotated seam lines. Model the fabric as distinct editable SVG panels; three garment profiles (Column, Arc, Asymmetric) change the outline, three textile palettes recolor material and seams, and a slider adjusts shoulder breadth. Pointer movement subtly tilts the illustration; accessible keyboard buttons and a reset restore a neutral pose. Include a comparison of the selected silhouette's dimensions and a locally saved design brief. No real body scan, camera, biometric data, tracking, or purchase; all measurements illustrative, no networking or audio. Responsive at portrait, landscape and desktop. Keep controls conventional and labelled, with reduced-motion support. Use original SVG geometry, not the reference artwork, copy, model, or source code.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://drape-vector-atelier.neuronsarealsocool.chatgpt.site\nSource design reference: https://scrollhaus.ai/sites/nullform/index.html\nOriginal live preview: https://scrollhaus.ai/?live=nullform\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/drape-vector-atelier/media/rebuilt-site-preview-b624a3e0714b71.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/drape-vector-atelier/media/source-fbd814ac7bd2fe.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/drape-vector-atelier/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/drape-vector-atelier/media/rebuilt-site-preview-b624a3e0714b71.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 1,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/drape-vector-atelier.txt",
+    "noticeSource": "licenses/drape-vector-atelier.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Drape Vector Atelier",
+        "url": "https://drape-vector-atelier.neuronsarealsocool.chatgpt.site",
+        "note": "Change silhouette, textile and breadth to explore the original garment illustration."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original SVG mannequin, three garment profiles, textile palettes, shoulder breadth and locally saved studies. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "verdant-metrics-studio",
     "title": "Verdant Metrics Studio",
     "description": "An original botanical data studio with a radial illustrative garden, linked sample charts, adjustable goals and a browser-local design brief.",
