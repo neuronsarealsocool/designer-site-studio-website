@@ -538,5 +538,12 @@
       "url": "https://copperbeam-computer-club.neuronsarealsocool.chatgpt.site",
       "note": "Choose a signal experiment, adjust intensity and save the setup locally."
     }
+  ],
+  "longlight-shot-lab": [
+    {
+      "label": "Explore Longlight Shot Lab",
+      "url": "https://longlight-shot-lab.neuronsarealsocool.chatgpt.site",
+      "note": "Choose a visual study, scrub the camera timeline and save an exact frame locally."
+    }
   ]
 }
