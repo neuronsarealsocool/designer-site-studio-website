@@ -461,5 +461,12 @@
       "url": "https://wordbloom-atelier.neuronsarealsocool.chatgpt.site",
       "note": "Type a phrase, choose a palette, change petal count and grow a unique specimen."
     }
+  ],
+  "halflight-editions": [
+    {
+      "label": "Explore Halflight Editions",
+      "url": "https://halflight-editions.neuronsarealsocool.chatgpt.site",
+      "note": "Explore three original prints, adjust density and save studies locally."
+    }
   ]
 }

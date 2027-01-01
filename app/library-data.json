@@ -1,5 +1,57 @@
 [
   {
+    "id": "halflight-editions",
+    "title": "Halflight Editions",
+    "description": "An independent monochrome generative print exhibition with three original procedural vector studies, adjustable density and a locally saved viewing collection.",
+    "category": "Interactive",
+    "tags": [
+      "Procedural artwork",
+      "Print gallery",
+      "Local persistence"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/halflight-editions/media/rebuilt-site-preview-b015bf43a5478f.jpg",
+        "bytes": 162069,
+        "sha256": "b015bf43a5478f653e2eac98fe45c147ff5ef63317e1d19c06c81d910e1f355a",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/halflight-editions/media/source-c01c150c9ca262.zip",
+        "bytes": 4841,
+        "sha256": "c01c150c9ca262cda67b2b90e8ab6439bba6525528be98f05c2c823b2cd9bfab",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "Create Halflight Editions, a silent, responsive editorial microsite for a fictional generative printmaker. Build a monochrome gallery where the visitor reads a short exhibition introduction, selects one of three original light studies, adjusts the arrangement with a density slider, and saves their viewing selection locally. Make each print an original procedural SVG composed of deterministic paths, lines and halftone rings. It should resemble a finely printed museum catalogue, with warm paper, graphite type, generous whitespace, oversize serif heading and fine horizontal dividers. Use a charcoal art stage with museum labels, distinct thumbnail illustrations, and a below-the-fold notes area. Provide clear focus treatment, button pressed states, an accessible labeled slider and status, and a reset. Persist artwork, density and saved list across reloads. Stack the stage and controls on mobile. No external media, accounts, network requests, music, copied source code, or actual commercial transaction. Keep the source reference in the notice file.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://halflight-editions.neuronsarealsocool.chatgpt.site\nSource design reference: https://www.getlayers.ai/layer/artist\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/halflight-editions/media/rebuilt-site-preview-b015bf43a5478f.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/halflight-editions/media/source-c01c150c9ca262.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/halflight-editions/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/halflight-editions/media/rebuilt-site-preview-b015bf43a5478f.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 1,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/halflight-editions.txt",
+    "noticeSource": "licenses/halflight-editions.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Halflight Editions",
+        "url": "https://halflight-editions.neuronsarealsocool.chatgpt.site",
+        "note": "Explore three original prints, adjust density and save studies locally."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original monochrome procedural SVG prints, three studies, density control and locally saved viewing collection. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "wordbloom-atelier",
     "title": "Wordbloom Atelier",
     "description": "An independent interactive typographic garden with phrase-driven original vector flowers, adjustable petal count, three palettes and browser-local persistence.",

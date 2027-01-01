@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'halflight-editions':('Interactive','An independent monochrome generative print exhibition with three original procedural vector studies, adjustable density and a locally saved viewing collection.',['Procedural artwork','Print gallery','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'wordbloom-atelier':('Interactive','An independent interactive typographic garden with phrase-driven original vector flowers, adjustable petal count, three palettes and browser-local persistence.',['Procedural artwork','Typography','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'stillpoint-workspace':('Interactive','An independent silent productivity workspace with procedural ink ribbons, a focus timer, editable intention and browser-local task plan.',['Procedural artwork','Focus timer','Local task plan'],'rebuilt public Site thumbnail',None,None),
 'opal-motion-desk':('Interactive','An original fictional motion design portfolio with an illustrated holographic desk, two workspace moods, three selectable project studies and local saved studies.',['Illustrated hero','Mode toggle','Project studies'],'rebuilt public Site thumbnail',None,None),
