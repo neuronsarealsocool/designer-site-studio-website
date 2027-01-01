@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'moonlit-menagerie':('Interactive','A nocturnal illustrated toy gallery with five original animal characters, spotlighted niches, story panels and locally saved demonstration bag.',['Toy gallery','Product detail','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'lingo-fern-academy':('Interactive','An illustrated language practice landing page with an original animated bird guide, three language choices, phrase reveals and locally saved progress.',['Education','Mascot animation','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'halflight-editions':('Interactive','An independent monochrome generative print exhibition with three original procedural vector studies, adjustable density and a locally saved viewing collection.',['Procedural artwork','Print gallery','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'wordbloom-atelier':('Interactive','An independent interactive typographic garden with phrase-driven original vector flowers, adjustable petal count, three palettes and browser-local persistence.',['Procedural artwork','Typography','Local persistence'],'rebuilt public Site thumbnail',None,None),
