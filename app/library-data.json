@@ -1,5 +1,57 @@
 [
   {
+    "id": "resin-and-relic",
+    "title": "Resin & Relic",
+    "description": "An original illustrated natural-history exhibition with a rotating amber resin sculpture, three selectable fictional specimens and a local saved collection.",
+    "category": "Interactive",
+    "tags": [
+      "Scroll rotation",
+      "Canvas illustration",
+      "Local persistence"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/resin-and-relic/media/rebuilt-site-preview-940c0826b52c9a.jpg",
+        "bytes": 101240,
+        "sha256": "940c0826b52c9a83fb2bfe3da2c122c9ff102b2f1c9316ba482a09f7f1be4210",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/resin-and-relic/media/source-0deafe0c65cc20.zip",
+        "bytes": 6049,
+        "sha256": "0deafe0c65cc204930952b322afe3d83c39bf70b24da14f1dd6cf9023d36d24c",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "Create Resin & Relic, an original natural-history exhibition about fictional illustrated specimens enclosed in sculptural resin. It is not a security service and has no file uploads, accounts, scanning, or real specimen claims. Use a bold aubergine and warm copper editorial language with a large original canvas renderer for a faceted translucent resin cube that turns in response to a scroll journey, a labelled angle slider and specimen buttons. Draw your own geometric resin layers, light rays, embedded silhouettes, and background mineral strata using procedural/vector graphics. Three imaginary studies (wing, beetle, fern), each with distinct silhouette, palette, contextual exhibit notes, and saved local collection. Provide a readable hero followed by an interactive specimen cabinet with independent controls, optional autoplay and reduced-motion support. All interactions must work offline with no network requests, all source code and artwork original. Implement keyboard accessible controls, responsive layouts down to 320px, persistence and reset. No original source assets, trademarks or code, no music or third-party dependencies.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://resin-and-relic.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/amber-cube-canyon\nOriginal live preview: https://motionsites.ai/preview/amber-cube-canyon\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/resin-and-relic/media/rebuilt-site-preview-940c0826b52c9a.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/resin-and-relic/media/source-0deafe0c65cc20.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/resin-and-relic/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/resin-and-relic/media/rebuilt-site-preview-940c0826b52c9a.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/resin-and-relic.txt",
+    "noticeSource": "licenses/resin-and-relic.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Resin & Relic",
+        "url": "https://resin-and-relic.neuronsarealsocool.chatgpt.site",
+        "note": "Explore three original illustrated specimens suspended in luminous resin."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original canvas resin specimen, reversible scroll rotation, three selectable specimens and browser-local saved studies. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "snowline-portfolio",
     "title": "Snowline Portfolio",
     "description": "An illustrated alpine design portfolio with a continuous scroll-driven snowboard, four original project studies and local saved briefs.",

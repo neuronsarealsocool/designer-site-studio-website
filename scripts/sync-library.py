@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parents[1];skill=a.skill_root.resolve()
 catalog=json.loads((skill/'catalog.json').read_text(encoding='utf-8'))
 examples=json.loads((root/'app/site-examples.json').read_text(encoding='utf-8'))
 meta={
+'resin-and-relic':('Interactive','An original illustrated natural-history exhibition with a rotating amber resin sculpture, three selectable fictional specimens and a local saved collection.',['Scroll rotation','Canvas illustration','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'snowline-portfolio':('Interactive','An illustrated alpine design portfolio with a continuous scroll-driven snowboard, four original project studies and local saved briefs.',['Scroll journey','Vector illustration','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'moonlit-menagerie':('Interactive','A nocturnal illustrated toy gallery with five original animal characters, spotlighted niches, story panels and locally saved demonstration bag.',['Toy gallery','Product detail','Local persistence'],'rebuilt public Site thumbnail',None,None),
 'lingo-fern-academy':('Interactive','An illustrated language practice landing page with an original animated bird guide, three language choices, phrase reveals and locally saved progress.',['Education','Mascot animation','Local persistence'],'rebuilt public Site thumbnail',None,None),
