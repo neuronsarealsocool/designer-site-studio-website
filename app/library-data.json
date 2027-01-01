@@ -1,5 +1,57 @@
 [
   {
+    "id": "snowline-portfolio",
+    "title": "Snowline Portfolio",
+    "description": "An illustrated alpine design portfolio with a continuous scroll-driven snowboard, four original project studies and local saved briefs.",
+    "category": "Interactive",
+    "tags": [
+      "Scroll journey",
+      "Vector illustration",
+      "Local persistence"
+    ],
+    "kind": "Website",
+    "assets": [
+      {
+        "id": "rebuilt-site-preview",
+        "role": "rebuilt public Site thumbnail",
+        "url": "https://lapis-slate-xvar.here.now/library/snowline-portfolio/media/rebuilt-site-preview-223114d0243e6e.jpg",
+        "bytes": 105771,
+        "sha256": "223114d0243e6e325b5dbec610d0723661e1c426eb92502f952e80d0448a0947",
+        "type": "image/jpeg"
+      },
+      {
+        "id": "source",
+        "role": "independently rebuilt runnable Site source",
+        "url": "https://lapis-slate-xvar.here.now/library/snowline-portfolio/media/source-04f0c5bcf55ef9.zip",
+        "bytes": 7792,
+        "sha256": "04f0c5bcf55ef9490ef6a6f56bc5258dc5c4703f0e7ab33b0f0decb6ddcf56ba",
+        "type": "application/zip"
+      }
+    ],
+    "prompt": "Build Snowline Portfolio, a fictional independent alpine design atelier whose portfolio is introduced through a continuous illustrated snowboard journey. Use entirely original SVG artwork, CSS and plain JavaScript. Do not copy source code, designs, media, names or external assets. The page is silent and works offline with no external dependencies. Compose a bold editorial hero with deep midnight blue mountains, luminous turquoise ski tracks, snow-white typography and a single custom illustrated snowboard that travels continuously along the mountain slope as the visitor scrolls. Four scenes (Summit, Projects, Practice, Base camp) progressively introduce the portfolio and fictional project studies. Keep the board present and interpolate its position and angle continuously in both scroll directions; expose the same course with accessible buttons and a labelled range input. Add a short optional board trick animation and provide a reduced-motion mode. Include four original illustrated design studies, each with distinct colors and a project detail view; allow visitors to save favorites locally and clear them. A final fictional project brief selector writes only to local storage, never contacts anyone or submits data. Provide Escape dismissal, keyboard navigation, readable mobile layouts, no clipping or horizontal overflow, and a reset control. Use original mountain, board and study vector graphics, no source media, sound, photography, fonts or branding.\n\n## Live demonstration and provenance\n\nPublic rebuilt Site: https://snowline-portfolio.neuronsarealsocool.chatgpt.site\nSource design reference: https://motionsites.ai/design/board-ride-portfolio\nOriginal live preview: https://motionsites.ai/preview/board-ride-portfolio\nExtract the runnable ZIP and serve its root over HTTP. Original template is privately preserved, not redistributed.\n\n## Linked assets\n\n- rebuilt public Site thumbnail: https://lapis-slate-xvar.here.now/library/snowline-portfolio/media/rebuilt-site-preview-223114d0243e6e.jpg\n- independently rebuilt runnable Site source: https://lapis-slate-xvar.here.now/library/snowline-portfolio/media/source-04f0c5bcf55ef9.zip\n\nComponent notices: https://lapis-slate-xvar.here.now/library/snowline-portfolio/notices.txt\n",
+    "cover": {
+      "primary": "https://lapis-slate-xvar.here.now/library/snowline-portfolio/media/rebuilt-site-preview-223114d0243e6e.jpg",
+      "secondary": null,
+      "video": null
+    },
+    "readingMinutes": 2,
+    "imageCount": 1,
+    "videoCount": 0,
+    "hasNotices": true,
+    "noticePath": "/licenses/snowline-portfolio.txt",
+    "noticeSource": "licenses/snowline-portfolio.txt",
+    "youtubeVideos": [],
+    "examples": [
+      {
+        "label": "Explore Snowline Portfolio",
+        "url": "https://snowline-portfolio.neuronsarealsocool.chatgpt.site",
+        "note": "Follow a single snowboard down the course and explore four original project studies."
+      }
+    ],
+    "fileCount": 1,
+    "mediaStatus": "Original SVG snowboard, reversible scrolling course, four studies and browser-local favorites and brief. Actual public screenshot and runnable source; no source media or audio."
+  },
+  {
     "id": "moonlit-menagerie",
     "title": "Moonlit Menagerie",
     "description": "A nocturnal illustrated toy gallery with five original animal characters, spotlighted niches, story panels and locally saved demonstration bag.",
